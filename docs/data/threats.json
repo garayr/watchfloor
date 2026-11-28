@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1538,
-  "c2_servers": 1054,
+  "total_iocs": 1191,
+  "c2_servers": 840,
   "families": [
    {
-    "name": "ZStealer",
-    "iocs": 135,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
-   },
-   {
     "name": "Mirai",
-    "iocs": 65,
-    "c2": 6,
+    "iocs": 69,
+    "c2": 10,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
+    "name": "WARDENStealer",
+    "iocs": 69,
+    "c2": 69,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 54,
+    "iocs": 55,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Cobalt Strike",
-    "iocs": 42,
-    "c2": 42,
+    "iocs": 52,
+    "c2": 52,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
-    "name": "Unknown Loader",
-    "iocs": 40,
-    "c2": 1,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+    "name": "Remcos",
+    "iocs": 38,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    },
    {
-    "name": "VShell",
-    "iocs": 37,
-    "c2": 37,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+    "name": "AMOS",
+    "iocs": 33,
+    "c2": 1,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
     "name": "Jackskid",
-    "iocs": 31,
-    "c2": 31,
+    "iocs": 33,
+    "c2": 33,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.jackskid"
    },
    {
-    "name": "Vidar",
-    "iocs": 28,
-    "c2": 21,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+    "name": "VShell",
+    "iocs": 30,
+    "c2": 30,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
     "name": "IClickFix",
-    "iocs": 25,
+    "iocs": 23,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    },
    {
-    "name": "PureRAT",
-    "iocs": 24,
-    "c2": 21,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat"
+    "name": "Mozi",
+    "iocs": 23,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 732,
+  "online": 958,
   "top_tags": [
    {
-    "name": "github",
-    "count": 525
+    "name": "botnetdomain",
+    "count": 938
+   },
+   {
+    "name": "heyiwei",
+    "count": 938
    },
    {
     "name": "mirai",
-    "count": 212
+    "count": 459
    },
    {
-    "name": "zip",
-    "count": 205
+    "name": "Ngioweb",
+    "count": 249
    },
    {
-    "name": "SmartLoader",
-    "count": 200
+    "name": "gafgyt",
+    "count": 178
    },
    {
-    "name": "SalatStealer",
-    "count": 190
+    "name": "RemcosRAT",
+    "count": 21
    },
    {
-    "name": "Mozi",
-    "count": 175
+    "name": "elf",
+    "count": 11
    },
    {
-    "name": "fake-repo",
-    "count": 119
-   },
-   {
-    "name": "github-pages",
-    "count": 118
+    "name": "cowrie",
+    "count": 9
    }
   ]
  },
@@ -109,72 +109,72 @@
   {
    "port": 22,
    "service": "SSH",
-   "records": 267404,
-   "targets": 278,
-   "sources": 6255
+   "records": 668228,
+   "targets": 298,
+   "sources": 11132
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 211893,
-   "targets": 269,
-   "sources": 10327
+   "records": 537238,
+   "targets": 312,
+   "sources": 16508
   },
   {
    "port": 2222,
    "service": null,
-   "records": 183198,
-   "targets": 265,
-   "sources": 2624
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 134631,
-   "targets": 276,
-   "sources": 2965
+   "records": 411879,
+   "targets": 285,
+   "sources": 5501
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 118955,
-   "targets": 280,
-   "sources": 5893
+   "records": 291395,
+   "targets": 289,
+   "sources": 11811
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 282102,
+   "targets": 283,
+   "sources": 5550
   },
   {
    "port": 8000,
    "service": "Web (alt)",
-   "records": 106853,
-   "targets": 272,
-   "sources": 2000
-  },
-  {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 103021,
-   "targets": 252,
-   "sources": 4246
+   "records": 250043,
+   "targets": 289,
+   "sources": 3803
   },
   {
    "port": 9000,
    "service": null,
-   "records": 93571,
-   "targets": 253,
-   "sources": 1640
+   "records": 214415,
+   "targets": 271,
+   "sources": 3051
   },
   {
    "port": 16767,
    "service": null,
-   "records": 82009,
-   "targets": 14,
-   "sources": 3538
+   "records": 205212,
+   "targets": 17,
+   "sources": 5717
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 190814,
+   "targets": 293,
+   "sources": 9914
   },
   {
    "port": 7547,
    "service": "Router management (TR-069)",
-   "records": 68999,
-   "targets": 205,
-   "sources": 1050
+   "records": 158804,
+   "targets": 229,
+   "sources": 2107
   }
  ],
  "ports_date": "2026-11-28",
@@ -359,6 +359,76 @@
    "url": "https://otx.alienvault.com/pulse/6b0801fd2a3012c014f9e051"
   },
   {
+   "name": "Prediction Markets Emerge as a New Vertical for Traffer Teams",
+   "summary": "Multiple Russian-language traffer teams have rapidly adapted affiliate-fraud models to exploit growing interest in prediction markets like PolyMarket and Kalshi since spring 2026. Three teams—AtlasCore, PolyFucked, and…",
+   "date": "2026-10-29T17:54:26+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "cryptocurrency fraud",
+    "traffer teams",
+    "atlascore",
+    "polyfucked",
+    "prediction markets",
+    "affiliate fraud"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6ae388525fa9f64db6d1d947"
+  },
+  {
+   "name": "Aurora ransomware targets ESXi abuses Cursor Agent for exploitation",
+   "summary": "Aurora ransomware group has been active since approximately April 2026, targeting organizations across multiple countries and operating a data leak site. The investigation revealed the group deploys a Linux ransomware…",
+   "date": "2026-10-29T17:45:39+00:00",
+   "author": "AlienVault",
+   "adversary": "aurora",
+   "malware": [
+    "Hydraq - S0203",
+    "Roarur",
+    "MdmBot",
+    "HomeUnix",
+    "Homux",
+    "HidraQ"
+   ],
+   "countries": [
+    "United States of America",
+    "Argentina",
+    "Austria",
+    "Germany",
+    "Israel",
+    "Spain"
+   ],
+   "industries": [],
+   "tags": [
+    "aurora",
+    "virtualization",
+    "chacha20",
+    "linux",
+    "ransomware",
+    "ai-assisted exploitation"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6ae386434a2934ca4f48754d"
+  },
+  {
+   "name": "NIK C2: The new AI-enabled command-and-control framework",
+   "summary": "A sophisticated AI-integrated command-and-control framework named NIK C2 has been discovered, featuring a Windows implant capable of credential dumping, keystroke streaming, and real-time AI-powered data analysis…",
+   "date": "2026-10-29T13:14:25+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "NIK C2"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "amsi bypass",
+    "screen-locking ransomware",
+    "nik c2"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6ae346b144e7d60cfc369b7f"
+  },
+  {
    "name": "Adversary Unmasked APT Profile - Star Blizzard",
    "summary": "Star Blizzard, attributed to the Russian Federal Security Service Centre 18, is a persistent espionage group targeting government officials, defence personnel, think tanks, NGOs, and academia primarily in the UK, US…",
    "date": "2026-10-28T18:54:54+00:00",
@@ -448,84 +518,13 @@
     "llm coding agent"
    ],
    "url": "https://otx.alienvault.com/pulse/6ae20c8c345d85127b06d6d0"
-  },
-  {
-   "name": "PHP2Shell Weaponized After Japanese Real Estate Extortion",
-   "summary": "An exposed staging server at 96.126.130.81 revealed an operator's extortion campaign targeting Japanese real estate websites between October 9-11, 2026, followed by PHP2Shell exploitation tooling. The operator, using…",
-   "date": "2026-10-28T14:54:03+00:00",
-   "author": "AlienVault",
-   "adversary": "kkkkevin777",
-   "malware": [],
-   "countries": [
-    "Japan",
-    "Taiwan"
-   ],
-   "industries": [
-    "Real Estate",
-    "Finance"
-   ],
-   "tags": [
-    "kkkkevin777",
-    "cve-2026-109618",
-    "php2shell",
-    "shared hosting compromise",
-    "japanese real estate extortion",
-    "cve-2026-109619"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6ae20c8b7eea709e876863db"
-  },
-  {
-   "name": "68 GB Stolen From a Philippine Government Agency's Overseas-Employment Databases, Exposed by the Operator's Own Open Directory",
-   "summary": "An unidentified operator exfiltrated 68.837 GiB of database backups from a Philippine government agency managing overseas employment and migrant workers on 6 September 2026. The theft involved 27 SQL Server backups…",
-   "date": "2026-10-28T14:25:18+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Wrqsnx",
-    "GodPotato"
-   ],
-   "countries": [
-    "Philippines"
-   ],
-   "industries": [
-    "Government"
-   ],
-   "tags": [
-    "impacket toolkit",
-    "database exfiltration",
-    "wrqsnx",
-    "privilege escalation",
-    "philippines government",
-    "open directory exposure"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6ae205cefd1c69f6a9b3116d"
-  },
-  {
-   "name": "RATatouille: Today's Special: Impersonating Companies in Korea, Payments in Cryptocurrency",
-   "summary": "Infrastructure tracking related to ValleyRAT led to the discovery of multiple fraudulent websites impersonating legitimate Korean companies including Doosan Robotics and Cheonjeong. These sites used authentic corporate…",
-   "date": "2026-10-28T05:19:12+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "ValleyRAT"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "usdt",
-    "cryptocurrency fraud",
-    "valleyrat",
-    "phishing websites",
-    "RATatouille"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6ae185d0d24a85ae5c54ae6f"
   }
  ],
  "updated": {
-  "threatfox": "2026-11-28T13:00:09+00:00",
-  "sans": "2026-11-28T13:00:09+00:00",
-  "otx": "2026-11-28T13:00:09+00:00",
-  "urlhaus": "2026-11-28T13:00:09+00:00"
+  "threatfox": "2026-11-28T20:53:28+00:00",
+  "sans": "2026-11-28T20:53:28+00:00",
+  "otx": "2026-11-28T20:53:28+00:00",
+  "urlhaus": "2026-11-28T20:53:28+00:00"
  },
- "generated_at": "2026-11-28T13:00:09+00:00"
+ "generated_at": "2026-11-28T20:53:28+00:00"
 }

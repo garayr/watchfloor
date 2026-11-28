@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:00:09+00:00",
+ "generated_at": "2026-11-28T20:53:28+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 99,
@@ -10,7 +10,7 @@
   },
   {
    "name": "rhysida",
-   "count": 7
+   "count": 9
   },
   {
    "name": "Inception",
@@ -18,10 +18,6 @@
   },
   {
    "name": "PixelLeaks",
-   "count": 6
-  },
-  {
-   "name": "SilentVault",
    "count": 6
   },
   {
@@ -33,72 +29,76 @@
    "count": 5
   },
   {
-   "name": "aurora",
+   "name": "spacebears",
    "count": 5
+  },
+  {
+   "name": "aurora",
+   "count": 4
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 13
+   "count": 14
   },
   {
    "name": "Manufacturing",
-   "count": 12
+   "count": 11
   },
   {
    "name": "Technology",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Financial Services",
    "count": 8
   },
   {
-   "name": "Education",
+   "name": "Other",
    "count": 7
   },
   {
-   "name": "Other",
+   "name": "Healthcare",
    "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 34,
+   "count": 35,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "CA",
-   "count": 6,
+   "count": 7,
    "lat": 43.7,
    "lon": -79.4
   },
   {
    "code": "DE",
-   "count": 6,
+   "count": 5,
    "lat": 50.1,
    "lon": 8.7
+  },
+  {
+   "code": "ID",
+   "count": 4,
+   "lat": -6.2,
+   "lon": 106.8
+  },
+  {
+   "code": "IT",
+   "count": 4,
+   "lat": 41.9,
+   "lon": 12.5
   },
   {
    "code": "GB",
    "count": 3,
    "lat": 51.5,
    "lon": -0.1
-  },
-  {
-   "code": "ID",
-   "count": 3,
-   "lat": -6.2,
-   "lon": 106.8
-  },
-  {
-   "code": "IT",
-   "count": 3,
-   "lat": 41.9,
-   "lon": 12.5
   },
   {
    "code": "BE",
@@ -111,6 +111,12 @@
    "count": 2,
    "lat": 19.1,
    "lon": 72.9
+  },
+  {
+   "code": "MX",
+   "count": 2,
+   "lat": 19.4,
+   "lon": -99.1
   },
   {
    "code": "AT",
@@ -167,12 +173,6 @@
    "lon": 21.4
   },
   {
-   "code": "MX",
-   "count": 1,
-   "lat": 19.4,
-   "lon": -99.1
-  },
-  {
    "code": "MY",
    "count": 1,
    "lat": 3.1,
@@ -222,6 +222,78 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Chaparral Software",
+   "group": "rhysida",
+   "date": "2026-11-28T16:08:41+00:00",
+   "attack_date": "2026-11-28",
+   "country": null,
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/Q2hhcGFycmFsIFNvZnR3YXJlQHJoeXNpZGE="
+  },
+  {
+   "victim": "Decor-rest Furniture",
+   "group": "qilin",
+   "date": "2026-11-28T16:07:37+00:00",
+   "attack_date": "2026-11-28",
+   "country": "CA",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/RGVjb3ItcmVzdCBGdXJuaXR1cmVAcWlsaW4="
+  },
+  {
+   "victim": "Dirjen Imigrasi Hendarsam Marantoko membantah",
+   "group": "HYFLOCK",
+   "date": "2026-11-28T14:52:10+00:00",
+   "attack_date": "2026-11-28",
+   "country": "ID",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/RGlyamVuIEltaWdyYXNpIEhlbmRhcnNhbSBNYXJhbnRva28gbWVtYmFudGFoQEhZRkxPQ0s="
+  },
+  {
+   "victim": "Servicios Integrales de Salud SiSalud",
+   "group": "rhysida",
+   "date": "2026-11-28T13:44:57+00:00",
+   "attack_date": "2026-11-28",
+   "country": "MX",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/U2VydmljaW9zIEludGVncmFsZXMgZGUgU2FsdWQgU2lTYWx1ZEByaHlzaWRh"
+  },
+  {
+   "victim": "GAIA Group Srl",
+   "group": "payload",
+   "date": "2026-11-28T12:27:40+00:00",
+   "attack_date": "2026-11-28",
+   "country": "IT",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/R0FJQSBHcm91cCBTcmxAcGF5bG9hZA=="
+  },
+  {
+   "victim": "Marietta Dermatology Associates, PA",
+   "group": "pear",
+   "date": "2026-11-28T09:51:37+00:00",
+   "attack_date": "2026-11-25",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/TWFyaWV0dGEgRGVybWF0b2xvZ3kgQXNzb2NpYXRlcywgUEFAcGVhcg=="
+  },
+  {
+   "victim": "Konicom, Inc.",
+   "group": "pear",
+   "date": "2026-11-28T09:51:04+00:00",
+   "attack_date": "2026-11-25",
+   "country": "US",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/S29uaWNvbSwgSW5jLkBwZWFy"
+  },
+  {
+   "victim": "McGlynn & McGlynn",
+   "group": "pear",
+   "date": "2026-11-28T09:50:31+00:00",
+   "attack_date": "2026-11-25",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/TWNHbHlubiAmIE1jR2x5bm5AcGVhcg=="
+  },
   {
    "victim": "Multotec",
    "group": "rhysida",
@@ -862,51 +934,6 @@
    "url": "https://www.ransomware.live/id/WSoqKmNAU2lsZW50VmF1bHQ="
   },
   {
-   "victim": "B***p",
-   "group": "SilentVault",
-   "date": "2026-11-25T14:59:43+00:00",
-   "attack_date": "2026-11-25",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/QioqKnBAU2lsZW50VmF1bHQ="
-  },
-  {
-   "victim": "A***.",
-   "group": "SilentVault",
-   "date": "2026-11-25T14:59:11+00:00",
-   "attack_date": "2026-11-25",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/QSoqKi5AU2lsZW50VmF1bHQ="
-  },
-  {
-   "victim": "M***s",
-   "group": "SilentVault",
-   "date": "2026-11-25T14:58:38+00:00",
-   "attack_date": "2026-11-25",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/TSoqKnNAU2lsZW50VmF1bHQ="
-  },
-  {
-   "victim": "2***s",
-   "group": "SilentVault",
-   "date": "2026-11-25T14:58:06+00:00",
-   "attack_date": "2026-11-25",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/MioqKnNAU2lsZW50VmF1bHQ="
-  },
-  {
-   "victim": "E***s",
-   "group": "SilentVault",
-   "date": "2026-11-25T14:57:34+00:00",
-   "attack_date": "2026-11-25",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/RSoqKnNAU2lsZW50VmF1bHQ="
-  },
-  {
    "victim": "Minichi Inc",
    "group": "Dark Project",
    "date": "2026-11-25T14:51:13+00:00",
@@ -914,15 +941,6 @@
    "country": "JP",
    "sector": "Other",
    "url": "https://www.ransomware.live/id/TWluaWNoaSBJbmNARGFyayBQcm9qZWN0"
-  },
-  {
-   "victim": "Elpro GmbH",
-   "group": "aurora",
-   "date": "2026-11-25T14:01:51+00:00",
-   "attack_date": "2026-11-25",
-   "country": "DE",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/RWxwcm8gR21iSEBhdXJvcmE="
   },
   {
    "victim": "Company #283",
@@ -986,24 +1004,6 @@
    "country": "US",
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjc3QE4wbg=="
-  },
-  {
-   "victim": "Jacksonville University",
-   "group": "qilin",
-   "date": "2026-11-25T12:22:31+00:00",
-   "attack_date": "2026-11-25",
-   "country": "US",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/SmFja3NvbnZpbGxlIFVuaXZlcnNpdHlAcWlsaW4="
-  },
-  {
-   "victim": "Bethany Lutheran College",
-   "group": "qilin",
-   "date": "2026-11-25T12:21:51+00:00",
-   "attack_date": "2026-11-25",
-   "country": "US",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/QmV0aGFueSBMdXRoZXJhbiBDb2xsZWdlQHFpbGlu"
   },
   {
    "victim": "Company #276",
