@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T09:41:46+00:00",
+ "generated_at": "2026-11-29T18:18:32+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 99,
@@ -10,7 +10,7 @@
   },
   {
    "name": "rhysida",
-   "count": 10
+   "count": 12
   },
   {
    "name": "Inception",
@@ -25,15 +25,15 @@
    "count": 6
   },
   {
+   "name": "qilin",
+   "count": 6
+  },
+  {
    "name": "Orova",
    "count": 5
   },
   {
    "name": "spacebears",
-   "count": 5
-  },
-  {
-   "name": "qilin",
    "count": 4
   }
  ],
@@ -43,30 +43,30 @@
    "count": 15
   },
   {
-   "name": "Manufacturing",
-   "count": 11
+   "name": "Technology",
+   "count": 12
   },
   {
-   "name": "Technology",
-   "count": 11
+   "name": "Manufacturing",
+   "count": 10
   },
   {
    "name": "Financial Services",
-   "count": 8
+   "count": 9
   },
   {
    "name": "Other",
-   "count": 7
+   "count": 8
   },
   {
-   "name": "Healthcare",
-   "count": 6
+   "name": "Education",
+   "count": 5
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 36,
+   "count": 35,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -95,28 +95,28 @@
    "lon": 12.5
   },
   {
+   "code": "GB",
+   "count": 3,
+   "lat": 51.5,
+   "lon": -0.1
+  },
+  {
+   "code": "AU",
+   "count": 2,
+   "lat": -33.9,
+   "lon": 151.2
+  },
+  {
    "code": "BE",
    "count": 2,
    "lat": 50.8,
    "lon": 4.4
   },
   {
-   "code": "GB",
-   "count": 2,
-   "lat": 51.5,
-   "lon": -0.1
-  },
-  {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
    "lon": 72.9
-  },
-  {
-   "code": "MX",
-   "count": 2,
-   "lat": 19.4,
-   "lon": -99.1
   },
   {
    "code": "AR",
@@ -129,12 +129,6 @@
    "count": 1,
    "lat": 48.2,
    "lon": 16.4
-  },
-  {
-   "code": "AU",
-   "count": 1,
-   "lat": -33.9,
-   "lon": 151.2
   },
   {
    "code": "CH",
@@ -153,6 +147,12 @@
    "count": 1,
    "lat": 40.4,
    "lon": -3.7
+  },
+  {
+   "code": "GH",
+   "count": 1,
+   "lat": 5.6,
+   "lon": -0.2
   },
   {
    "code": "HK",
@@ -179,10 +179,10 @@
    "lon": 21.4
   },
   {
-   "code": "MY",
+   "code": "MX",
    "count": 1,
-   "lat": 3.1,
-   "lon": 101.7
+   "lat": 19.4,
+   "lon": -99.1
   },
   {
    "code": "NL",
@@ -228,6 +228,60 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Ghana Civil Aviation Authority",
+   "group": "Eclipse",
+   "date": "2026-11-29T13:51:51+00:00",
+   "attack_date": "2026-11-29",
+   "country": "GH",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/R2hhbmEgQ2l2aWwgQXZpYXRpb24gQXV0aG9yaXR5QEVjbGlwc2U="
+  },
+  {
+   "victim": "Garcia Law, LLC",
+   "group": "rhysida",
+   "date": "2026-11-29T13:19:04+00:00",
+   "attack_date": "2026-11-29",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/R2FyY2lhIExhdywgTExDQHJoeXNpZGE="
+  },
+  {
+   "victim": "Legacy Group Holdings",
+   "group": "qilin",
+   "date": "2026-11-29T13:16:14+00:00",
+   "attack_date": "2026-11-29",
+   "country": "AU",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/TGVnYWN5IEdyb3VwIEhvbGRpbmdzQHFpbGlu"
+  },
+  {
+   "victim": "WRLD Capital Holdings Inc.",
+   "group": "qilin",
+   "date": "2026-11-29T13:15:44+00:00",
+   "attack_date": "2026-11-29",
+   "country": "US",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/V1JMRCBDYXBpdGFsIEhvbGRpbmdzIEluYy5AcWlsaW4="
+  },
+  {
+   "victim": "Foxxcon",
+   "group": "Whitearmor",
+   "date": "2026-11-29T12:58:39+00:00",
+   "attack_date": "2026-11-29",
+   "country": null,
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/Rm94eGNvbkBXaGl0ZWFybW9y"
+  },
+  {
+   "victim": "GMG Group",
+   "group": "rhysida",
+   "date": "2026-11-29T10:26:36+00:00",
+   "attack_date": "2026-11-29",
+   "country": "GB",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/R01HIEdyb3VwQHJoeXNpZGE="
+  },
   {
    "victim": "Gibson Hill, P.C. law firm (Houston, Texas)",
    "group": "rhysida",
@@ -290,33 +344,6 @@
    "country": "IT",
    "sector": "Other",
    "url": "https://www.ransomware.live/id/R0FJQSBHcm91cCBTcmxAcGF5bG9hZA=="
-  },
-  {
-   "victim": "Marietta Dermatology Associates, PA",
-   "group": "pear",
-   "date": "2026-11-28T09:51:37+00:00",
-   "attack_date": "2026-11-25",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/TWFyaWV0dGEgRGVybWF0b2xvZ3kgQXNzb2NpYXRlcywgUEFAcGVhcg=="
-  },
-  {
-   "victim": "Konicom, Inc.",
-   "group": "pear",
-   "date": "2026-11-28T09:51:04+00:00",
-   "attack_date": "2026-11-25",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/S29uaWNvbSwgSW5jLkBwZWFy"
-  },
-  {
-   "victim": "McGlynn & McGlynn",
-   "group": "pear",
-   "date": "2026-11-28T09:50:31+00:00",
-   "attack_date": "2026-11-25",
-   "country": "US",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/TWNHbHlubiAmIE1jR2x5bm5AcGVhcg=="
   },
   {
    "victim": "Multotec",
@@ -841,15 +868,6 @@
    "url": "https://www.ransomware.live/id/UHVtcHRlY2hARGFyayBQcm9qZWN0"
   },
   {
-   "victim": "pacific-orient.com",
-   "group": "BrainCipher",
-   "date": "2026-11-25T22:21:01+00:00",
-   "attack_date": "2026-11-25",
-   "country": "MY",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/cGFjaWZpYy1vcmllbnQuY29tQEJyYWluQ2lwaGVy"
-  },
-  {
    "victim": "New Plymouth School District",
    "group": "interlock",
    "date": "2026-11-25T20:45:02+00:00",
@@ -893,15 +911,6 @@
    "country": "GB",
    "sector": "Education",
    "url": "https://www.ransomware.live/id/bGl2ZXJwb29sLmFjLnVrQFNjYXJsZXR0Z3JvdXA="
-  },
-  {
-   "victim": "KSI Auto Parts",
-   "group": "aurora",
-   "date": "2026-11-25T17:35:58+00:00",
-   "attack_date": "2026-11-25",
-   "country": null,
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/S1NJIEF1dG8gUGFydHNAYXVyb3Jh"
   },
   {
    "victim": "Honigman LLP",
@@ -1109,15 +1118,6 @@
    "country": "AU",
    "sector": "Other",
    "url": "https://www.ransomware.live/id/Q2Ftc29ucyBQdHkgTHRkQHNwYWNlYmVhcnM="
-  },
-  {
-   "victim": "ADN Energía S. de R.L. de C.V. (also referred to as ADN Energía or ADN Energia)",
-   "group": "spacebears",
-   "date": "2026-11-25T02:43:21+00:00",
-   "attack_date": "2026-11-25",
-   "country": "MX",
-   "sector": "Energy & Utilities",
-   "url": "https://www.ransomware.live/id/QUROIEVuZXJnw61hIFMuIGRlIFIuTC4gZGUgQy5WLiAoYWxzbyByZWZlcnJlZCB0byBhcyBBRE4gRW5lcmfDrWEgb3IgQUROIEVuZXJnaWEpQHNwYWNlYmVhcnM="
   }
  ]
 }

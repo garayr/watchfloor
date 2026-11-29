@@ -2,12 +2,18 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2301,
-  "c2_servers": 540,
+  "total_iocs": 2843,
+  "c2_servers": 526,
   "families": [
    {
+    "name": "Unknown Stealer",
+    "iocs": 319,
+    "c2": 8,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
+   {
     "name": "ZStealer",
-    "iocs": 141,
+    "iocs": 144,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
    },
@@ -18,90 +24,84 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "WARDENStealer",
-    "iocs": 70,
-    "c2": 70,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
-   },
-   {
     "name": "Mirai",
-    "iocs": 59,
-    "c2": 10,
+    "iocs": 84,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
+    "name": "Coinminer",
+    "iocs": 59,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
+   },
+   {
     "name": "Unknown Loader",
-    "iocs": 47,
+    "iocs": 46,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
+    "name": "SalatStealer",
+    "iocs": 45,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer"
+   },
+   {
     "name": "AMOS",
-    "iocs": 38,
+    "iocs": 41,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
-    "name": "Remcos",
+    "name": "Quasar RAT",
     "iocs": 36,
-    "c2": 1,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+    "c2": 6,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.quasar_rat"
    },
    {
-    "name": "Cobalt Strike",
-    "iocs": 30,
-    "c2": 30,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
-    "name": "Unknown Stealer",
-    "iocs": 22,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
-   },
-   {
-    "name": "Mozi",
-    "iocs": 21,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+    "name": "Vidar",
+    "iocs": 36,
+    "c2": 15,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 843,
+  "online": 765,
   "top_tags": [
    {
     "name": "botnetdomain",
-    "count": 495
+    "count": 279
    },
    {
     "name": "heyiwei",
-    "count": 495
+    "count": 279
    },
    {
     "name": "mirai",
-    "count": 298
-   },
-   {
-    "name": "Ngioweb",
-    "count": 135
-   },
-   {
-    "name": "hajime",
-    "count": 131
+    "count": 240
    },
    {
     "name": "Mozi",
-    "count": 122
+    "count": 181
    },
    {
-    "name": "gafgyt",
-    "count": 92
+    "name": "hajime",
+    "count": 154
+   },
+   {
+    "name": "elf",
+    "count": 101
+   },
+   {
+    "name": "Ngioweb",
+    "count": 78
    },
    {
     "name": "github",
-    "count": 47
+    "count": 70
    }
   ]
  },
@@ -109,72 +109,72 @@
   {
    "port": 22,
    "service": "SSH",
-   "records": 246323,
-   "targets": 276,
-   "sources": 7671
+   "records": 542409,
+   "targets": 297,
+   "sources": 12433
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 217823,
-   "targets": 254,
-   "sources": 10559
-  },
-  {
-   "port": 2222,
-   "service": null,
-   "records": 152306,
-   "targets": 253,
-   "sources": 2133
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 128648,
-   "targets": 265,
-   "sources": 8468
+   "records": 417342,
+   "targets": 310,
+   "sources": 16492
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 121238,
-   "targets": 271,
-   "sources": 5183
+   "records": 371665,
+   "targets": 282,
+   "sources": 9327
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 354388,
+   "targets": 279,
+   "sources": 11689
+  },
+  {
+   "port": 2222,
+   "service": null,
+   "records": 312784,
+   "targets": 275,
+   "sources": 3564
   },
   {
    "port": 8000,
    "service": "Web (alt)",
-   "records": 109341,
-   "targets": 258,
-   "sources": 6574
-  },
-  {
-   "port": 16767,
-   "service": null,
-   "records": 95810,
-   "targets": 16,
-   "sources": 3605
+   "records": 303293,
+   "targets": 280,
+   "sources": 8820
   },
   {
    "port": 9000,
    "service": null,
-   "records": 76041,
-   "targets": 241,
-   "sources": 1199
+   "records": 171181,
+   "targets": 261,
+   "sources": 2496
   },
   {
-   "port": 34863,
+   "port": 16767,
    "service": null,
-   "records": 69517,
-   "targets": 5,
-   "sources": 10930
+   "records": 148292,
+   "targets": 22,
+   "sources": 4646
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 62972,
-   "targets": 255,
-   "sources": 6900
+   "records": 137707,
+   "targets": 282,
+   "sources": 10309
+  },
+  {
+   "port": 7547,
+   "service": "Router management (TR-069)",
+   "records": 133338,
+   "targets": 228,
+   "sources": 2157
   }
  ],
  "ports_date": "2026-11-29",
@@ -298,35 +298,6 @@
    "url": "https://otx.alienvault.com/pulse/6b083c2336ec691637c68ca0"
   },
   {
-   "name": "US hospital credentials taken, a US manufacturer's cloud accessed, law firms and federal agencies next",
-   "summary": "Researchers discovered three exposed open directories containing files from an active intrusion crew targeting US organizations. Confirmed compromises include a large US hospital system whose staff credentials…",
-   "date": "2026-11-26T09:55:10+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Apollo",
-    "Poseidon",
-    "TlsChannelFix"
-   ],
-   "countries": [
-    "United States of America",
-    "Bangladesh",
-    "Switzerland"
-   ],
-   "industries": [
-    "Healthcare",
-    "Manufacturing",
-    "Government"
-   ],
-   "tags": [
-    "tlschannelfix",
-    "citrix exploitation",
-    "apollo implant",
-    "poseidon"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0801fe5b5f5591879fc74d"
-  },
-  {
    "name": "SYS010 Malware Targets Meta Business Accounts",
    "summary": "A sophisticated malvertising operation designated SYS010 leverages paid Meta advertisements promoting free animated wallpaper applications to compromise Meta Business accounts. The campaign distributes malicious browser…",
    "date": "2026-11-26T09:55:09+00:00",
@@ -357,6 +328,33 @@
     "sys010"
    ],
    "url": "https://otx.alienvault.com/pulse/6b0801fd2a3012c014f9e051"
+  },
+  {
+   "name": "PHP2Shell One Week Later: Honeypot Shells on the Web, a Path to Root on Palo Alto Firewalls",
+   "summary": "PHP2Shell emerged from two critical PHP memory-safety vulnerabilities, CVE-2026-109618 and CVE-2026-109619, rated CVSS 9.2 and patched on October 21, 2026. Investigation of open directories uncovered 616…",
+   "date": "2026-10-30T16:46:49+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [
+    "Philippines"
+   ],
+   "industries": [
+    "Government",
+    "Finance",
+    "Telecommunications",
+    "Education",
+    "Technology"
+   ],
+   "tags": [
+    "cve-2026-109618",
+    "cve-2026-109619",
+    "pan-os exploitation",
+    "exploit infrastructure",
+    "honeypot detection",
+    "cve-2026-46300"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6ae4c9f97b4e07a268c06b96"
   },
   {
    "name": "Prediction Markets Emerge as a New Vertical for Traffer Teams",
@@ -521,10 +519,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-11-29T09:41:46+00:00",
-  "sans": "2026-11-29T09:41:46+00:00",
-  "otx": "2026-11-29T09:41:46+00:00",
-  "urlhaus": "2026-11-29T09:41:46+00:00"
+  "threatfox": "2026-11-29T18:18:32+00:00",
+  "sans": "2026-11-29T18:18:32+00:00",
+  "otx": "2026-11-29T18:18:32+00:00",
+  "urlhaus": "2026-11-29T18:18:32+00:00"
  },
- "generated_at": "2026-11-29T09:41:46+00:00"
+ "generated_at": "2026-11-29T18:18:32+00:00"
 }
