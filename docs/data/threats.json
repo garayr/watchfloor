@@ -2,8 +2,8 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2558,
-  "c2_servers": 805,
+  "total_iocs": 2301,
+  "c2_servers": 540,
   "families": [
    {
     "name": "ZStealer",
@@ -13,95 +13,95 @@
    },
    {
     "name": "ClearFake",
-    "iocs": 111,
+    "iocs": 118,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "WARDENStealer",
-    "iocs": 69,
-    "c2": 69,
+    "iocs": 70,
+    "c2": 70,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
    },
    {
     "name": "Mirai",
-    "iocs": 63,
-    "c2": 14,
+    "iocs": 59,
+    "c2": 10,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "Cobalt Strike",
-    "iocs": 52,
-    "c2": 52,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 42,
-    "c2": 1,
+    "iocs": 47,
+    "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "AMOS",
-    "iocs": 41,
-    "c2": 1,
+    "iocs": 38,
+    "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
     "name": "Remcos",
-    "iocs": 38,
-    "c2": 3,
+    "iocs": 36,
+    "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    },
    {
-    "name": "Jackskid",
-    "iocs": 28,
-    "c2": 28,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.jackskid"
+    "name": "Cobalt Strike",
+    "iocs": 30,
+    "c2": 30,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
-    "name": "IClickFix",
-    "iocs": 25,
+    "name": "Unknown Stealer",
+    "iocs": 22,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 21,
     "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 938,
+  "online": 843,
   "top_tags": [
    {
     "name": "botnetdomain",
-    "count": 822
+    "count": 495
    },
    {
     "name": "heyiwei",
-    "count": 822
+    "count": 495
    },
    {
     "name": "mirai",
-    "count": 426
+    "count": 298
    },
    {
     "name": "Ngioweb",
-    "count": 219
+    "count": 135
    },
    {
-    "name": "gafgyt",
-    "count": 155
+    "name": "hajime",
+    "count": 131
    },
    {
     "name": "Mozi",
-    "count": 54
+    "count": 122
+   },
+   {
+    "name": "gafgyt",
+    "count": 92
    },
    {
     "name": "github",
-    "count": 38
-   },
-   {
-    "name": "elf",
-    "count": 23
+    "count": 47
    }
   ]
  },
@@ -109,76 +109,91 @@
   {
    "port": 22,
    "service": "SSH",
-   "records": 668228,
-   "targets": 298,
-   "sources": 11132
+   "records": 246323,
+   "targets": 276,
+   "sources": 7671
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 537238,
-   "targets": 312,
-   "sources": 16508
+   "records": 217823,
+   "targets": 254,
+   "sources": 10559
   },
   {
    "port": 2222,
    "service": null,
-   "records": 411879,
-   "targets": 285,
-   "sources": 5501
-  },
-  {
-   "port": 23,
-   "service": "Telnet",
-   "records": 291395,
-   "targets": 289,
-   "sources": 11811
+   "records": 152306,
+   "targets": 253,
+   "sources": 2133
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 282102,
-   "targets": 283,
-   "sources": 5550
+   "records": 128648,
+   "targets": 265,
+   "sources": 8468
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 121238,
+   "targets": 271,
+   "sources": 5183
   },
   {
    "port": 8000,
    "service": "Web (alt)",
-   "records": 250043,
-   "targets": 289,
-   "sources": 3803
-  },
-  {
-   "port": 9000,
-   "service": null,
-   "records": 214415,
-   "targets": 271,
-   "sources": 3051
+   "records": 109341,
+   "targets": 258,
+   "sources": 6574
   },
   {
    "port": 16767,
    "service": null,
-   "records": 205212,
-   "targets": 17,
-   "sources": 5717
+   "records": 95810,
+   "targets": 16,
+   "sources": 3605
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 76041,
+   "targets": 241,
+   "sources": 1199
+  },
+  {
+   "port": 34863,
+   "service": null,
+   "records": 69517,
+   "targets": 5,
+   "sources": 10930
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 190814,
-   "targets": 293,
-   "sources": 9914
-  },
-  {
-   "port": 7547,
-   "service": "Router management (TR-069)",
-   "records": 158804,
-   "targets": 229,
-   "sources": 2107
+   "records": 62972,
+   "targets": 255,
+   "sources": 6900
   }
  ],
- "ports_date": "2026-11-28",
+ "ports_date": "2026-11-29",
  "diary": [
+  {
+   "title": "Holiday Hack Challenge 2026 is Now Open, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33544",
+   "date": "2026-11-29T09:24:12+00:00"
+  },
+  {
+   "title": "&#xa;YARA-X 1.24.0 & YARA-X 1.25.0 Release, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33542",
+   "date": "2026-11-29T09:23:32+00:00"
+  },
+  {
+   "title": "Wireshark 4.6.10 Released, (Sun, Nov 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33540",
+   "date": "2026-11-29T09:21:14+00:00"
+  },
   {
    "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
    "url": "https://isc.sans.edu/diary/rss/33554",
@@ -193,21 +208,6 @@
    "title": "ISC Stormcast For Tuesday, November 24th, 2026 https://isc.sans.edu/podcastdetail/10192, (Tue, Nov 24th)",
    "url": "https://isc.sans.edu/diary/rss/33552",
    "date": "2026-11-24T02:00:04+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Monday, November 23rd, 2026 https://isc.sans.edu/podcastdetail/10190, (Mon, Nov 23rd)",
-   "url": "https://isc.sans.edu/diary/rss/33548",
-   "date": "2026-11-23T02:00:04+00:00"
-  },
-  {
-   "title": "A brief history of syslog timestamps, (Sun, Nov 22nd)",
-   "url": "https://isc.sans.edu/diary/rss/33530",
-   "date": "2026-11-22T18:40:18+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Friday, November 20th, 2026 https://isc.sans.edu/podcastdetail/10188, (Fri, Nov 20th)",
-   "url": "https://isc.sans.edu/diary/rss/33538",
-   "date": "2026-11-20T02:00:02+00:00"
   }
  ],
  "pulses": [
@@ -521,10 +521,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-11-29T01:46:39+00:00",
-  "sans": "2026-11-29T01:46:39+00:00",
-  "otx": "2026-11-29T01:46:39+00:00",
-  "urlhaus": "2026-11-29T01:46:39+00:00"
+  "threatfox": "2026-11-29T09:41:46+00:00",
+  "sans": "2026-11-29T09:41:46+00:00",
+  "otx": "2026-11-29T09:41:46+00:00",
+  "urlhaus": "2026-11-29T09:41:46+00:00"
  },
- "generated_at": "2026-11-29T01:46:39+00:00"
+ "generated_at": "2026-11-29T09:41:46+00:00"
 }
