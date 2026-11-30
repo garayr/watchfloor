@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-11-30T00:34:58+00:00",
+ "generated_at": "2026-11-30T08:59:21+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 99,
  "by_group": [
   {
    "name": "N0n",
-   "count": 20
+   "count": 15
   },
   {
    "name": "rhysida",
@@ -15,6 +15,10 @@
   {
    "name": "qilin",
    "count": 9
+  },
+  {
+   "name": "incransom",
+   "count": 8
   },
   {
    "name": "Inception",
@@ -31,16 +35,16 @@
   {
    "name": "Orova",
    "count": 5
-  },
-  {
-   "name": "Eclipse",
-   "count": 3
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 14
+   "count": 15
+  },
+  {
+   "name": "Manufacturing",
+   "count": 12
   },
   {
    "name": "Technology",
@@ -51,12 +55,8 @@
    "count": 10
   },
   {
-   "name": "Manufacturing",
-   "count": 10
-  },
-  {
    "name": "Other",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Retail & E-Commerce",
@@ -66,13 +66,13 @@
  "by_country": [
   {
    "code": "US",
-   "count": 37,
+   "count": 36,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "CA",
-   "count": 7,
+   "count": 6,
    "lat": 43.7,
    "lon": -79.4
   },
@@ -87,6 +87,12 @@
    "count": 4,
    "lat": 41.9,
    "lon": 12.5
+  },
+  {
+   "code": "JP",
+   "count": 4,
+   "lat": 35.7,
+   "lon": 139.7
   },
   {
    "code": "ID",
@@ -167,12 +173,6 @@
    "lon": 114.2
   },
   {
-   "code": "JP",
-   "count": 1,
-   "lat": 35.7,
-   "lon": 139.7
-  },
-  {
    "code": "KR",
    "count": 1,
    "lat": 37.6,
@@ -222,6 +222,51 @@
   }
  ],
  "victims": [
+  {
+   "victim": "NeedThese",
+   "group": "incransom",
+   "date": "2026-11-30T00:56:10+00:00",
+   "attack_date": "2026-11-29",
+   "country": "US",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/TmVlZFRoZXNlQGluY3JhbnNvbQ=="
+  },
+  {
+   "victim": "Koba Kensetsu Co., Ltd.",
+   "group": "incransom",
+   "date": "2026-11-30T00:55:51+00:00",
+   "attack_date": "2026-11-29",
+   "country": "JP",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/S29iYSBLZW5zZXRzdSBDby4sIEx0ZC5AaW5jcmFuc29t"
+  },
+  {
+   "victim": "Myler & Szczypka",
+   "group": "incransom",
+   "date": "2026-11-30T00:55:32+00:00",
+   "attack_date": "2026-11-29",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/TXlsZXIgJiBTemN6eXBrYUBpbmNyYW5zb20="
+  },
+  {
+   "victim": "Sakurai Trading Co., Ltd.",
+   "group": "incransom",
+   "date": "2026-11-30T00:55:13+00:00",
+   "attack_date": "2026-11-29",
+   "country": "JP",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/U2FrdXJhaSBUcmFkaW5nIENvLiwgTHRkLkBpbmNyYW5zb20="
+  },
+  {
+   "victim": "Arrows Corporation Co., Ltd.",
+   "group": "incransom",
+   "date": "2026-11-30T00:54:54+00:00",
+   "attack_date": "2026-11-29",
+   "country": "JP",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/QXJyb3dzIENvcnBvcmF0aW9uIENvLiwgTHRkLkBpbmNyYW5zb20="
+  },
   {
    "victim": "www.laalaalkuwait.com",
    "group": "Eclipse",
@@ -1067,51 +1112,6 @@
    "country": "BJ",
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjc1QE4wbg=="
-  },
-  {
-   "victim": "Company #274",
-   "group": "N0n",
-   "date": "2026-11-25T09:58:37+00:00",
-   "attack_date": "2026-11-25",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjc0QE4wbg=="
-  },
-  {
-   "victim": "Company #273",
-   "group": "N0n",
-   "date": "2026-11-25T09:56:27+00:00",
-   "attack_date": "2026-11-25",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjczQE4wbg=="
-  },
-  {
-   "victim": "Company #272",
-   "group": "N0n",
-   "date": "2026-11-25T09:55:45+00:00",
-   "attack_date": "2026-11-25",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjcyQE4wbg=="
-  },
-  {
-   "victim": "Company #271",
-   "group": "N0n",
-   "date": "2026-11-25T09:54:12+00:00",
-   "attack_date": "2026-11-25",
-   "country": "CA",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjcxQE4wbg=="
-  },
-  {
-   "victim": "Company #270",
-   "group": "N0n",
-   "date": "2026-11-25T09:52:57+00:00",
-   "attack_date": "2026-11-25",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjcwQE4wbg=="
   }
  ]
 }

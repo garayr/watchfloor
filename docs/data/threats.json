@@ -2,30 +2,30 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2571,
-  "c2_servers": 515,
+  "total_iocs": 1506,
+  "c2_servers": 571,
   "families": [
    {
     "name": "Unknown Stealer",
-    "iocs": 339,
-    "c2": 8,
+    "iocs": 336,
+    "c2": 6,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
     "name": "Mirai",
-    "iocs": 102,
-    "c2": 9,
+    "iocs": 75,
+    "c2": 2,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "ClearFake",
-    "iocs": 54,
+    "iocs": 58,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Coinminer",
-    "iocs": 54,
+    "iocs": 53,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
    },
@@ -37,148 +37,153 @@
    },
    {
     "name": "Vidar",
-    "iocs": 36,
-    "c2": 15,
+    "iocs": 37,
+    "c2": 16,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "Quasar RAT",
-    "iocs": 30,
+    "iocs": 27,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.quasar_rat"
    },
    {
-    "name": "AMOS",
-    "iocs": 28,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
-   },
-   {
-    "name": "AsyncRAT",
-    "iocs": 23,
-    "c2": 6,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
-   },
-   {
     "name": "IClickFix",
-    "iocs": 23,
+    "iocs": 24,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 24,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
+    "name": "Jackskid",
+    "iocs": 23,
+    "c2": 23,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.jackskid"
    }
   ]
  },
  "urls": {
-  "sample": 712,
-  "online": 464,
+  "sample": 1000,
+  "online": 727,
   "top_tags": [
    {
-    "name": "Mozi",
-    "count": 197
+    "name": "github",
+    "count": 328
    },
    {
-    "name": "hajime",
-    "count": 154
+    "name": "VSCode",
+    "count": 203
+   },
+   {
+    "name": "js",
+    "count": 203
+   },
+   {
+    "name": "Mozi",
+    "count": 181
    },
    {
     "name": "mirai",
-    "count": 118
+    "count": 153
    },
    {
-    "name": "elf",
-    "count": 97
-   },
-   {
-    "name": "github",
-    "count": 65
+    "name": "hajime",
+    "count": 139
    },
    {
     "name": "zip",
-    "count": 52
+    "count": 117
    },
    {
     "name": "SmartLoader",
-    "count": 50
-   },
-   {
-    "name": "infostealer",
-    "count": 38
+    "count": 114
    }
   ]
  },
  "ports": [
   {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 315067,
+   "targets": 258,
+   "sources": 3867
+  },
+  {
    "port": 22,
    "service": "SSH",
-   "records": 542409,
-   "targets": 297,
-   "sources": 12433
+   "records": 242685,
+   "targets": 275,
+   "sources": 6245
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 417342,
-   "targets": 310,
-   "sources": 16492
-  },
-  {
-   "port": 23,
-   "service": "Telnet",
-   "records": 371665,
-   "targets": 282,
-   "sources": 9327
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 354388,
-   "targets": 279,
-   "sources": 11689
-  },
-  {
-   "port": 2222,
-   "service": null,
-   "records": 312784,
-   "targets": 275,
-   "sources": 3564
+   "records": 190559,
+   "targets": 261,
+   "sources": 8654
   },
   {
    "port": 8000,
    "service": "Web (alt)",
-   "records": 303293,
-   "targets": 280,
-   "sources": 8820
+   "records": 172257,
+   "targets": 267,
+   "sources": 2430
   },
   {
-   "port": 9000,
-   "service": null,
-   "records": 171181,
-   "targets": 261,
-   "sources": 2496
-  },
-  {
-   "port": 16767,
-   "service": null,
-   "records": 148292,
-   "targets": 22,
-   "sources": 4646
-  },
-  {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 137707,
-   "targets": 282,
-   "sources": 10309
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 160761,
+   "targets": 270,
+   "sources": 3623
   },
   {
    "port": 7547,
    "service": "Router management (TR-069)",
-   "records": 133338,
-   "targets": 228,
-   "sources": 2157
+   "records": 145974,
+   "targets": 211,
+   "sources": 926
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 140916,
+   "targets": 242,
+   "sources": 1095
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 140295,
+   "targets": 278,
+   "sources": 5344
+  },
+  {
+   "port": 2222,
+   "service": null,
+   "records": 61299,
+   "targets": 260,
+   "sources": 2820
+  },
+  {
+   "port": 16767,
+   "service": null,
+   "records": 55486,
+   "targets": 14,
+   "sources": 3188
   }
  ],
- "ports_date": "2026-11-29",
+ "ports_date": "2026-11-30",
  "diary": [
+  {
+   "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
+   "url": "https://isc.sans.edu/diary/rss/33558",
+   "date": "2026-11-30T02:00:03+00:00"
+  },
   {
    "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
    "url": "https://isc.sans.edu/diary/rss/33556",
@@ -203,11 +208,6 @@
    "title": "ISC Stormcast For Wednesday, November 25th, 2026 https://isc.sans.edu/podcastdetail/10194, (Wed, Nov 25th)",
    "url": "https://isc.sans.edu/diary/rss/33554",
    "date": "2026-11-25T02:00:03+00:00"
-  },
-  {
-   "title": "Scanning from Subnet 109.160.32.0/24, (Mon, Nov 23rd)",
-   "url": "https://isc.sans.edu/diary/rss/33550",
-   "date": "2026-11-24T02:32:00+00:00"
   }
  ],
  "pulses": [
@@ -298,36 +298,25 @@
    "url": "https://otx.alienvault.com/pulse/6b083c2336ec691637c68ca0"
   },
   {
-   "name": "SYS010 Malware Targets Meta Business Accounts",
-   "summary": "A sophisticated malvertising operation designated SYS010 leverages paid Meta advertisements promoting free animated wallpaper applications to compromise Meta Business accounts. The campaign distributes malicious browser…",
-   "date": "2026-11-26T09:55:09+00:00",
+   "name": "Black October for AI Developer Platforms",
+   "summary": "Throughout October 2026, at least nine AI Developer Platforms experienced security breaches involving credential theft and subsequent abuse of AI model access. The attacks targeted platforms including Fireworks AI…",
+   "date": "2026-10-31T01:15:08+00:00",
    "author": "AlienVault",
-   "adversary": "SYS010",
-   "malware": [
-    "SYS010",
-    "Document Hub",
-    "Docs Helper"
-   ],
-   "countries": [
-    "United States of America",
-    "Algeria",
-    "Bangladesh",
-    "Belgium",
-    "Brazil",
-    "Cambodia"
-   ],
+   "adversary": null,
+   "malware": [],
+   "countries": [],
    "industries": [
-    "Media",
-    "Retail"
+    "Technology"
    ],
    "tags": [
-    "email manipulation",
-    "browser extension",
-    "facebook hijacking",
-    "malvertising",
-    "sys010"
+    "distillation",
+    "agentic attacks",
+    "credential theft",
+    "llmjacking",
+    "llm brokers",
+    "token abuse"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b0801fd2a3012c014f9e051"
+   "url": "https://otx.alienvault.com/pulse/6ae5411ce86c1aaec037ddbf"
   },
   {
    "name": "PHP2Shell One Week Later: Honeypot Shells on the Web, a Path to Root on Palo Alto Firewalls",
@@ -519,10 +508,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-11-30T00:34:58+00:00",
-  "sans": "2026-11-30T00:34:58+00:00",
-  "otx": "2026-11-30T00:34:58+00:00",
-  "urlhaus": "2026-11-30T00:34:58+00:00"
+  "threatfox": "2026-11-30T08:59:21+00:00",
+  "sans": "2026-11-30T08:59:21+00:00",
+  "otx": "2026-11-30T08:59:21+00:00",
+  "urlhaus": "2026-11-30T08:59:21+00:00"
  },
- "generated_at": "2026-11-30T00:34:58+00:00"
+ "generated_at": "2026-11-30T08:59:21+00:00"
 }
