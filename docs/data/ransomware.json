@@ -1,16 +1,20 @@
 {
- "generated_at": "2026-11-29T18:18:32+00:00",
+ "generated_at": "2026-11-30T00:34:58+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 99,
  "by_group": [
   {
    "name": "N0n",
-   "count": 21
+   "count": 20
   },
   {
    "name": "rhysida",
    "count": 12
+  },
+  {
+   "name": "qilin",
+   "count": 9
   },
   {
    "name": "Inception",
@@ -25,48 +29,44 @@
    "count": 6
   },
   {
-   "name": "qilin",
-   "count": 6
-  },
-  {
    "name": "Orova",
    "count": 5
   },
   {
-   "name": "spacebears",
-   "count": 4
+   "name": "Eclipse",
+   "count": 3
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 15
+   "count": 14
   },
   {
    "name": "Technology",
    "count": 12
   },
   {
+   "name": "Financial Services",
+   "count": 10
+  },
+  {
    "name": "Manufacturing",
    "count": 10
   },
   {
-   "name": "Financial Services",
-   "count": 9
-  },
-  {
    "name": "Other",
-   "count": 8
+   "count": 7
   },
   {
-   "name": "Education",
-   "count": 5
+   "name": "Retail & E-Commerce",
+   "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 35,
+   "count": 37,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -83,28 +83,16 @@
    "lon": 8.7
   },
   {
-   "code": "ID",
-   "count": 4,
-   "lat": -6.2,
-   "lon": 106.8
-  },
-  {
    "code": "IT",
    "count": 4,
    "lat": 41.9,
    "lon": 12.5
   },
   {
-   "code": "GB",
+   "code": "ID",
    "count": 3,
-   "lat": 51.5,
-   "lon": -0.1
-  },
-  {
-   "code": "AU",
-   "count": 2,
-   "lat": -33.9,
-   "lon": 151.2
+   "lat": -6.2,
+   "lon": 106.8
   },
   {
    "code": "BE",
@@ -113,10 +101,28 @@
    "lon": 4.4
   },
   {
+   "code": "ES",
+   "count": 2,
+   "lat": 40.4,
+   "lon": -3.7
+  },
+  {
+   "code": "GB",
+   "count": 2,
+   "lat": 51.5,
+   "lon": -0.1
+  },
+  {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
    "lon": 72.9
+  },
+  {
+   "code": "MX",
+   "count": 2,
+   "lat": 19.4,
+   "lon": -99.1
   },
   {
    "code": "AR",
@@ -131,6 +137,12 @@
    "lon": 16.4
   },
   {
+   "code": "AU",
+   "count": 1,
+   "lat": -33.9,
+   "lon": 151.2
+  },
+  {
    "code": "CH",
    "count": 1,
    "lat": 46.9,
@@ -141,12 +153,6 @@
    "count": 1,
    "lat": 4.7,
    "lon": -74.1
-  },
-  {
-   "code": "ES",
-   "count": 1,
-   "lat": 40.4,
-   "lon": -3.7
   },
   {
    "code": "GH",
@@ -173,16 +179,10 @@
    "lon": 127.0
   },
   {
-   "code": "MK",
+   "code": "KW",
    "count": 1,
-   "lat": 42.0,
-   "lon": 21.4
-  },
-  {
-   "code": "MX",
-   "count": 1,
-   "lat": 19.4,
-   "lon": -99.1
+   "lat": 29.4,
+   "lon": 48.0
   },
   {
    "code": "NL",
@@ -195,12 +195,6 @@
    "count": 1,
    "lat": 59.9,
    "lon": 10.8
-  },
-  {
-   "code": "PL",
-   "count": 1,
-   "lat": 52.2,
-   "lon": 21.0
   },
   {
    "code": "PS",
@@ -228,6 +222,51 @@
   }
  ],
  "victims": [
+  {
+   "victim": "www.laalaalkuwait.com",
+   "group": "Eclipse",
+   "date": "2026-11-29T19:51:32+00:00",
+   "attack_date": "2026-11-29",
+   "country": "KW",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/d3d3LmxhYWxhYWxrdXdhaXQuY29tQEVjbGlwc2U="
+  },
+  {
+   "victim": "High Rise Financial LLC",
+   "group": "qilin",
+   "date": "2026-11-29T19:21:42+00:00",
+   "attack_date": "2026-11-29",
+   "country": "US",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/SGlnaCBSaXNlIEZpbmFuY2lhbCBMTENAcWlsaW4="
+  },
+  {
+   "victim": "Digital Software & Solutions",
+   "group": "qilin",
+   "date": "2026-11-29T19:21:03+00:00",
+   "attack_date": "2026-11-29",
+   "country": "ES",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/RGlnaXRhbCBTb2Z0d2FyZSAmIFNvbHV0aW9uc0BxaWxpbg=="
+  },
+  {
+   "victim": "Illinois Telephone",
+   "group": "qilin",
+   "date": "2026-11-29T16:52:59+00:00",
+   "attack_date": "2026-11-29",
+   "country": "US",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/SWxsaW5vaXMgVGVsZXBob25lQHFpbGlu"
+  },
+  {
+   "victim": "cfm.com.mx",
+   "group": "Eclipse",
+   "date": "2026-11-29T16:21:34+00:00",
+   "attack_date": "2026-11-29",
+   "country": "MX",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/Y2ZtLmNvbS5teEBFY2xpcHNl"
+  },
   {
    "victim": "Ghana Civil Aviation Authority",
    "group": "Eclipse",
@@ -904,15 +943,6 @@
    "url": "https://www.ransomware.live/id/SHlkcm9DaXNpb25AYW51Ymlz"
   },
   {
-   "victim": "liverpool.ac.uk",
-   "group": "Scarlettgroup",
-   "date": "2026-11-25T18:30:00+00:00",
-   "attack_date": "2026-11-25",
-   "country": "GB",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/bGl2ZXJwb29sLmFjLnVrQFNjYXJsZXR0Z3JvdXA="
-  },
-  {
    "victim": "Honigman LLP",
    "group": "SilentRansomGroup",
    "date": "2026-11-25T17:33:49+00:00",
@@ -1082,42 +1112,6 @@
    "country": "US",
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjcwQE4wbg=="
-  },
-  {
-   "victim": "Company #269",
-   "group": "N0n",
-   "date": "2026-11-25T08:52:24+00:00",
-   "attack_date": "2026-11-25",
-   "country": "ID",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMjY5QE4wbg=="
-  },
-  {
-   "victim": "Alsanet",
-   "group": "spacebears",
-   "date": "2026-11-25T04:44:56+00:00",
-   "attack_date": "2026-11-25",
-   "country": "MK",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/QWxzYW5ldEBzcGFjZWJlYXJz"
-  },
-  {
-   "victim": "BIURO RACHUNKOWE RACHEXPERT SPÓŁKA Z OGRANICZONĄ ODPOWIEDZIALNOŚCIĄ",
-   "group": "spacebears",
-   "date": "2026-11-25T02:44:43+00:00",
-   "attack_date": "2026-11-25",
-   "country": "PL",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/QklVUk8gUkFDSFVOS09XRSBSQUNIRVhQRVJUIFNQw5PFgUtBIFogT0dSQU5JQ1pPTsSEIE9EUE9XSUVEWklBTE5PxZpDScSEQHNwYWNlYmVhcnM="
-  },
-  {
-   "victim": "Camsons Pty Ltd",
-   "group": "spacebears",
-   "date": "2026-11-25T02:44:02+00:00",
-   "attack_date": "2026-11-25",
-   "country": "AU",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/Q2Ftc29ucyBQdHkgTHRkQHNwYWNlYmVhcnM="
   }
  ]
 }

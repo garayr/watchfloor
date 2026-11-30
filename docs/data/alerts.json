@@ -999,48 +999,6 @@
    "cves": [],
    "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
    "sev": "medium"
-  },
-  {
-   "id": "CVE-2026-118527",
-   "date": "2026-10-30",
-   "src": "CISA",
-   "vendor": "Ivanti Connect Secure",
-   "vendor_name": "Ivanti",
-   "product": "Connect Secure",
-   "title": "Ivanti Connect Secure Generation of Predictable Numbers or Identifiers Vulnerability",
-   "detail": "Ivanti Connect Secure contains a generation of predictable numbers or identifiers vulnerability that allows a remote authenticated attacker to upload files with attacker-controlled content to a known location on disk. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-111357.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-13",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-118527"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-118527",
-   "kev": true,
-   "epss": 0.0083,
-   "cvss": 4.3,
-   "sev": "high"
-  },
-  {
-   "id": "CVE-2026-111357",
-   "date": "2026-10-30",
-   "src": "CISA",
-   "vendor": "Ivanti Connect Secure",
-   "vendor_name": "Ivanti",
-   "product": "Connect Secure",
-   "title": "Ivanti Connect Secure Missing Authentication for Critical Function Vulnerability",
-   "detail": "Ivanti Connect Secure contains a missing authentication for critical function vulnerability that could allow a local authenticated attacker to escalate their privileges. This vulnerability can be chained with CVE-2026-104935 and CVE-2026-118527.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-02",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-111357"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111357",
-   "kev": true,
-   "epss": 0.0056,
-   "cvss": 7.0,
-   "sev": "high"
   }
  ]
 }
