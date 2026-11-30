@@ -1,6 +1,48 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-61500",
+   "date": "2026-11-30",
+   "src": "CISA",
+   "vendor": "Rejetto HTTP File Server (HFS)",
+   "vendor_name": "Rejetto",
+   "product": "HTTP File Server (HFS)",
+   "title": "Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+   "detail": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-03",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-61500"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
+   "kev": true,
+   "epss": 0.0227,
+   "cvss": 9.3,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-125160",
+   "date": "2026-11-30",
+   "src": "CISA",
+   "vendor": "TYPO3 TYPO3 CMS",
+   "vendor_name": "TYPO3",
+   "product": "TYPO3 CMS",
+   "title": "TYPO3 CMS Information Disclosure Vulnerability",
+   "detail": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, potentially enabling cross-site scripting under affected configurations.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-14",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-125160"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
+   "kev": true,
+   "epss": 0.0052,
+   "cvss": 6.3,
+   "sev": "high"
+  },
+  {
    "id": "CVE-2026-136716",
    "date": "2026-11-27",
    "src": "CISA",
@@ -17,17 +59,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
    "kev": true,
-   "epss": 0.0546,
+   "epss": 0.0548,
    "cvss": 9.8,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-     "source": "The Hacker News",
-     "date": "2026-11-26T07:02:34+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-120705",
@@ -86,15 +120,7 @@
    "kev": true,
    "epss": 0.0154,
    "cvss": 9.8,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Critical Juniper Session Smart Conductor Flaw Exploited in Attacks",
-     "url": "https://www.securityweek.com/critical-juniper-session-smart-conductor-flaw-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-11-26T13:04:06+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-133469",
@@ -157,21 +183,7 @@
    "kev": true,
    "epss": 0.0155,
    "cvss": 9.0,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-     "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-11-26T11:35:25+00:00"
-    },
-    {
-     "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-     "source": "The Hacker News",
-     "date": "2026-11-26T06:44:46+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-133323",
@@ -192,21 +204,7 @@
    "kev": true,
    "epss": 0.1242,
    "cvss": 10.0,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-     "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-11-26T11:35:25+00:00"
-    },
-    {
-     "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-     "source": "The Hacker News",
-     "date": "2026-11-26T06:44:46+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2025-41450",
@@ -269,21 +267,7 @@
    "kev": true,
    "epss": 0.0097,
    "cvss": 5.3,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-     "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-11-26T11:35:25+00:00"
-    },
-    {
-     "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-     "source": "The Hacker News",
-     "date": "2026-11-26T06:44:46+00:00"
-    }
-   ]
+   "sev": "high"
   },
   {
    "id": "CVE-2026-133275",
@@ -304,21 +288,7 @@
    "kev": true,
    "epss": 0.009,
    "cvss": 5.3,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-     "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-11-26T11:35:25+00:00"
-    },
-    {
-     "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-     "source": "The Hacker News",
-     "date": "2026-11-26T06:44:46+00:00"
-    }
-   ]
+   "sev": "high"
   },
   {
    "id": "CVE-2026-133311",
@@ -339,21 +309,7 @@
    "kev": true,
    "epss": 0.0113,
    "cvss": 5.9,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks",
-     "url": "https://www.securityweek.com/mitel-micollab-zero-days-exploited-in-suspected-ai-assisted-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-11-26T11:35:25+00:00"
-    },
-    {
-     "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-     "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-     "source": "The Hacker News",
-     "date": "2026-11-26T06:44:46+00:00"
-    }
-   ]
+   "sev": "high"
   },
   {
    "id": "CVE-2026-131914",
@@ -395,15 +351,7 @@
    "kev": true,
    "epss": 0.1398,
    "cvss": 9.8,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
-     "source": "The Hacker News",
-     "date": "2026-11-26T07:02:34+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-132224",
@@ -611,7 +559,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
    "kev": true,
-   "epss": 0.027,
+   "epss": 0.0655,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -970,7 +918,15 @@
    "kev": true,
    "epss": 0.0215,
    "cvss": 8.1,
-   "sev": "high"
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+     "source": "BleepingComputer",
+     "date": "2026-11-30T16:20:14+00:00"
+    }
+   ]
   },
   {
    "id": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",

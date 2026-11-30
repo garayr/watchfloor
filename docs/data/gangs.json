@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:18:32+00:00",
+ "generated_at": "2026-11-30T22:11:28+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -3277,124 +3277,6 @@
    "history_size": 48,
    "updated": "2026-11-14T00:39:34+00:00"
   },
-  "AuditTeam": {
-   "name": "AuditTeam",
-   "description": "AuditTeam is a small ransomware group with approximately 5 known victims, primarily targeting organizations in East and Southeast Asia across technology and manufacturing sectors, operating a data leak site consistent with double-extortion methodology.",
-   "aliases": [],
-   "first_seen": "2026-02-21",
-   "last_seen": "2026-10-31",
-   "victims_total": 65,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "RU",
-      "count": 19
-     },
-     {
-      "name": "IT",
-      "count": 9
-     },
-     {
-      "name": "KR",
-      "count": 5
-     },
-     {
-      "name": "GB",
-      "count": 4
-     },
-     {
-      "name": "AE",
-      "count": 2
-     },
-     {
-      "name": "AR",
-      "count": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "count": 12
-     },
-     {
-      "name": "Manufacturing",
-      "count": 5
-     },
-     {
-      "name": "Other",
-      "count": 4
-     },
-     {
-      "name": "Education",
-      "count": 2
-     },
-     {
-      "name": "Financial Services",
-      "count": 2
-     },
-     {
-      "name": "Professional Services",
-      "count": 2
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-11",
-     "count": 0
-    },
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 5
-    },
-    {
-     "month": "2026-05",
-     "count": 6
-    },
-    {
-     "month": "2026-06",
-     "count": 4
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 4
-    },
-    {
-     "month": "2026-09",
-     "count": 30
-    },
-    {
-     "month": "2026-10",
-     "count": 16
-    }
-   ],
-   "history_size": 65,
-   "updated": "2026-10-31T18:48:07+00:00"
-  },
   "Panzer": {
    "name": "Panzer",
    "description": null,
@@ -5157,147 +5039,6 @@
    "history_size": 70,
    "updated": "2026-11-26T22:17:55+00:00"
   },
-  "sarcoma": {
-   "name": "sarcoma",
-   "description": "Sarcoma is a ransomware group that debuted in October 2024, immediately ranking among the top three most active groups globally and surpassing 116 documented victims by mid-2025, targeting mid-market companies across manufacturing, retail, healthcare, legal, and business services with roughly 50% of victims in the United States.",
-   "aliases": [],
-   "first_seen": "2024-07-09",
-   "last_seen": "2026-10-31",
-   "victims_total": 144,
-   "cves": [],
-   "tools": [
-    "Advanced IP Scanner"
-   ],
-   "techniques": [
-    "Valid Accounts",
-    "Exploit Public-Facing Application",
-    "Trusted Relationship",
-    "Phishing",
-    "Phishing: Spearphishing Attachment",
-    "Scheduled Task/Job",
-    "Scheduled Task/Job: Cron",
-    "Obfuscated Files or Information",
-    "Modify Registry",
-    "Impair Defenses",
-    "Impair Defenses: Disable or Modify Tools",
-    "OS Credential Dumping",
-    "Remote System Discovery",
-    "File and Directory Discovery",
-    "System Location Discovery",
-    "System Location Discovery: System Language Discovery",
-    "Remote Services",
-    "Archive Collected Data",
-    "Exfiltration Over Web Service",
-    "Remote Access Tools"
-   ],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 32
-     },
-     {
-      "name": "IT",
-      "count": 15
-     },
-     {
-      "name": "CA",
-      "count": 13
-     },
-     {
-      "name": "DE",
-      "count": 12
-     },
-     {
-      "name": "AU",
-      "count": 8
-     },
-     {
-      "name": "BR",
-      "count": 7
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "count": 38
-     },
-     {
-      "name": "Manufacturing",
-      "count": 34
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "count": 16
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "count": 12
-     },
-     {
-      "name": "Technology",
-      "count": 11
-     },
-     {
-      "name": "Transportation",
-      "count": 9
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-11",
-     "count": 3
-    },
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 2
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 1
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 0
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 0
-    },
-    {
-     "month": "2026-09",
-     "count": 0
-    },
-    {
-     "month": "2026-10",
-     "count": 3
-    }
-   ],
-   "history_size": 144,
-   "updated": "2026-10-31T14:44:37+00:00"
-  },
   "HYFLOCK": {
    "name": "HYFLOCK",
    "description": null,
@@ -6282,8 +6023,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-11-04",
-   "last_seen": "2026-11-18",
-   "victims_total": 15,
+   "last_seen": "2026-11-30",
+   "victims_total": 20,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -6292,7 +6033,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 7
+      "count": 12
      },
      {
       "name": "AR",
@@ -6317,11 +6058,15 @@
     ],
     "sectors": [
      {
+      "name": "Retail & E-Commerce",
+      "count": 4
+     },
+     {
       "name": "Technology",
       "count": 4
      },
      {
-      "name": "Retail & E-Commerce",
+      "name": "Professional Services",
       "count": 3
      },
      {
@@ -6329,15 +6074,11 @@
       "count": 2
      },
      {
+      "name": "Transportation",
+      "count": 2
+     },
+     {
       "name": "Energy & Utilities",
-      "count": 1
-     },
-     {
-      "name": "Hospitality",
-      "count": 1
-     },
-     {
-      "name": "Other",
       "count": 1
      }
     ]
@@ -6389,11 +6130,11 @@
     },
     {
      "month": "2026-11",
-     "count": 15
+     "count": 20
     }
    ],
-   "history_size": 15,
-   "updated": "2026-11-18T18:00:02+00:00"
+   "history_size": 20,
+   "updated": "2026-11-30T22:11:28+00:00"
   },
   "medusalocker": {
    "name": "medusalocker",
@@ -8356,6 +8097,124 @@
    ],
    "history_size": 2,
    "updated": "2026-11-27T14:06:02+00:00"
+  },
+  "apt73": {
+   "name": "apt73",
+   "description": "A new ransomware group is said to have emerged in mid-April 2024, under the name 'APT73.' It's worth noting that the group reportedly self-proclaimed as an APT, which stands for 'Advanced Persistent Threat' in the cybersecurity field. According to research, much of the available information about the aforementioned group came from another ransomware group known as LockBit. Source: https://github.com/crocodyli/ThreatActors-TTPs",
+   "aliases": [],
+   "first_seen": "2024-04-05",
+   "last_seen": "2026-11-30",
+   "victims_total": 158,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "US",
+      "count": 21
+     },
+     {
+      "name": "GB",
+      "count": 19
+     },
+     {
+      "name": "BR",
+      "count": 9
+     },
+     {
+      "name": "FR",
+      "count": 7
+     },
+     {
+      "name": "IN",
+      "count": 7
+     },
+     {
+      "name": "AT",
+      "count": 6
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "count": 32
+     },
+     {
+      "name": "Technology",
+      "count": 28
+     },
+     {
+      "name": "Financial Services",
+      "count": 19
+     },
+     {
+      "name": "Government & Defense",
+      "count": 17
+     },
+     {
+      "name": "Healthcare",
+      "count": 13
+     },
+     {
+      "name": "Manufacturing",
+      "count": 10
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2025-12",
+     "count": 0
+    },
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 60
+    },
+    {
+     "month": "2026-05",
+     "count": 6
+    },
+    {
+     "month": "2026-06",
+     "count": 5
+    },
+    {
+     "month": "2026-07",
+     "count": 9
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 1
+    }
+   ],
+   "history_size": 158,
+   "updated": "2026-11-30T22:11:28+00:00"
   }
  }
 }
