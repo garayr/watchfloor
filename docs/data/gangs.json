@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:53:29+00:00",
+ "generated_at": "2026-12-02T08:23:41+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -1069,8 +1069,8 @@
    "description": "Initially observed in June 2022, the Play ransomware (a.k.a PlayCrypt) operates through double extortion, targeting numerous organizations in Latin America. Its Initial Access method is quite similar to other ransomwares, involving attacks such as Phishing, Exposed Services to the Internet, and Valid Account compromises. On April 19, 2023, the security company Symantec published two new tools developed by the Play group. These tools allow the malicious actor to enumerate and exfiltrate data from the internal network. The post mentions the following: 'Play threat actors use the.NET infostealer to enumerate software and services via WMI, WinRM, Remote Registry, and Remote Service. The malware checks for the existence of security and backup software, as well as remote administration tools and other programs, saving the information in.CSV files that are compressed into a.ZIP file for later manual exfiltration by threat actors.'Source: https://github.com/crocodyli/ThreatActors-TTPs",
    "aliases": [],
    "first_seen": "2022-11-26",
-   "last_seen": "2026-11-24",
-   "victims_total": 1357,
+   "last_seen": "2026-12-01",
+   "victims_total": 1364,
    "cves": [],
    "tools": [
     "HandleKatz",
@@ -1117,11 +1117,11 @@
     "countries": [
      {
       "name": "US",
-      "count": 961
+      "count": 966
      },
      {
       "name": "CA",
-      "count": 101
+      "count": 102
      },
      {
       "name": "GB",
@@ -1147,15 +1147,15 @@
      },
      {
       "name": "Professional Services",
-      "count": 306
+      "count": 307
      },
      {
       "name": "Technology",
-      "count": 174
+      "count": 175
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 102
+      "count": 103
      },
      {
       "name": "Transportation",
@@ -1168,10 +1168,6 @@
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 22
-    },
     {
      "month": "2026-01",
      "count": 35
@@ -1215,10 +1211,14 @@
     {
      "month": "2026-11",
      "count": 17
+    },
+    {
+     "month": "2026-12",
+     "count": 7
     }
    ],
-   "history_size": 1357,
-   "updated": "2026-11-25T02:46:54+00:00"
+   "history_size": 1364,
+   "updated": "2026-12-02T08:23:41+00:00"
   },
   "interlock": {
    "name": "interlock",
@@ -2667,8 +2667,8 @@
    "description": "Booba",
    "aliases": [],
    "first_seen": "2026-06-24",
-   "last_seen": "2026-11-17",
-   "victims_total": 70,
+   "last_seen": "2026-12-01",
+   "victims_total": 75,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -2677,11 +2677,15 @@
     "countries": [
      {
       "name": "US",
-      "count": 48
+      "count": 51
      },
      {
       "name": "CA",
       "count": 4
+     },
+     {
+      "name": "CH",
+      "count": 2
      },
      {
       "name": "ES",
@@ -2694,16 +2698,12 @@
      {
       "name": "MX",
       "count": 2
-     },
-     {
-      "name": "RU",
-      "count": 2
      }
     ],
     "sectors": [
      {
       "name": "Healthcare",
-      "count": 23
+      "count": 25
      },
      {
       "name": "Government & Defense",
@@ -2718,20 +2718,16 @@
       "count": 8
      },
      {
-      "name": "Technology",
-      "count": 5
+      "name": "Manufacturing",
+      "count": 6
      },
      {
-      "name": "Manufacturing",
-      "count": 3
+      "name": "Technology",
+      "count": 5
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -2775,10 +2771,14 @@
     {
      "month": "2026-11",
      "count": 16
+    },
+    {
+     "month": "2026-12",
+     "count": 5
     }
    ],
-   "history_size": 70,
-   "updated": "2026-11-18T01:35:50+00:00"
+   "history_size": 75,
+   "updated": "2026-12-02T08:23:41+00:00"
   },
   "Barracuda": {
    "name": "Barracuda",
@@ -6248,8 +6248,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-09-17",
-   "last_seen": "2026-11-17",
-   "victims_total": 23,
+   "last_seen": "2026-12-02",
+   "victims_total": 48,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -6258,7 +6258,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 20
+      "count": 40
      },
      {
       "name": "DE",
@@ -6267,40 +6267,40 @@
      {
       "name": "GB",
       "count": 1
+     },
+     {
+      "name": "IE",
+      "count": 1
      }
     ],
     "sectors": [
      {
       "name": "Healthcare",
-      "count": 12
+      "count": 27
      },
      {
       "name": "Manufacturing",
-      "count": 4
+      "count": 7
+     },
+     {
+      "name": "Professional Services",
+      "count": 5
      },
      {
       "name": "Financial Services",
       "count": 2
      },
      {
-      "name": "Energy & Utilities",
-      "count": 1
+      "name": "Other",
+      "count": 2
      },
      {
-      "name": "Hospitality",
-      "count": 1
-     },
-     {
-      "name": "Professional Services",
+      "name": "Agriculture and Food Production",
       "count": 1
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -6343,11 +6343,15 @@
     },
     {
      "month": "2026-11",
-     "count": 23
+     "count": 33
+    },
+    {
+     "month": "2026-12",
+     "count": 15
     }
    ],
-   "history_size": 23,
-   "updated": "2026-11-17T19:11:22+00:00"
+   "history_size": 48,
+   "updated": "2026-12-02T08:23:41+00:00"
   },
   "Black X": {
    "name": "Black X",
