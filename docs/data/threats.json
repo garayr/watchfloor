@@ -2,183 +2,203 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2248,
-  "c2_servers": 944,
+  "total_iocs": 2511,
+  "c2_servers": 1146,
   "families": [
    {
-    "name": "IClickFix",
-    "iocs": 265,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
-   },
-   {
-    "name": "Unknown Stealer",
-    "iocs": 98,
-    "c2": 28,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 95,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "stealler",
-    "iocs": 81,
+    "iocs": 97,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/py.stealler"
    },
    {
-    "name": "Remcos",
-    "iocs": 78,
-    "c2": 67,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+    "name": "Mirai",
+    "iocs": 79,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "AMOS",
-    "iocs": 61,
-    "c2": 25,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+    "name": "VShell",
+    "iocs": 67,
+    "c2": 15,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
     "name": "Vidar",
-    "iocs": 44,
-    "c2": 44,
+    "iocs": 54,
+    "c2": 54,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
-    "name": "AdaptixC2",
-    "iocs": 43,
-    "c2": 43,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 38,
+    "iocs": 43,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Jackskid",
-    "iocs": 28,
+    "name": "Remcos",
+    "iocs": 39,
+    "c2": 38,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+   },
+   {
+    "name": "Unknown Stealer",
+    "iocs": 39,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
+   {
+    "name": "PureRAT",
+    "iocs": 31,
     "c2": 28,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.jackskid"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat"
+   },
+   {
+    "name": "AMOS",
+    "iocs": 28,
+    "c2": 1,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 26,
+    "c2": 26,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 798,
+  "online": 879,
   "top_tags": [
    {
-    "name": "Mozi",
-    "count": 311
-   },
-   {
     "name": "github",
-    "count": 298
+    "count": 309
    },
    {
-    "name": "mirai",
-    "count": 246
+    "name": "Mozi",
+    "count": 247
    },
    {
     "name": "VSCode",
-    "count": 176
-   },
-   {
-    "name": "js",
-    "count": 176
+    "count": 165
    },
    {
     "name": "dakkatoni",
-    "count": 147
+    "count": 165
    },
    {
-    "name": "elf",
-    "count": 65
+    "name": "js",
+    "count": 165
    },
    {
     "name": "zip",
-    "count": 64
+    "count": 139
+   },
+   {
+    "name": "SmartLoader",
+    "count": 130
+   },
+   {
+    "name": "mirai",
+    "count": 128
    }
   ]
  },
  "ports": [
   {
-   "port": 6881,
-   "service": null,
-   "records": 242429,
-   "targets": 176,
-   "sources": 1690
-  },
-  {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 241583,
-   "targets": 236,
-   "sources": 3146
-  },
-  {
-   "port": 23,
-   "service": "Telnet",
-   "records": 145093,
-   "targets": 271,
-   "sources": 5074
+   "records": 196792,
+   "targets": 233,
+   "sources": 2873
   },
   {
    "port": 22,
    "service": "SSH",
-   "records": 124508,
-   "targets": 278,
-   "sources": 5340
-  },
-  {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 120698,
-   "targets": 249,
-   "sources": 1524
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 115731,
-   "targets": 250,
-   "sources": 1944
-  },
-  {
-   "port": 9000,
-   "service": null,
-   "records": 108423,
-   "targets": 226,
-   "sources": 951
+   "records": 186580,
+   "targets": 253,
+   "sources": 3872
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 102531,
-   "targets": 250,
-   "sources": 6242
+   "records": 150985,
+   "targets": 236,
+   "sources": 6626
   },
   {
-   "port": 7547,
-   "service": "Router management (TR-069)",
-   "records": 88146,
-   "targets": 205,
-   "sources": 595
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 103656,
+   "targets": 238,
+   "sources": 1435
   },
   {
    "port": 2222,
    "service": null,
-   "records": 46759,
-   "targets": 249,
-   "sources": 1874
+   "records": 97437,
+   "targets": 240,
+   "sources": 1701
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 90205,
+   "targets": 231,
+   "sources": 2107
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 86571,
+   "targets": 211,
+   "sources": 897
+  },
+  {
+   "port": 7547,
+   "service": "Router management (TR-069)",
+   "records": 69960,
+   "targets": 192,
+   "sources": 781
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 54267,
+   "targets": 254,
+   "sources": 3550
+  },
+  {
+   "port": 16767,
+   "service": null,
+   "records": 44000,
+   "targets": 46,
+   "sources": 2187
   }
  ],
- "ports_date": "2026-12-02",
+ "ports_date": "2026-12-03",
  "diary": [
+  {
+   "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
+   "url": "https://isc.sans.edu/diary/rss/33546",
+   "date": "2026-12-03T03:17:01+00:00"
+  },
+  {
+   "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
+   "url": "https://isc.sans.edu/diary/rss/33572",
+   "date": "2026-12-03T02:00:03+00:00"
+  },
+  {
+   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
+   "url": "https://isc.sans.edu/diary/rss/33570",
+   "date": "2026-12-02T20:15:39+00:00"
+  },
+  {
+   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
+   "url": "https://isc.sans.edu/diary/rss/33562",
+   "date": "2026-12-02T19:03:55+00:00"
+  },
   {
    "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
    "url": "https://isc.sans.edu/diary/rss/33566",
@@ -188,29 +208,78 @@
    "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
    "url": "https://isc.sans.edu/diary/rss/33564",
    "date": "2026-12-01T13:13:06+00:00"
-  },
-  {
-   "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/rss/33562",
-   "date": "2026-12-01T08:46:04+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Tuesday, December 1st, 2026 https://isc.sans.edu/podcastdetail/10198, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/rss/33560",
-   "date": "2026-12-01T02:00:02+00:00"
-  },
-  {
-   "title": "Backdoored PHP Obfuscator, (Sun, Nov 29th)",
-   "url": "https://isc.sans.edu/diary/rss/33556",
-   "date": "2026-11-30T16:34:34+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Monday, November 30th, 2026 https://isc.sans.edu/podcastdetail/10196, (Mon, Nov 30th)",
-   "url": "https://isc.sans.edu/diary/rss/33558",
-   "date": "2026-11-30T02:00:03+00:00"
   }
  ],
  "pulses": [
+  {
+   "name": "Risk Alert: Widespread Propagation of the FlyLegit Botnet",
+   "summary": "In September 2026, CNCERT and security researchers identified the continued spread of FlyLegit, a sophisticated botnet targeting Linux servers and IoT devices to launch DDoS attacks. Named after the attackers' Telegram…",
+   "date": "2026-12-02T14:43:07+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "FlyLegit"
+   ],
+   "countries": [
+    "China"
+   ],
+   "industries": [],
+   "tags": [
+    "linux",
+    "telnet scanning",
+    "iot devices",
+    "cve-2018-10561",
+    "flylegit",
+    "ddos"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b102e7ba314d0ffad4eb7d0"
+  },
+  {
+   "name": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
+   "summary": "A comprehensive investigation of 3.27 million Hugging Face repositories uncovered five malicious GGUF model files containing hidden malware, downloaded 2,428 times. The attack exploits chat template poisoning by…",
+   "date": "2026-12-01T18:47:59+00:00",
+   "author": "AlienVault",
+   "adversary": "Mir2k",
+   "malware": [
+    "ollie"
+   ],
+   "countries": [],
+   "industries": [
+    "Technology"
+   ],
+   "tags": [
+    "ollie rat",
+    "hugging face",
+    "llm poisoning",
+    "gguf"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b0f165f07d50c11f339b3bf"
+  },
+  {
+   "name": "One Gate, Many Payloads: A Dual-Use Kit for Phishing and Remote Access",
+   "summary": "An investigation revealed that six apparently separate cybercrime campaigns were actually components of a single dual-purpose kit operating across more than 3,000 domains. The platform delivers either credential…",
+   "date": "2026-12-01T18:47:11+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [
+    "Netherlands",
+    "Spain",
+    "United Kingdom of Great Britain and Northern Ireland"
+   ],
+   "industries": [
+    "Finance",
+    "Defense",
+    "Manufacturing"
+   ],
+   "tags": [
+    "docusign phishing",
+    "ecard campaign",
+    "cloudflare impersonation",
+    "screenconnect"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b0f162f864d8b27934c7eae"
+  },
   {
    "name": "Silent takeover: New Android malware secretly streams screens",
    "summary": "In September 2026, researchers discovered TZRat, a sophisticated Android Remote Access Trojan targeting financial information in Romania and UAE. The malware exploits Android Debug Bridge to gain shell-level privileges…",
@@ -435,84 +504,13 @@
     "phishing"
    ],
    "url": "https://otx.alienvault.com/pulse/6b0e1e671c17f3e90e6776b0"
-  },
-  {
-   "name": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
-   "summary": "A sustained 18-month campaign by TGR-STA-1128 (CyberAv3ngers, Storm-0784) targeted internet-exposed industrial control systems in U.S. and UK water, wastewater and energy sectors. The group evolved from HMI defacement…",
-   "date": "2026-12-01T00:05:18+00:00",
-   "author": "AlienVault",
-   "adversary": "TGR-STA-1128",
-   "malware": [],
-   "countries": [
-    "United States of America",
-    "United Kingdom of Great Britain and Northern Ireland"
-   ],
-   "industries": [
-    "Energy",
-    "Government"
-   ],
-   "tags": [
-    "water systems",
-    "critical infrastructure",
-    "plc",
-    "scada",
-    "ics",
-    "storm-0784"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0e0f3e43419bd34214ed65"
-  },
-  {
-   "name": "Tools to Defeat AI-Assisted Reverse Engineering: Analysis of BLA (Blind LLM Agents) Obfuscator",
-   "summary": "An open-source obfuscator named BLA (Blind LLM Agents) has emerged as a tool to defeat AI-assisted reverse engineering, promoted as intellectual property protection. Analysis revealed that BLA's parser-exhaustion traps…",
-   "date": "2026-11-30T20:07:37+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "KREMLIN",
-    "AVSync"
-   ],
-   "countries": [],
-   "industries": [
-    "Finance"
-   ],
-   "tags": [
-    "parser exhaustion",
-    "bla",
-    "dll sideloading",
-    "avsync",
-    "obfuscator",
-    "browser extension"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0dd789050cea582e87b90f"
-  },
-  {
-   "name": "Greedyrat Turns Android TV Boxes Into a Money-Printing Cloud Phone Farm & Proxyjacking Empire",
-   "summary": "A new botnet targeting Android TV boxes, dubbed GreedyRat, has been active since at least 2022. The malware transforms compromised devices into commercialized distributed network infrastructure by embedding 6-8…",
-   "date": "2026-11-30T14:53:04+00:00",
-   "author": "AlienVault",
-   "adversary": "GreedyRat",
-   "malware": [
-    "GreedyRat",
-    "daemon12138"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "residential proxy",
-    "docker virtualization",
-    "android tv boxes",
-    "cloud phone farm",
-    "firmware compromise",
-    "greedyrat"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0d8dd08c3e0a8ae9f17183"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-02T08:23:41+00:00",
-  "sans": "2026-12-02T08:23:41+00:00",
-  "otx": "2026-12-02T08:23:41+00:00",
-  "urlhaus": "2026-12-02T08:23:41+00:00"
+  "threatfox": "2026-12-03T10:26:54+00:00",
+  "sans": "2026-12-03T10:26:54+00:00",
+  "otx": "2026-12-03T10:26:54+00:00",
+  "urlhaus": "2026-12-03T10:26:54+00:00"
  },
- "generated_at": "2026-12-02T08:23:41+00:00"
+ "generated_at": "2026-12-03T10:26:54+00:00"
 }

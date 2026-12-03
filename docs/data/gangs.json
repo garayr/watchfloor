@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:23:41+00:00",
+ "generated_at": "2026-12-03T10:26:54+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -508,8 +508,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-08-10",
-   "last_seen": "2026-11-13",
-   "victims_total": 61,
+   "last_seen": "2026-12-03",
+   "victims_total": 63,
    "cves": [
     {
      "id": "CVE-2026-50751",
@@ -548,15 +548,15 @@
      },
      {
       "name": "US",
-      "count": 5
+      "count": 6
+     },
+     {
+      "name": "DE",
+      "count": 4
      },
      {
       "name": "IT",
       "count": 4
-     },
-     {
-      "name": "DE",
-      "count": 3
      },
      {
       "name": "AR",
@@ -573,11 +573,11 @@
       "count": 14
      },
      {
-      "name": "Government & Defense",
-      "count": 7
+      "name": "Transportation",
+      "count": 9
      },
      {
-      "name": "Transportation",
+      "name": "Government & Defense",
       "count": 7
      },
      {
@@ -595,10 +595,6 @@
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -641,11 +637,15 @@
     },
     {
      "month": "2026-11",
+     "count": 2
+    },
+    {
+     "month": "2026-12",
      "count": 1
     }
    ],
-   "history_size": 61,
-   "updated": "2026-11-13T19:56:59+00:00"
+   "history_size": 63,
+   "updated": "2026-12-03T10:26:54+00:00"
   },
   "rhysida": {
    "name": "rhysida",
@@ -3536,8 +3536,8 @@
    "description": "A former Conti team aka Chatty Spider and UNC3753",
    "aliases": [],
    "first_seen": "2022-06-07",
-   "last_seen": "2026-11-25",
-   "victims_total": 217,
+   "last_seen": "2026-12-02",
+   "victims_total": 222,
    "cves": [],
    "tools": [
     "Rclone",
@@ -3562,18 +3562,18 @@
     "countries": [
      {
       "name": "US",
-      "count": 139
+      "count": 140
      },
      {
       "name": "DE",
-      "count": 5
-     },
-     {
-      "name": "CA",
-      "count": 2
+      "count": 6
      },
      {
       "name": "GB",
+      "count": 3
+     },
+     {
+      "name": "CA",
       "count": 2
      },
      {
@@ -3584,7 +3584,7 @@
     "sectors": [
      {
       "name": "Professional Services",
-      "count": 107
+      "count": 110
      },
      {
       "name": "Financial Services",
@@ -3595,12 +3595,12 @@
       "count": 3
      },
      {
-      "name": "Manufacturing",
+      "name": "Energy & Utilities",
       "count": 2
      },
      {
-      "name": "Energy & Utilities",
-      "count": 1
+      "name": "Manufacturing",
+      "count": 2
      },
      {
       "name": "Retail & E-Commerce",
@@ -3609,10 +3609,6 @@
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 2
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -3655,11 +3651,15 @@
     },
     {
      "month": "2026-11",
-     "count": 32
+     "count": 34
+    },
+    {
+     "month": "2026-12",
+     "count": 3
     }
    ],
-   "history_size": 217,
-   "updated": "2026-11-26T03:31:29+00:00"
+   "history_size": 222,
+   "updated": "2026-12-03T10:26:54+00:00"
   },
   "Global Secret Group": {
    "name": "Global Secret Group",
@@ -4277,142 +4277,6 @@
    ],
    "history_size": 15,
    "updated": "2026-11-24T18:36:35+00:00"
-  },
-  "payload": {
-   "name": "payload",
-   "description": "Payload is a ransomware group that emerged in early 2026, using Babuk-derived source code targeting both Windows and ESXi systems with cross-platform double-extortion attacks against healthcare, energy, real estate, and agriculture sectors, claiming 12 victims across seven countries within hours of launching its leak site.",
-   "aliases": [],
-   "first_seen": "2026-02-17",
-   "last_seen": "2026-11-03",
-   "victims_total": 87,
-   "cves": [
-    {
-     "id": "CVE-2026-19118",
-     "cvss": null,
-     "label": null
-    }
-   ],
-   "tools": [],
-   "techniques": [
-    "Native API",
-    "Obfuscated Files or Information",
-    "File Deletion",
-    "Execution Guardrails",
-    "Process Discovery",
-    "System Information Discovery",
-    "File and Directory Discovery",
-    "Data Encrypted for Impact",
-    "Service Stop",
-    "Inhibit System Recovery",
-    "Disable or Modify Tools"
-   ],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "DE",
-      "count": 14
-     },
-     {
-      "name": "CH",
-      "count": 7
-     },
-     {
-      "name": "US",
-      "count": 5
-     },
-     {
-      "name": "PH",
-      "count": 4
-     },
-     {
-      "name": "SG",
-      "count": 4
-     },
-     {
-      "name": "EG",
-      "count": 3
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "count": 23
-     },
-     {
-      "name": "Professional Services",
-      "count": 10
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "count": 10
-     },
-     {
-      "name": "Financial Services",
-      "count": 6
-     },
-     {
-      "name": "Education",
-      "count": 5
-     },
-     {
-      "name": "Energy & Utilities",
-      "count": 5
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 2
-    },
-    {
-     "month": "2026-03",
-     "count": 21
-    },
-    {
-     "month": "2026-04",
-     "count": 18
-    },
-    {
-     "month": "2026-05",
-     "count": 9
-    },
-    {
-     "month": "2026-06",
-     "count": 12
-    },
-    {
-     "month": "2026-07",
-     "count": 6
-    },
-    {
-     "month": "2026-08",
-     "count": 6
-    },
-    {
-     "month": "2026-09",
-     "count": 1
-    },
-    {
-     "month": "2026-10",
-     "count": 11
-    },
-    {
-     "month": "2026-11",
-     "count": 1
-    }
-   ],
-   "history_size": 87,
-   "updated": "2026-11-03T08:36:15+00:00"
   },
   "bravox": {
    "name": "bravox",
@@ -8076,6 +7940,88 @@
    ],
    "history_size": 158,
    "updated": "2026-11-30T22:11:28+00:00"
+  },
+  "Redwire": {
+   "name": "Redwire",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "victims_total": 4,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "US",
+      "count": 4
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "count": 3
+     },
+     {
+      "name": "Financial Services",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 4
+    }
+   ],
+   "history_size": 4,
+   "updated": "2026-12-03T10:26:54+00:00"
   }
  }
 }

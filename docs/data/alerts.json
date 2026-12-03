@@ -1,6 +1,18 @@
 {
  "alerts": [
   {
+   "id": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "date": "2026-12-02",
+   "src": "NCSC",
+   "vendor": "NCSC",
+   "title": "NCSC advises urgent action on migration to post-quantum cryptography",
+   "detail": "US advisory on migration to post-quantum cryptography highlights the importance of the NCSC's timelines for organisations to prepare their transition.",
+   "todo": "Read the advisory for affected products and mitigations.",
+   "cves": [],
+   "url": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
+   "sev": "medium"
+  },
+  {
    "id": "CVE-2026-61500",
    "date": "2026-11-30",
    "src": "CISA",
@@ -17,23 +29,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
    "kev": true,
-   "epss": 0.0598,
+   "epss": 0.0645,
    "cvss": 9.3,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "CISA orders federal agencies to patch HFS servers by Thursday",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
-     "source": "BleepingComputer",
-     "date": "2026-12-01T13:08:08+00:00"
-    },
-    {
-     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-     "source": "The Hacker News",
-     "date": "2026-12-01T05:10:24+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-125160",
@@ -52,23 +50,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
    "kev": true,
-   "epss": 0.0112,
+   "epss": 0.0086,
    "cvss": 6.3,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Typo3 CMS Vulnerability Exploited in Attacks",
-     "url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-12-01T13:27:50+00:00"
-    },
-    {
-     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
-     "source": "The Hacker News",
-     "date": "2026-12-01T05:10:24+00:00"
-    }
-   ]
+   "sev": "high"
   },
   {
    "id": "CVE-2026-129243",
@@ -129,7 +113,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
    "kev": true,
-   "epss": 0.2124,
+   "epss": 0.2274,
    "cvss": 8.6,
    "sev": "high"
   },
@@ -150,7 +134,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-103406",
    "kev": true,
-   "epss": 0.0175,
+   "epss": 0.0182,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -948,23 +932,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977",
    "kev": true,
-   "epss": 0.0805,
+   "epss": 0.5707,
    "cvss": 8.1,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching",
-     "url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-     "source": "SecurityWeek",
-     "date": "2026-12-01T10:59:57+00:00"
-    },
-    {
-     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
-     "source": "The Hacker News",
-     "date": "2026-12-01T06:20:22+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
