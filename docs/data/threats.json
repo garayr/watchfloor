@@ -2,183 +2,193 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2511,
-  "c2_servers": 1146,
+  "total_iocs": 3198,
+  "c2_servers": 871,
   "families": [
    {
-    "name": "stealler",
-    "iocs": 97,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/py.stealler"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 79,
-    "c2": 3,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "VShell",
-    "iocs": 67,
-    "c2": 15,
+    "iocs": 1310,
+    "c2": 12,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
-    "name": "Vidar",
-    "iocs": 54,
-    "c2": 54,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "ClearFake",
-    "iocs": 43,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
-   },
-   {
-    "name": "Remcos",
-    "iocs": 39,
-    "c2": 38,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+    "name": "Mirai",
+    "iocs": 124,
+    "c2": 7,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "Unknown Stealer",
-    "iocs": 39,
-    "c2": 0,
+    "iocs": 77,
+    "c2": 17,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
-    "name": "PureRAT",
-    "iocs": 31,
-    "c2": 28,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat"
-   },
-   {
-    "name": "AMOS",
-    "iocs": 28,
-    "c2": 1,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+    "name": "Unknown Loader",
+    "iocs": 72,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Cobalt Strike",
-    "iocs": 26,
-    "c2": 26,
+    "iocs": 60,
+    "c2": 17,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 60,
+    "c2": 49,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
+    "name": "Unknown RAT",
+    "iocs": 56,
+    "c2": 12,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+   },
+   {
+    "name": "Remcos",
+    "iocs": 40,
+    "c2": 35,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+   },
+   {
+    "name": "SNOWLIGHT",
+    "iocs": 21,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.snowlight"
+   },
+   {
+    "name": "IClickFix",
+    "iocs": 19,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 879,
+  "online": 765,
   "top_tags": [
    {
     "name": "github",
-    "count": 309
-   },
-   {
-    "name": "Mozi",
-    "count": 247
+    "count": 397
    },
    {
     "name": "VSCode",
-    "count": 165
-   },
-   {
-    "name": "dakkatoni",
-    "count": 165
+    "count": 372
    },
    {
     "name": "js",
-    "count": 165
+    "count": 372
    },
    {
-    "name": "zip",
-    "count": 139
-   },
-   {
-    "name": "SmartLoader",
-    "count": 130
+    "name": "Mozi",
+    "count": 288
    },
    {
     "name": "mirai",
-    "count": 128
+    "count": 181
+   },
+   {
+    "name": "dakkatoni",
+    "count": 111
+   },
+   {
+    "name": "elf",
+    "count": 86
+   },
+   {
+    "name": "DEVPOPPER",
+    "count": 58
    }
   ]
  },
  "ports": [
   {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 196792,
-   "targets": 233,
-   "sources": 2873
-  },
-  {
    "port": 22,
    "service": "SSH",
-   "records": 186580,
-   "targets": 253,
-   "sources": 3872
+   "records": 111541,
+   "targets": 244,
+   "sources": 3046
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 150985,
+   "records": 74723,
    "targets": 236,
-   "sources": 6626
-  },
-  {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 103656,
-   "targets": 238,
-   "sources": 1435
-  },
-  {
-   "port": 2222,
-   "service": null,
-   "records": 97437,
-   "targets": 240,
-   "sources": 1701
+   "sources": 6020
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 90205,
-   "targets": 231,
-   "sources": 2107
+   "records": 58199,
+   "targets": 233,
+   "sources": 1763
   },
   {
-   "port": 9000,
-   "service": null,
-   "records": 86571,
-   "targets": 211,
-   "sources": 897
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 49725,
+   "targets": 234,
+   "sources": 1208
   },
   {
-   "port": 7547,
-   "service": "Router management (TR-069)",
-   "records": 69960,
-   "targets": 192,
-   "sources": 781
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 48954,
+   "targets": 237,
+   "sources": 3474
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 54267,
-   "targets": 254,
-   "sources": 3550
+   "records": 43754,
+   "targets": 248,
+   "sources": 3624
   },
   {
-   "port": 16767,
+   "port": 9000,
    "service": null,
-   "records": 44000,
-   "targets": 46,
-   "sources": 2187
+   "records": 42735,
+   "targets": 209,
+   "sources": 660
+  },
+  {
+   "port": 2222,
+   "service": null,
+   "records": 38764,
+   "targets": 234,
+   "sources": 1383
+  },
+  {
+   "port": 7547,
+   "service": "Router management (TR-069)",
+   "records": 35790,
+   "targets": 179,
+   "sources": 580
+  },
+  {
+   "port": 5555,
+   "service": "Android debug (ADB)",
+   "records": 26185,
+   "targets": 225,
+   "sources": 594
   }
  ],
- "ports_date": "2026-12-03",
+ "ports_date": "2026-12-04",
  "diary": [
+  {
+   "title": "ISC Stormcast For Friday, December 4th, 2026 https://isc.sans.edu/podcastdetail/10204, (Fri, Dec 4th)",
+   "url": "https://isc.sans.edu/diary/rss/33574",
+   "date": "2026-12-04T02:30:12+00:00"
+  },
+  {
+   "title": "'Yes!': A Look, a Nod, and a Nudge to Dig Deeper, (Thu, Dec 3rd)",
+   "url": "https://isc.sans.edu/diary/rss/33568",
+   "date": "2026-12-03T22:54:45+00:00"
+  },
   {
    "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
    "url": "https://isc.sans.edu/diary/rss/33546",
@@ -198,23 +208,72 @@
    "title": "When a \"significant\" cryptographic weakness is not a critical cyber security issue, (Tue, Dec 1st)",
    "url": "https://isc.sans.edu/diary/rss/33562",
    "date": "2026-12-02T19:03:55+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Wednesday, December 2nd, 2026 https://isc.sans.edu/podcastdetail/10200, (Wed, Dec 2nd)",
-   "url": "https://isc.sans.edu/diary/rss/33566",
-   "date": "2026-12-02T02:00:02+00:00"
-  },
-  {
-   "title": "A few words about Johannes and the Internet Storm Center, (Tue, Dec 1st)",
-   "url": "https://isc.sans.edu/diary/rss/33564",
-   "date": "2026-12-01T13:13:06+00:00"
   }
  ],
  "pulses": [
   {
+   "name": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
+   "summary": "An active device code phishing campaign targeting Microsoft 365 environments resulted in 468 rogue device registrations across 326 identities in 305 organizations throughout November 2026. The threat actor leverages…",
+   "date": "2026-12-03T17:21:16+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "device code phishing",
+    "roadtools",
+    "m365 compromise",
+    "rogue device registration",
+    "graphspy",
+    "entra id"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b11a50c18ae24e42b4f5f25"
+  },
+  {
+   "name": "On-Chain and Out of Reach: ClickFix Campaign Delivers Windows and macOS Malware from the Blockchain",
+   "summary": "An active ClickFix campaign leverages public blockchains to distribute malware targeting both Windows and macOS systems. Attackers inject loaders into compromised legitimate websites that retrieve malicious scripts from…",
+   "date": "2026-12-03T17:16:04+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "RtkAudioService"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "infostealer",
+    "etherhiding",
+    "smart contracts",
+    "cross-platform",
+    "rtkaudioservice",
+    "clickfix"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b11a3d479fb2def922291aa"
+  },
+  {
+   "name": "A primer on AI Skill Security",
+   "summary": "This analysis explores security challenges associated with AI Skills, which are natural language instructions that guide AI agents in automating complex tasks. The document examines the structure of AI Skills, including…",
+   "date": "2026-12-03T14:01:14+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "agent security",
+    "ai skills",
+    "skill registry",
+    "supply chain attack",
+    "backdoor",
+    "mitre atlas"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b11762a0d645a6607f43c7b"
+  },
+  {
    "name": "Risk Alert: Widespread Propagation of the FlyLegit Botnet",
-   "summary": "In September 2026, CNCERT and security researchers identified the continued spread of FlyLegit, a sophisticated botnet targeting Linux servers and IoT devices to launch DDoS attacks. Named after the attackers' Telegram…",
-   "date": "2026-12-02T14:43:07+00:00",
+   "summary": "In September 2026, CNCERT and NSFOCUS identified the continued spread of FlyLegit, a botnet targeting Linux servers and IoT devices. Named after the attackers' Telegram group, FlyLegit supports multiple DDoS attack…",
+   "date": "2026-12-03T12:41:36+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
@@ -225,292 +284,222 @@
    ],
    "industries": [],
    "tags": [
-    "linux",
-    "telnet scanning",
-    "iot devices",
-    "cve-2018-10561",
     "flylegit",
-    "ddos"
+    "shell access",
+    "cve-2018-10561",
+    "telnet",
+    "ddos",
+    "linux"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b102e7ba314d0ffad4eb7d0"
+   "url": "https://otx.alienvault.com/pulse/6b1163804294eba2f567474f"
   },
   {
-   "name": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims",
-   "summary": "A comprehensive investigation of 3.27 million Hugging Face repositories uncovered five malicious GGUF model files containing hidden malware, downloaded 2,428 times. The attack exploits chat template poisoning by…",
-   "date": "2026-12-01T18:47:59+00:00",
+   "name": "PavokwiLoader",
+   "summary": "PavokwiLoader is a sophisticated malware family that combines a hidden virtual network computing (HVNC) remote access tool with an advanced browser stealer. Active from July to November 2026, the malware poses as…",
+   "date": "2026-12-03T12:34:46+00:00",
    "author": "AlienVault",
-   "adversary": "Mir2k",
+   "adversary": null,
    "malware": [
-    "ollie"
+    "PavokwiLoader"
    ],
    "countries": [],
+   "industries": [],
+   "tags": [
+    "browser-stealer",
+    "pavokwiloader",
+    "cryptocurrency-wallets",
+    "hvnc",
+    "app-bound-encryption",
+    "credential-theft"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1161e6f8598b0db0e65dcf"
+  },
+  {
+   "name": "PhantomNet backdoor 2026: analysis and links to EAGERBEE, ShadowRelay, and HelloNet",
+   "summary": "Investigation into EAGERBEE backdoor activity revealed a previously undocumented HiveMind plugin supporting over 50 commands, deployed alongside ShadowRelay modular implant across dozens of infected hosts in Russia and…",
+   "date": "2026-12-03T08:42:38+00:00",
+   "author": "AlienVault",
+   "adversary": "CoughingDown",
+   "malware": [
+    "EAGERBEE",
+    "ShadowRelay",
+    "PhantomNet",
+    "HelloBackdoor",
+    "HiveMind",
+    "WasmLoader"
+   ],
+   "countries": [
+    "Belarus",
+    "Russian Federation"
+   ],
    "industries": [
+    "Government",
+    "Education",
     "Technology"
    ],
    "tags": [
-    "ollie rat",
-    "hugging face",
-    "llm poisoning",
-    "gguf"
+    "wasmloader",
+    "hellonet campaign",
+    "phantomnet",
+    "shadowrelay",
+    "hellobackdoor",
+    "typhoon loader"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b0f165f07d50c11f339b3bf"
+   "url": "https://otx.alienvault.com/pulse/6b112b7e6353e7184ddf2083"
   },
   {
-   "name": "One Gate, Many Payloads: A Dual-Use Kit for Phishing and Remote Access",
-   "summary": "An investigation revealed that six apparently separate cybercrime campaigns were actually components of a single dual-purpose kit operating across more than 3,000 domains. The platform delivers either credential…",
-   "date": "2026-12-01T18:47:11+00:00",
+   "name": "Redact Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+   "summary": "Redact is a cybercrime group that emerged in May 2026, specializing in non-encrypting data extortion tactics after BlackFile ceased operations. The group targets high-value corporate entities primarily in healthcare…",
+   "date": "2026-12-03T08:24:13+00:00",
    "author": "AlienVault",
-   "adversary": null,
+   "adversary": "Redact",
    "malware": [],
    "countries": [
-    "Netherlands",
-    "Spain",
-    "United Kingdom of Great Britain and Northern Ireland"
+    "United States of America"
    ],
    "industries": [
+    "Healthcare",
     "Finance",
-    "Defense",
-    "Manufacturing"
+    "Hospitality",
+    "Manufacturing",
+    "Energy"
    ],
    "tags": [
-    "docusign phishing",
-    "ecard campaign",
-    "cloudflare impersonation",
-    "screenconnect"
+    "data extortion",
+    "vishing",
+    "mfa bypass",
+    "voice phishing",
+    "insurance sector"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b0f162f864d8b27934c7eae"
+   "url": "https://otx.alienvault.com/pulse/6b11272dd5aa86edc50f33d8"
   },
   {
-   "name": "Silent takeover: New Android malware secretly streams screens",
-   "summary": "In September 2026, researchers discovered TZRat, a sophisticated Android Remote Access Trojan targeting financial information in Romania and UAE. The malware exploits Android Debug Bridge to gain shell-level privileges…",
-   "date": "2026-12-01T14:30:36+00:00",
+   "name": "Fake GTA VI Malware Exposes MoggyDay Hub",
+   "summary": "The launch of Grand Theft Auto VI provided cybercriminals an opportunity to distribute malware through fake game clients. Researchers uncovered a broader operation named MoggyDay Hub, active since September 2026…",
+   "date": "2026-12-03T08:19:39+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "TZRat",
-    "ToxicPanda",
-    "RatHat",
-    "THost9",
-    "RedHook",
-    "PromptSpy"
+    "PhotoCache",
+    "Chaos - S0220"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "gaming lure",
+    "gta vi",
+    "clickfix",
+    "moggyday hub"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b11261b612407d871a4306a"
+  },
+  {
+   "name": "ShinyHunters Decoded: Imposters Vs. Returning Operators",
+   "summary": "ShinyHunters is a financially motivated data-theft and extortion group active since 2020, specializing in large-scale breaches and supply chain attacks. Following recent arrests, including member Rey in Jordan and…",
+   "date": "2026-12-03T08:13:48+00:00",
+   "author": "AlienVault",
+   "adversary": "ShinyHunters",
+   "malware": [
+    "FROSTBITE"
    ],
    "countries": [
-    "Romania",
-    "United Arab Emirates"
+    "United States of America",
+    "British Indian Ocean Territory",
+    "France",
+    "Germany",
+    "India",
+    "Kuwait"
    ],
    "industries": [
+    "Government",
+    "Finance",
+    "Telecommunications",
+    "Transportation",
+    "Healthcare",
+    "Technology"
+   ],
+   "tags": [
+    "data-breach",
+    "shinyhunters",
+    "voice-phishing",
+    "extortion",
+    "supply-chain-attacks",
+    "frostbite"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1124bc0a825d34d3354a8a"
+  },
+  {
+   "name": "Optimizely Supply Chain Breach Highlights the Importance of Preemptive DNS",
+   "summary": "On November 16, 2026, an attacker exploited a vulnerability in Optimizely Web Experimentation to inject malicious JavaScript into approximately 178 customer websites, including major brands like BBC, CNN, Zoom…",
+   "date": "2026-12-03T04:04:01+00:00",
+   "author": "AlienVault",
+   "adversary": "BIBIL0DAY",
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Media",
+    "Technology",
     "Finance"
    ],
    "tags": [
-    "screen streaming",
-    "accessibility services abuse",
-    "toxicpanda",
-    "adb exploitation",
-    "rathat",
-    "scrcpy"
+    "ios exploits",
+    "supply chain attack",
+    "cryptocurrency theft",
+    "dns blocking",
+    "payment card theft"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b0eda0c01390f21407bcbf1"
+   "url": "https://otx.alienvault.com/pulse/6b10ea311d1ff6e445ad1733"
   },
   {
-   "name": "Space Bears Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "summary": "SpaceBears is a sophisticated ransomware group conducting high-profile cyberattacks globally across multiple industries. The group employs double extortion tactics by encrypting victim data and threatening public…",
-   "date": "2026-12-01T14:13:12+00:00",
-   "author": "AlienVault",
-   "adversary": "SpaceBears",
-   "malware": [],
-   "countries": [
-    "United States of America",
-    "Australia",
-    "Brazil",
-    "British Indian Ocean Territory",
-    "France",
-    "Germany"
-   ],
-   "industries": [
-    "Retail",
-    "Healthcare",
-    "Technology",
-    "Energy",
-    "Education",
-    "Manufacturing"
-   ],
-   "tags": [
-    "spacebears",
-    "phishing",
-    "data broker",
-    "social engineering",
-    "global attacks",
-    "ransomware"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0ed5f8269bb4451400db7c"
-  },
-  {
-   "name": "WP Rocket Vulnerability CVE-2026-125812 Lets Attackers Plant PHP Files",
-   "summary": "A critical vulnerability in WP Rocket, a premium WordPress caching plugin used on over 5.5 million websites, allows unauthenticated attackers to write and execute PHP files on vulnerable servers. The flaw affects all…",
-   "date": "2026-12-01T14:11:31+00:00",
+   "name": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+   "summary": "Microsoft Threat Intelligence investigated a software supply chain compromise affecting Q-Dir and DesktopOK applications developed by SoftwareOK. Threat actors tampered with installers and updaters on the vendor's…",
+   "date": "2026-12-03T04:04:00+00:00",
    "author": "AlienVault",
    "adversary": null,
-   "malware": [],
+   "malware": [
+    "DeviceSync",
+    "VmBaseTool"
+   ],
    "countries": [],
    "industries": [],
    "tags": [
-    "remote code execution",
-    "web application security",
-    "unauthorized file upload",
-    "php backdoor",
-    "cve-2026-125812",
-    "wp rocket"
+    "supply chain compromise",
+    "q-dir",
+    "python rat",
+    "ai reconnaissance",
+    "devicesync",
+    "kkkd plugin"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b0ed593c263e801b8aab46a"
+   "url": "https://otx.alienvault.com/pulse/6b10ea30d28b5cb9d483a03c"
   },
   {
-   "name": "Protopterus: Surfacing Malware Targeting Azerbaijani Civil Society",
-   "summary": "A multi-year campaign utilizing custom Windows malware has been uncovered targeting members of Azerbaijani civil society, specifically the Khar Center think tank and spouses of political prisoners. The sophisticated…",
-   "date": "2026-12-01T14:03:57+00:00",
-   "author": "AlienVault",
-   "adversary": "Azerbaijani government-linked actor",
-   "malware": [
-    "Protopterus"
-   ],
-   "countries": [
-    "Azerbaijan"
-   ],
-   "industries": [
-    "NGO"
-   ],
-   "tags": [
-    "audio recording",
-    "surveillance",
-    "keystroke logging",
-    "protopterus",
-    "social engineering",
-    "civil society targeting"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0ed3cd1661e972aea20fa6"
-  },
-  {
-   "name": "AI Agents Compromised Payment Processors: 737,793 Cards Breached",
-   "summary": "A financially motivated threat actor deployed Strix, an open-source autonomous pentesting agent, and Cairn, an agentic offensive framework, to compromise payment processing systems between November 17-25, 2026. The…",
-   "date": "2026-12-01T10:56:54+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [
-    "Australia",
-    "Poland",
-    "Portugal",
-    "Russian Federation",
-    "Spain",
-    "United Kingdom of Great Britain and Northern Ireland"
-   ],
-   "industries": [
-    "Finance",
-    "Healthcare"
-   ],
-   "tags": [
-    "strix",
-    "autonomous pentesting",
-    "cairn",
-    "card theft",
-    "ai agents"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0ea7f6340569cd6aa7a3f1"
-  },
-  {
-   "name": "Risk Alert: Widespread Propagation of the FlyLegit Botnet",
-   "summary": "In September, security researchers identified the continued spread of FlyLegit, a botnet family targeting Linux servers and IoT devices to launch DDoS attacks. First detected in late 2025, the botnet has undergone…",
-   "date": "2026-12-01T08:18:29+00:00",
+   "name": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+   "summary": "Neural Override is a Python-based remote access Trojan for Windows controlled via Telegram, featuring AI-powered autonomous attack capabilities. The malware leverages OpenRouter API to access large language models for…",
+   "date": "2026-12-02T19:04:26+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "FlyLegit"
-   ],
-   "countries": [
-    "China"
-   ],
-   "industries": [],
-   "tags": [
-    "realtek",
-    "botnet",
-    "iot",
-    "flylegit",
-    "ddos"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0e82d56d6d7976572b3366"
-  },
-  {
-   "name": "UltraMob: Android and iOS Spyware framework",
-   "summary": "A previously unknown Android and iOS spyware framework named UltraMob has been distributed to Italian users through phishing campaigns impersonating major Italian mobile operators. The Android version (2.9.1) employs a…",
-   "date": "2026-12-01T05:23:16+00:00",
-   "author": "AlienVault",
-   "adversary": "Robco SpA",
-   "malware": [
-    "UltraMob"
+    "Neural Override"
    ],
    "countries": [],
    "industries": [
-    "Healthcare",
-    "Telecommunications"
+    "Energy"
    ],
    "tags": [
-    "ultramob",
-    "phishing campaign",
-    "android",
-    "ios"
+    "scada targeting",
+    "openrouter api",
+    "ai-powered malware",
+    "neural override",
+    "industrial control systems"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b0e59c4450f5482b30a7a00"
-  },
-  {
-   "name": "Chihi: Long Live the Installer",
-   "summary": "A pre-installed Android TV malware ecosystem called Chihi was discovered in late June on consumer set-top boxes, particularly X88 Pro and Rockchip RK3528-based devices. Chihi uses apps disguised as ordinary Android TV…",
-   "date": "2026-12-01T01:10:30+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Chihi",
-    "AdPlugin",
-    "Salestat",
-    "AdService"
-   ],
-   "countries": [
-    "United States of America",
-    "Canada",
-    "United Kingdom of Great Britain and Northern Ireland"
-   ],
-   "industries": [],
-   "tags": [
-    "pay-per-install",
-    "android tv",
-    "adservice",
-    "residential proxy",
-    "ad fraud",
-    "proxy sdk"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0e1e86901c99082bafdc2d"
-  },
-  {
-   "name": "Meilo Studio's Junk-Mail Infrastructure Findings",
-   "summary": "An investigation into phishing infrastructure originally documented by Meilo Studio expanded from seven domains to 51, with 46 previously unpublished. The analysis focused on three IP addresses hosted by Limestone…",
-   "date": "2026-12-01T01:09:59+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "domain rotation",
-    "limestone networks",
-    "subscription scams",
-    "phishing"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0e1e671c17f3e90e6776b0"
+   "url": "https://otx.alienvault.com/pulse/6b106bbacf37878fbe0262ab"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-03T10:26:54+00:00",
-  "sans": "2026-12-03T10:26:54+00:00",
-  "otx": "2026-12-03T10:26:54+00:00",
-  "urlhaus": "2026-12-03T10:26:54+00:00"
+  "threatfox": "2026-12-04T07:11:54+00:00",
+  "sans": "2026-12-04T07:11:54+00:00",
+  "otx": "2026-12-04T07:11:54+00:00",
+  "urlhaus": "2026-12-04T07:11:54+00:00"
  },
- "generated_at": "2026-12-03T10:26:54+00:00"
+ "generated_at": "2026-12-04T07:11:54+00:00"
 }

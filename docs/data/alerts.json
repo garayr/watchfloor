@@ -1,6 +1,34 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-87887",
+   "date": "2026-12-03",
+   "src": "CISA",
+   "vendor": "Acronis Acronis Backup",
+   "vendor_name": "Acronis",
+   "product": "Acronis Backup",
+   "title": "Acronis Acronis Backup Incorrect Authorization Vulnerability",
+   "detail": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-17",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-87887"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
+   "kev": true,
+   "cvss": 7.5,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+     "source": "The Hacker News",
+     "date": "2026-12-04T04:19:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
    "date": "2026-12-02",
    "src": "NCSC",
@@ -29,7 +57,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-61500",
    "kev": true,
-   "epss": 0.0645,
+   "epss": 0.5532,
    "cvss": 9.3,
    "sev": "critical"
   },
@@ -365,7 +393,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
    "kev": true,
-   "epss": 0.1398,
+   "epss": 0.1454,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -407,7 +435,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
    "kev": true,
-   "epss": 0.6275,
+   "epss": 0.6287,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -596,7 +624,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
    "kev": true,
-   "epss": 0.6022,
+   "epss": 0.6663,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -914,39 +942,6 @@
    "epss": 0.0103,
    "cvss": 5.5,
    "sev": "high"
-  },
-  {
-   "id": "CVE-2026-119977",
-   "date": "2026-11-03",
-   "src": "CISA",
-   "vendor": "WordPress WordPress Core",
-   "vendor_name": "WordPress",
-   "product": "WordPress Core",
-   "title": "WordPress WordPress Core Time-of-check Time-of-use (TOCTOU) Race Condition Vulnerability",
-   "detail": "WordPress WordPress Core contains a time-of-check time-of-use (TOCTOU) race condition vulnerability that could allow unauthenticated attackers to execute code on the server during the upgrade window. This is due to predictable, web-accessible staging paths used during full-package core upgrades.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-06",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-119977"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-119977",
-   "kev": true,
-   "epss": 0.5707,
-   "cvss": 8.1,
-   "sev": "critical"
-  },
-  {
-   "id": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
-   "date": "2026-11-03",
-   "src": "NCSC",
-   "vendor": "NCSC",
-   "title": "Cyber chief: UK facing AI-powered attacks on critical infrastructure within two years",
-   "detail": "The NCSC warns that ‘tech on the cheap’ has left UK organisations exposed to AI uncovering and exploiting longstanding cyber security weaknesses and calls for urgent investment in resilience.",
-   "todo": "Read the advisory for affected products and mitigations.",
-   "cves": [],
-   "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years",
-   "sev": "medium"
   }
  ]
 }
