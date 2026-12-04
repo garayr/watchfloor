@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T07:11:54+00:00",
+ "generated_at": "2026-12-04T15:56:56+00:00",
  "range": "1d",
  "source": "Cloudflare Radar",
  "layers": [
@@ -7,6 +7,21 @@
    "key": "l7",
    "name": "Web application attacks",
    "pairs": [
+    {
+     "from": {
+      "code": "CN",
+      "name": "China",
+      "lat": 39.9,
+      "lon": 116.4
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 5.654
+    },
     {
      "from": {
       "code": "FR",
@@ -20,7 +35,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 6.023
+     "share": 5.099
     },
     {
      "from": {
@@ -35,7 +50,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 4.957
+     "share": 4.433
     },
     {
      "from": {
@@ -50,22 +65,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 4.262
-    },
-    {
-     "from": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "to": {
-      "code": "TR",
-      "name": "Turkey",
-      "lat": 41.0,
-      "lon": 29.0
-     },
-     "share": 4.09
+     "share": 4.108
     },
     {
      "from": {
@@ -80,14 +80,29 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 3.695
+     "share": 3.185
     },
     {
      "from": {
-      "code": "CN",
-      "name": "China",
-      "lat": 39.9,
-      "lon": 116.4
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "to": {
+      "code": "TR",
+      "name": "Turkey",
+      "lat": 41.0,
+      "lon": 29.0
+     },
+     "share": 3.129
+    },
+    {
+     "from": {
+      "code": "ID",
+      "name": "Indonesia",
+      "lat": -6.2,
+      "lon": 106.8
      },
      "to": {
       "code": "US",
@@ -95,7 +110,37 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 3.527
+     "share": 2.948
+    },
+    {
+     "from": {
+      "code": "ID",
+      "name": "Indonesia",
+      "lat": -6.2,
+      "lon": 106.8
+     },
+     "to": {
+      "code": "CY",
+      "name": "Cyprus",
+      "lat": 35.2,
+      "lon": 33.4
+     },
+     "share": 2.934
+    },
+    {
+     "from": {
+      "code": "SG",
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.8
+     },
+     "to": {
+      "code": "IL",
+      "name": "Israel",
+      "lat": 32.1,
+      "lon": 34.8
+     },
+     "share": 2.426
     },
     {
      "from": {
@@ -110,7 +155,22 @@
       "lat": 32.1,
       "lon": 34.8
      },
-     "share": 3.07
+     "share": 2.399
+    },
+    {
+     "from": {
+      "code": "BE",
+      "name": "Belgium",
+      "lat": 50.8,
+      "lon": 4.4
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 2.013
     },
     {
      "from": {
@@ -125,52 +185,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 3.059
-    },
-    {
-     "from": {
-      "code": "ID",
-      "name": "Indonesia",
-      "lat": -6.2,
-      "lon": 106.8
-     },
-     "to": {
-      "code": "CY",
-      "name": "Cyprus",
-      "lat": 35.2,
-      "lon": 33.4
-     },
-     "share": 2.521
-    },
-    {
-     "from": {
-      "code": "SG",
-      "name": "Singapore",
-      "lat": 1.35,
-      "lon": 103.8
-     },
-     "to": {
-      "code": "IL",
-      "name": "Israel",
-      "lat": 32.1,
-      "lon": 34.8
-     },
-     "share": 2.396
-    },
-    {
-     "from": {
-      "code": "ID",
-      "name": "Indonesia",
-      "lat": -6.2,
-      "lon": 106.8
-     },
-     "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "share": 2.177
+     "share": 1.971
     },
     {
      "from": {
@@ -185,7 +200,22 @@
       "lat": 43.7,
       "lon": -79.4
      },
-     "share": 1.529
+     "share": 1.892
+    },
+    {
+     "from": {
+      "code": "BR",
+      "name": "Brazil",
+      "lat": -23.5,
+      "lon": -46.6
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 1.308
     },
     {
      "from": {
@@ -200,97 +230,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 1.522
-    },
-    {
-     "from": {
-      "code": "ID",
-      "name": "Indonesia",
-      "lat": -6.2,
-      "lon": 106.8
-     },
-     "to": {
-      "code": "TR",
-      "name": "Turkey",
-      "lat": 41.0,
-      "lon": 29.0
-     },
-     "share": 1.4
-    },
-    {
-     "from": {
-      "code": "BR",
-      "name": "Brazil",
-      "lat": -23.5,
-      "lon": -46.6
-     },
-     "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "share": 1.213
-    },
-    {
-     "from": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "to": {
-      "code": "CR",
-      "name": "Costa Rica",
-      "lat": 9.9,
-      "lon": -84.1
-     },
-     "share": 1.034
-    },
-    {
-     "from": {
-      "code": "GB",
-      "name": "United Kingdom",
-      "lat": 51.5,
-      "lon": -0.1
-     },
-     "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "share": 0.94
-    },
-    {
-     "from": {
-      "code": "VN",
-      "name": "Vietnam",
-      "lat": 21.0,
-      "lon": 105.8
-     },
-     "to": {
-      "code": "CY",
-      "name": "Cyprus",
-      "lat": 35.2,
-      "lon": 33.4
-     },
-     "share": 0.912
-    },
-    {
-     "from": {
-      "code": "SE",
-      "name": "Sweden",
-      "lat": 59.3,
-      "lon": 18.1
-     },
-     "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "share": 0.889
+     "share": 1.194
     },
     {
      "from": {
@@ -305,7 +245,67 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 0.82
+     "share": 1.017
+    },
+    {
+     "from": {
+      "code": "VN",
+      "name": "Vietnam",
+      "lat": 21.0,
+      "lon": 105.8
+     },
+     "to": {
+      "code": "CY",
+      "name": "Cyprus",
+      "lat": 35.2,
+      "lon": 33.4
+     },
+     "share": 0.967
+    },
+    {
+     "from": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "to": {
+      "code": "CR",
+      "name": "Costa Rica",
+      "lat": 9.9,
+      "lon": -84.1
+     },
+     "share": 0.839
+    },
+    {
+     "from": {
+      "code": "SE",
+      "name": "Sweden",
+      "lat": 59.3,
+      "lon": 18.1
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 0.802
+    },
+    {
+     "from": {
+      "code": "SG",
+      "name": "Singapore",
+      "lat": 1.35,
+      "lon": 103.8
+     },
+     "to": {
+      "code": "CA",
+      "name": "Canada",
+      "lat": 43.7,
+      "lon": -79.4
+     },
+     "share": 0.791
     },
     {
      "from": {
@@ -320,49 +320,56 @@
       "lat": 32.1,
       "lon": 34.8
      },
-     "share": 0.808
+     "share": 0.756
     },
     {
      "from": {
-      "code": "HK",
-      "name": "Hong Kong",
-      "lat": 22.3,
-      "lon": 114.2
+      "code": "GB",
+      "name": "United Kingdom",
+      "lat": 51.5,
+      "lon": -0.1
      },
      "to": {
-      "code": "TR",
-      "name": "Turkey",
-      "lat": 41.0,
-      "lon": 29.0
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
      },
-     "share": 0.72
+     "share": 0.722
     },
     {
      "from": {
-      "code": "NL",
-      "name": "Netherlands",
-      "lat": 52.4,
-      "lon": 4.9
+      "code": "PH",
+      "name": "Philippines",
+      "lat": 14.6,
+      "lon": 121.0
      },
      "to": {
-      "code": "CA",
-      "name": "Canada",
-      "lat": 43.7,
-      "lon": -79.4
+      "code": "CY",
+      "name": "Cyprus",
+      "lat": 35.2,
+      "lon": 33.4
      },
-     "share": 0.626
+     "share": 0.686
+    },
+    {
+     "from": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "to": {
+      "code": "CY",
+      "name": "Cyprus",
+      "lat": 35.2,
+      "lon": 33.4
+     },
+     "share": 0.683
     }
    ],
    "trend": {
     "t": [
-     "2026-11-27T07:00:00Z",
-     "2026-11-27T08:00:00Z",
-     "2026-11-27T09:00:00Z",
-     "2026-11-27T10:00:00Z",
-     "2026-11-27T11:00:00Z",
-     "2026-11-27T12:00:00Z",
-     "2026-11-27T13:00:00Z",
-     "2026-11-27T14:00:00Z",
      "2026-11-27T15:00:00Z",
      "2026-11-27T16:00:00Z",
      "2026-11-27T17:00:00Z",
@@ -520,17 +527,18 @@
      "2026-12-04T01:00:00Z",
      "2026-12-04T02:00:00Z",
      "2026-12-04T03:00:00Z",
-     "2026-12-04T04:00:00Z"
+     "2026-12-04T04:00:00Z",
+     "2026-12-04T05:00:00Z",
+     "2026-12-04T06:00:00Z",
+     "2026-12-04T07:00:00Z",
+     "2026-12-04T08:00:00Z",
+     "2026-12-04T09:00:00Z",
+     "2026-12-04T10:00:00Z",
+     "2026-12-04T11:00:00Z",
+     "2026-12-04T12:00:00Z",
+     "2026-12-04T13:00:00Z"
     ],
     "v": [
-     0.8009,
-     0.8043,
-     0.8526,
-     0.8641,
-     0.8082,
-     0.8107,
-     0.8622,
-     0.8819,
      0.864,
      0.9283,
      0.8928,
@@ -688,9 +696,18 @@
      0.7053,
      0.6759,
      0.7106,
-     0.752
+     0.752,
+     0.7403,
+     0.7573,
+     0.7478,
+     0.7725,
+     0.8001,
+     0.7746,
+     0.7962,
+     0.8405,
+     0.8308
     ],
-    "change": -8.8
+    "change": -6.2
    }
   },
   {
@@ -710,7 +727,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 5.19
+     "share": 5.2
     },
     {
      "from": {
@@ -725,7 +742,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 2.967
+     "share": 2.893
     },
     {
      "from": {
@@ -740,22 +757,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 2.57
-    },
-    {
-     "from": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "to": {
-      "code": "HK",
-      "name": "Hong Kong",
-      "lat": 22.3,
-      "lon": 114.2
-     },
-     "share": 2.48
+     "share": 2.255
     },
     {
      "from": {
@@ -770,67 +772,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 2.045
-    },
-    {
-     "from": {
-      "code": "CL",
-      "name": "Chile",
-      "lat": -33.4,
-      "lon": -70.6
-     },
-     "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "share": 1.706
-    },
-    {
-     "from": {
-      "code": "GB",
-      "name": "United Kingdom",
-      "lat": 51.5,
-      "lon": -0.1
-     },
-     "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "share": 1.566
-    },
-    {
-     "from": {
-      "code": "MX",
-      "name": "Mexico",
-      "lat": 19.4,
-      "lon": -99.1
-     },
-     "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "share": 1.562
-    },
-    {
-     "from": {
-      "code": "DE",
-      "name": "Germany",
-      "lat": 50.1,
-      "lon": 8.7
-     },
-     "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "share": 1.511
+     "share": 2.038
     },
     {
      "from": {
@@ -845,14 +787,14 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 1.343
+     "share": 1.697
     },
     {
      "from": {
-      "code": "UA",
-      "name": "Ukraine",
-      "lat": 50.45,
-      "lon": 30.5
+      "code": "CL",
+      "name": "Chile",
+      "lat": -33.4,
+      "lon": -70.6
      },
      "to": {
       "code": "US",
@@ -860,7 +802,67 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 1.327
+     "share": 1.666
+    },
+    {
+     "from": {
+      "code": "MX",
+      "name": "Mexico",
+      "lat": 19.4,
+      "lon": -99.1
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 1.576
+    },
+    {
+     "from": {
+      "code": "GB",
+      "name": "United Kingdom",
+      "lat": 51.5,
+      "lon": -0.1
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 1.502
+    },
+    {
+     "from": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "to": {
+      "code": "HK",
+      "name": "Hong Kong",
+      "lat": 22.3,
+      "lon": 114.2
+     },
+     "share": 1.478
+    },
+    {
+     "from": {
+      "code": "DE",
+      "name": "Germany",
+      "lat": 50.1,
+      "lon": 8.7
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 1.43
     },
     {
      "from": {
@@ -875,7 +877,22 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 1.281
+     "share": 1.382
+    },
+    {
+     "from": {
+      "code": "UA",
+      "name": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.5
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 1.328
     },
     {
      "from": {
@@ -890,22 +907,22 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 1.087
+     "share": 1.167
     },
     {
      "from": {
-      "code": "PL",
-      "name": "Poland",
-      "lat": 52.2,
-      "lon": 21.0
+      "code": "BR",
+      "name": "Brazil",
+      "lat": -23.5,
+      "lon": -46.6
      },
      "to": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
+      "code": "KR",
+      "name": "Korea, South",
+      "lat": 37.6,
+      "lon": 127.0
      },
-     "share": 1.041
+     "share": 1.151
     },
     {
      "from": {
@@ -920,29 +937,14 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 1.012
+     "share": 1.137
     },
     {
      "from": {
-      "code": "TW",
-      "name": "Taiwan",
-      "lat": 25.0,
-      "lon": 121.5
-     },
-     "to": {
-      "code": "HK",
-      "name": "Hong Kong",
-      "lat": 22.3,
-      "lon": 114.2
-     },
-     "share": 1.012
-    },
-    {
-     "from": {
-      "code": "ES",
-      "name": "Spain",
-      "lat": 40.4,
-      "lon": -3.7
+      "code": "PL",
+      "name": "Poland",
+      "lat": 52.2,
+      "lon": 21.0
      },
      "to": {
       "code": "US",
@@ -950,7 +952,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 1.0
+     "share": 1.078
     },
     {
      "from": {
@@ -965,7 +967,37 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 0.928
+     "share": 0.965
+    },
+    {
+     "from": {
+      "code": "ES",
+      "name": "Spain",
+      "lat": 40.4,
+      "lon": -3.7
+     },
+     "to": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "share": 0.955
+    },
+    {
+     "from": {
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
+     },
+     "to": {
+      "code": "BR",
+      "name": "Brazil",
+      "lat": -23.5,
+      "lon": -46.6
+     },
+     "share": 0.904
     },
     {
      "from": {
@@ -980,37 +1012,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 0.894
-    },
-    {
-     "from": {
-      "code": "US",
-      "name": "United States",
-      "lat": 39.0,
-      "lon": -77.5
-     },
-     "to": {
-      "code": "BR",
-      "name": "Brazil",
-      "lat": -23.5,
-      "lon": -46.6
-     },
-     "share": 0.755
-    },
-    {
-     "from": {
-      "code": "BR",
-      "name": "Brazil",
-      "lat": -23.5,
-      "lon": -46.6
-     },
-     "to": {
-      "code": "HK",
-      "name": "Hong Kong",
-      "lat": 22.3,
-      "lon": 114.2
-     },
-     "share": 0.739
+     "share": 0.83
     },
     {
      "from": {
@@ -1025,7 +1027,7 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 0.732
+     "share": 0.784
     },
     {
      "from": {
@@ -1040,34 +1042,26 @@
       "lat": 39.0,
       "lon": -77.5
      },
-     "share": 0.681
+     "share": 0.709
     },
     {
      "from": {
-      "code": "GB",
-      "name": "United Kingdom",
-      "lat": 51.5,
-      "lon": -0.1
+      "code": "ZA",
+      "name": "South Africa",
+      "lat": -26.2,
+      "lon": 28.0
      },
      "to": {
-      "code": "HK",
-      "name": "Hong Kong",
-      "lat": 22.3,
-      "lon": 114.2
+      "code": "US",
+      "name": "United States",
+      "lat": 39.0,
+      "lon": -77.5
      },
-     "share": 0.666
+     "share": 0.688
     }
    ],
    "trend": {
     "t": [
-     "2026-11-27T07:00:00Z",
-     "2026-11-27T08:00:00Z",
-     "2026-11-27T09:00:00Z",
-     "2026-11-27T10:00:00Z",
-     "2026-11-27T11:00:00Z",
-     "2026-11-27T12:00:00Z",
-     "2026-11-27T13:00:00Z",
-     "2026-11-27T14:00:00Z",
      "2026-11-27T15:00:00Z",
      "2026-11-27T16:00:00Z",
      "2026-11-27T17:00:00Z",
@@ -1225,17 +1219,18 @@
      "2026-12-04T01:00:00Z",
      "2026-12-04T02:00:00Z",
      "2026-12-04T03:00:00Z",
-     "2026-12-04T04:00:00Z"
+     "2026-12-04T04:00:00Z",
+     "2026-12-04T05:00:00Z",
+     "2026-12-04T06:00:00Z",
+     "2026-12-04T07:00:00Z",
+     "2026-12-04T08:00:00Z",
+     "2026-12-04T09:00:00Z",
+     "2026-12-04T10:00:00Z",
+     "2026-12-04T11:00:00Z",
+     "2026-12-04T12:00:00Z",
+     "2026-12-04T13:00:00Z"
     ],
     "v": [
-     0.3256,
-     0.289,
-     0.2163,
-     0.2127,
-     0.3736,
-     0.2315,
-     0.5712,
-     0.9534,
      0.2768,
      0.1831,
      0.2255,
@@ -1393,9 +1388,18 @@
      0.2899,
      0.1236,
      0.086,
-     0.1187
+     0.1187,
+     0.0334,
+     0.0356,
+     0.1097,
+     0.0201,
+     0.1336,
+     0.0475,
+     0.1154,
+     0.1664,
+     0.1784
     ],
-    "change": -44.8
+    "change": -40.3
    }
   }
  ]
