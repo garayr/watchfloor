@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T15:56:56+00:00",
+ "generated_at": "2026-12-04T22:58:27+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -939,9 +939,9 @@
    "name": "N0n",
    "description": null,
    "aliases": [],
-   "first_seen": "2026-09-18",
-   "last_seen": "2026-11-25",
-   "victims_total": 306,
+   "first_seen": "2026-09-13",
+   "last_seen": "2026-12-04",
+   "victims_total": 378,
    "cves": [],
    "tools": [],
    "techniques": [
@@ -961,61 +961,57 @@
     "countries": [
      {
       "name": "US",
-      "count": 146
+      "count": 167
+     },
+     {
+      "name": "GB",
+      "count": 53
      },
      {
       "name": "CA",
-      "count": 30
+      "count": 35
      },
      {
       "name": "KR",
       "count": 14
      },
      {
-      "name": "GB",
-      "count": 13
+      "name": "DE",
+      "count": 7
      },
      {
       "name": "ID",
       "count": 7
-     },
-     {
-      "name": "BR",
-      "count": 6
      }
     ],
     "sectors": [
      {
       "name": "Retail & E-Commerce",
+      "count": 48
+     },
+     {
+      "name": "Healthcare",
       "count": 42
      },
      {
       "name": "Transportation",
-      "count": 38
-     },
-     {
-      "name": "Healthcare",
-      "count": 34
+      "count": 39
      },
      {
       "name": "Financial Services",
-      "count": 30
+      "count": 35
      },
      {
       "name": "Technology",
-      "count": 26
+      "count": 35
      },
      {
       "name": "Manufacturing",
-      "count": 18
+      "count": 21
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -1058,11 +1054,15 @@
     },
     {
      "month": "2026-11",
-     "count": 185
+     "count": 143
+    },
+    {
+     "month": "2026-12",
+     "count": 114
     }
    ],
-   "history_size": 306,
-   "updated": "2026-11-26T13:08:32+00:00"
+   "history_size": 378,
+   "updated": "2026-12-04T22:58:27+00:00"
   },
   "play": {
    "name": "play",
@@ -4165,8 +4165,8 @@
    "description": "Leaks are uploaded to QU.AX service",
    "aliases": [],
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-24",
-   "victims_total": 15,
+   "last_seen": "2026-12-04",
+   "victims_total": 17,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -4175,7 +4175,11 @@
     "countries": [
      {
       "name": "US",
-      "count": 7
+      "count": 8
+     },
+     {
+      "name": "GB",
+      "count": 2
      },
      {
       "name": "IN",
@@ -4190,10 +4194,6 @@
       "count": 1
      },
      {
-      "name": "GB",
-      "count": 1
-     },
-     {
       "name": "MY",
       "count": 1
      }
@@ -4205,6 +4205,10 @@
      },
      {
       "name": "Education",
+      "count": 3
+     },
+     {
+      "name": "Financial Services",
       "count": 2
      },
      {
@@ -4216,20 +4220,12 @@
       "count": 2
      },
      {
-      "name": "Financial Services",
-      "count": 1
-     },
-     {
       "name": "Government & Defense",
       "count": 1
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -4272,11 +4268,15 @@
     },
     {
      "month": "2026-11",
-     "count": 6
+     "count": 7
+    },
+    {
+     "month": "2026-12",
+     "count": 1
     }
    ],
-   "history_size": 15,
-   "updated": "2026-11-24T18:36:35+00:00"
+   "history_size": 17,
+   "updated": "2026-12-04T22:58:27+00:00"
   },
   "bravox": {
    "name": "bravox",
@@ -8193,6 +8193,112 @@
    ],
    "history_size": 60,
    "updated": "2026-12-04T15:56:56+00:00"
+  },
+  "h4x0r LAaB": {
+   "name": "h4x0r LAaB",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "victims_total": 9,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "DE",
+      "count": 2
+     },
+     {
+      "name": "GB",
+      "count": 2
+     },
+     {
+      "name": "FR",
+      "count": 1
+     },
+     {
+      "name": "IT",
+      "count": 1
+     },
+     {
+      "name": "US",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Other",
+      "count": 3
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "count": 2
+     },
+     {
+      "name": "Financial Services",
+      "count": 1
+     },
+     {
+      "name": "Hospitality",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 9
+    }
+   ],
+   "history_size": 9,
+   "updated": "2026-12-04T22:58:27+00:00"
   }
  }
 }

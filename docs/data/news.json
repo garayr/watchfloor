@@ -4,6 +4,14 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "G.SKILL website hacked to distribute malware in software downloads",
+     "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-04T21:56:42+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
      "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the…",
      "source": "The Hacker News",
@@ -80,6 +88,14 @@
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+     "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-04T19:18:19+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+     "group": "Exploited right now"
+    },
     {
      "title": "In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities",
      "summary": "Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw. The post In Other News: Exploited Veeam Bugs…",
@@ -200,20 +216,20 @@
      "date": "2026-12-03T12:03:32+00:00",
      "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-     "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and…",
-     "source": "The Hacker News",
-     "date": "2026-12-03T09:33:45+00:00",
-     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-     "group": "Exploited right now"
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+     "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin…",
+     "source": "The Hacker News",
+     "date": "2026-12-04T16:16:11+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
      "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
@@ -247,14 +263,6 @@
      "group": "Malware and campaigns"
     },
     {
-     "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-     "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-03T14:14:17+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-     "group": "Malware and campaigns"
-    },
-    {
      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality…",
      "source": "The Hacker News",
@@ -267,6 +275,14 @@
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+     "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography…",
+     "source": "BleepingComputer",
+     "date": "2026-12-04T18:09:49+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+     "group": "Other news"
+    },
     {
      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the…",
@@ -329,22 +345,6 @@
      "source": "BleepingComputer",
      "date": "2026-12-03T21:39:06+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
-     "group": "Other news"
-    },
-    {
-     "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains",
-     "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-03T15:01:11+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-     "group": "Other news"
-    },
-    {
-     "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-     "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction…",
-     "source": "BleepingComputer",
-     "date": "2026-12-03T13:30:00+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
      "group": "Other news"
     }
    ]
