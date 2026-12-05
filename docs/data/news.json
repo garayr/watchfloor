@@ -74,20 +74,33 @@
      "date": "2026-12-03T22:14:03+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
-     "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on…",
-     "source": "SecurityWeek",
-     "date": "2026-12-03T16:51:28+00:00",
-     "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+     "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by…",
+     "source": "The Hacker News",
+     "date": "2026-12-05T11:04:59+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known…",
+     "source": "The Hacker News",
+     "date": "2026-12-05T05:51:09+00:00",
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-139934",
+      "CVE-2026-80325",
+      "CVE-2026-80326"
+     ]
+    },
     {
      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
@@ -208,20 +221,20 @@
      "date": "2026-12-03T17:43:10+00:00",
      "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Patches Take Weeks, Here's What to Do Until Then",
-     "summary": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers…",
-     "source": "The Hacker News",
-     "date": "2026-12-03T12:03:32+00:00",
-     "url": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-     "group": "Exploited right now"
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+     "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital…",
+     "source": "The Hacker News",
+     "date": "2026-12-05T05:55:22+00:00",
+     "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin…",
@@ -253,28 +266,28 @@
      "date": "2026-12-03T17:04:49+00:00",
      "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
      "group": "Malware and campaigns"
-    },
-    {
-     "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-     "summary": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared…",
-     "source": "SecurityWeek",
-     "date": "2026-12-03T16:04:12+00:00",
-     "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-     "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality…",
-     "source": "The Hacker News",
-     "date": "2026-12-03T14:13:09+00:00",
-     "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-     "group": "Malware and campaigns"
     }
    ]
   },
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+     "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that…",
+     "source": "The Hacker News",
+     "date": "2026-12-05T11:17:01+00:00",
+     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+     "group": "Other news"
+    },
+    {
+     "title": "The State of Cybersecurity in the Age of AI",
+     "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are…",
+     "source": "The Hacker News",
+     "date": "2026-12-05T11:16:48+00:00",
+     "url": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+     "group": "Other news"
+    },
     {
      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography…",
@@ -313,14 +326,6 @@
      "source": "The Hacker News",
      "date": "2026-12-04T11:01:47+00:00",
      "url": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-     "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that…",
-     "source": "The Hacker News",
-     "date": "2026-12-04T09:56:39+00:00",
-     "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
      "group": "Other news"
     },
     {

@@ -2,182 +2,182 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 4333,
-  "c2_servers": 872,
+  "total_iocs": 2556,
+  "c2_servers": 813,
   "families": [
    {
-    "name": "VShell",
-    "iocs": 1675,
-    "c2": 10,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
-   },
-   {
     "name": "Mirai",
-    "iocs": 444,
-    "c2": 13,
+    "iocs": 355,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
+    "name": "VShell",
+    "iocs": 333,
+    "c2": 7,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+   },
+   {
     "name": "SNOWLIGHT",
-    "iocs": 310,
+    "iocs": 223,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.snowlight"
    },
    {
-    "name": "SalatStealer",
-    "iocs": 192,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer"
-   },
-   {
-    "name": "Cobalt Strike",
-    "iocs": 112,
-    "c2": 24,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 83,
-    "c2": 1,
+    "iocs": 70,
+    "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "Drifter",
-    "iocs": 57,
-    "c2": 57,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
+    "name": "ClearFake",
+    "iocs": 39,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "IClickFix",
-    "iocs": 46,
+    "iocs": 39,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    },
    {
     "name": "Remcos",
-    "iocs": 39,
-    "c2": 35,
+    "iocs": 34,
+    "c2": 34,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    },
    {
+    "name": "Cobalt Strike",
+    "iocs": 33,
+    "c2": 26,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "Unknown RAT",
+    "iocs": 31,
+    "c2": 5,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+   },
+   {
     "name": "Unknown Stealer",
-    "iocs": 39,
-    "c2": 8,
+    "iocs": 29,
+    "c2": 6,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 845,
+  "online": 835,
   "top_tags": [
    {
-    "name": "github",
-    "count": 338
-   },
-   {
-    "name": "js",
-    "count": 288
-   },
-   {
-    "name": "VSCode",
-    "count": 283
-   },
-   {
-    "name": "Mozi",
-    "count": 207
-   },
-   {
     "name": "mirai",
-    "count": 207
+    "count": 349
    },
    {
     "name": "elf",
-    "count": 123
+    "count": 343
+   },
+   {
+    "name": "github",
+    "count": 217
+   },
+   {
+    "name": "js",
+    "count": 194
+   },
+   {
+    "name": "VSCode",
+    "count": 181
+   },
+   {
+    "name": "Mozi",
+    "count": 162
    },
    {
     "name": "vshell",
-    "count": 97
+    "count": 137
    },
    {
-    "name": "ua-wget",
-    "count": 84
+    "name": "hajime",
+    "count": 124
    }
   ]
  },
  "ports": [
   {
-   "port": 22,
-   "service": "SSH",
-   "records": 689044,
-   "targets": 308,
-   "sources": 13417
-  },
-  {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 560868,
-   "targets": 330,
-   "sources": 17578
+   "records": 258902,
+   "targets": 272,
+   "sources": 9521
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 490186,
-   "targets": 290,
-   "sources": 15307
+   "records": 241829,
+   "targets": 272,
+   "sources": 5781
+  },
+  {
+   "port": 22,
+   "service": "SSH",
+   "records": 194345,
+   "targets": 281,
+   "sources": 5547
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 379137,
-   "targets": 287,
-   "sources": 7476
-  },
-  {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 329489,
-   "targets": 288,
-   "sources": 4794
-  },
-  {
-   "port": 9000,
-   "service": null,
-   "records": 313824,
-   "targets": 268,
-   "sources": 4154
+   "records": 90316,
+   "targets": 271,
+   "sources": 3063
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 305139,
-   "targets": 287,
-   "sources": 11397
+   "records": 86999,
+   "targets": 244,
+   "sources": 4209
   },
   {
    "port": 2222,
    "service": null,
-   "records": 245523,
-   "targets": 286,
-   "sources": 6461
+   "records": 81856,
+   "targets": 263,
+   "sources": 3587
+  },
+  {
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 77202,
+   "targets": 262,
+   "sources": 1889
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 69462,
+   "targets": 238,
+   "sources": 1531
+  },
+  {
+   "port": 16767,
+   "service": null,
+   "records": 57116,
+   "targets": 19,
+   "sources": 2869
   },
   {
    "port": 7547,
    "service": "Router management (TR-069)",
-   "records": 243468,
-   "targets": 238,
-   "sources": 3080
-  },
-  {
-   "port": 5555,
-   "service": "Android debug (ADB)",
-   "records": 190446,
-   "targets": 273,
-   "sources": 3211
+   "records": 56509,
+   "targets": 219,
+   "sources": 1079
   }
  ],
- "ports_date": "2026-12-04",
+ "ports_date": "2026-12-05",
  "diary": [
   {
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
@@ -486,10 +486,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-05T04:07:16+00:00",
-  "sans": "2026-12-05T04:07:16+00:00",
-  "otx": "2026-12-05T04:07:16+00:00",
-  "urlhaus": "2026-12-05T04:07:16+00:00"
+  "threatfox": "2026-12-05T13:16:10+00:00",
+  "sans": "2026-12-05T13:16:10+00:00",
+  "otx": "2026-12-05T13:16:10+00:00",
+  "urlhaus": "2026-12-05T13:16:10+00:00"
  },
- "generated_at": "2026-12-05T04:07:16+00:00"
+ "generated_at": "2026-12-05T13:16:10+00:00"
 }

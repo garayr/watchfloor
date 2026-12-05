@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T04:07:16+00:00",
+ "generated_at": "2026-12-05T13:16:10+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -10,7 +10,7 @@
   },
   {
    "name": "m3rx",
-   "count": 32
+   "count": 28
   },
   {
    "name": "h4x0r LAaB",
@@ -25,15 +25,15 @@
    "count": 4
   },
   {
+   "name": "Scarlettgroup",
+   "count": 2
+  },
+  {
+   "name": "takahashi",
+   "count": 2
+  },
+  {
    "name": "Doommageddon",
-   "count": 1
-  },
-  {
-   "name": "Global Secret Group",
-   "count": 1
-  },
-  {
-   "name": "Inception",
    "count": 1
   }
  ],
@@ -44,7 +44,7 @@
   },
   {
    "name": "Technology",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Retail & E-Commerce",
@@ -56,37 +56,43 @@
   },
   {
    "name": "Manufacturing",
-   "count": 5
+   "count": 6
   },
   {
-   "name": "Professional Services",
-   "count": 5
+   "name": "Energy & Utilities",
+   "count": 4
   }
  ],
  "by_country": [
   {
    "code": "GB",
-   "count": 42,
+   "count": 41,
    "lat": 51.5,
    "lon": -0.1
   },
   {
    "code": "US",
-   "count": 9,
+   "count": 12,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "BR",
-   "count": 6,
+   "count": 5,
    "lat": -23.5,
    "lon": -46.6
   },
   {
    "code": "DE",
-   "count": 6,
+   "count": 5,
    "lat": 50.1,
    "lon": 8.7
+  },
+  {
+   "code": "TR",
+   "count": 3,
+   "lat": 41.0,
+   "lon": 29.0
   },
   {
    "code": "AU",
@@ -99,18 +105,6 @@
    "count": 2,
    "lat": 46.9,
    "lon": 7.4
-  },
-  {
-   "code": "IT",
-   "count": 2,
-   "lat": 41.9,
-   "lon": 12.5
-  },
-  {
-   "code": "TR",
-   "count": 2,
-   "lat": 41.0,
-   "lon": 29.0
   },
   {
    "code": "AR",
@@ -173,6 +167,12 @@
    "lon": 51.4
   },
   {
+   "code": "IT",
+   "count": 1,
+   "lat": 41.9,
+   "lon": 12.5
+  },
+  {
    "code": "JP",
    "count": 1,
    "lat": 35.7,
@@ -207,15 +207,54 @@
    "count": 1,
    "lat": 13.75,
    "lon": 100.5
-  },
-  {
-   "code": "ZA",
-   "count": 1,
-   "lat": -26.2,
-   "lon": 28.0
   }
  ],
  "victims": [
+  {
+   "victim": "Turkish Airlines Business Class Services",
+   "group": "SoulGroup",
+   "date": "2026-12-05T04:27:08+00:00",
+   "attack_date": "2026-12-05",
+   "country": "TR",
+   "sector": "Transportation",
+   "url": "https://www.ransomware.live/id/VHVya2lzaCBBaXJsaW5lcyBCdXNpbmVzcyBDbGFzcyBTZXJ2aWNlc0BTb3VsR3JvdXA="
+  },
+  {
+   "victim": "specialty-hospital.com",
+   "group": "Scarlettgroup",
+   "date": "2026-12-05T04:26:11+00:00",
+   "attack_date": "2026-12-04",
+   "country": null,
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/c3BlY2lhbHR5LWhvc3BpdGFsLmNvbUBTY2FybGV0dGdyb3Vw"
+  },
+  {
+   "victim": "Ochsner Health",
+   "group": "Redwire",
+   "date": "2026-12-05T04:25:21+00:00",
+   "attack_date": "2026-12-05",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/T2Noc25lciBIZWFsdGhAUmVkd2lyZQ=="
+  },
+  {
+   "victim": "Graphic Packaging International",
+   "group": "takahashi",
+   "date": "2026-12-05T03:43:27+00:00",
+   "attack_date": "2026-12-05",
+   "country": "US",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/R3JhcGhpYyBQYWNrYWdpbmcgSW50ZXJuYXRpb25hbEB0YWthaGFzaGk="
+  },
+  {
+   "victim": "Certificate Retrieval System | Nexent Innovations",
+   "group": "Spirals",
+   "date": "2026-12-05T01:36:09+00:00",
+   "attack_date": "2026-12-05",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/Q2VydGlmaWNhdGUgUmV0cmlldmFsIFN5c3RlbSB8IE5leGVudCBJbm5vdmF0aW9uc0BTcGlyYWxz"
+  },
   {
    "victim": "L... G...",
    "group": "SilentRansomGroup",
@@ -1070,51 +1109,6 @@
    "country": "BR",
    "sector": "Technology",
    "url": "https://www.ransomware.live/id/d2t0ZWNub2xvZ2lhLmNvbS5ickBtM3J4"
-  },
-  {
-   "victim": "fitg.co.za",
-   "group": "m3rx",
-   "date": "2026-12-04T02:13:17+00:00",
-   "attack_date": "2026-12-04",
-   "country": "ZA",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Zml0Zy5jby56YUBtM3J4"
-  },
-  {
-   "victim": "frigorificoforteboi.com.br",
-   "group": "m3rx",
-   "date": "2026-12-04T02:12:16+00:00",
-   "attack_date": "2026-12-04",
-   "country": "BR",
-   "sector": "Agriculture and Food Production",
-   "url": "https://www.ransomware.live/id/ZnJpZ29yaWZpY29mb3J0ZWJvaS5jb20uYnJAbTNyeA=="
-  },
-  {
-   "victim": "thele.de",
-   "group": "m3rx",
-   "date": "2026-12-04T02:11:14+00:00",
-   "attack_date": "2026-12-04",
-   "country": "DE",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/dGhlbGUuZGVAbTNyeA=="
-  },
-  {
-   "victim": "lax.it",
-   "group": "m3rx",
-   "date": "2026-12-04T02:10:12+00:00",
-   "attack_date": "2026-12-04",
-   "country": "IT",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/bGF4Lml0QG0zcng="
-  },
-  {
-   "victim": "AstraZeneca PLC",
-   "group": "Inception",
-   "date": "2026-12-04T01:52:34+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/QXN0cmFaZW5lY2EgUExDQEluY2VwdGlvbg=="
   }
  ]
 }
