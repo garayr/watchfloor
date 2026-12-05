@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2556,
-  "c2_servers": 813,
+  "total_iocs": 2436,
+  "c2_servers": 990,
   "families": [
    {
-    "name": "Mirai",
-    "iocs": 355,
-    "c2": 9,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "VShell",
-    "iocs": 333,
-    "c2": 7,
+    "iocs": 244,
+    "c2": 8,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
+    "name": "Mirai",
+    "iocs": 204,
+    "c2": 24,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
+    "name": "SalatStealer",
+    "iocs": 171,
+    "c2": 158,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer"
+   },
+   {
+    "name": "Drifter",
+    "iocs": 82,
+    "c2": 82,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
+   },
+   {
     "name": "SNOWLIGHT",
-    "iocs": 223,
+    "iocs": 72,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.snowlight"
    },
    {
     "name": "Unknown Loader",
-    "iocs": 70,
-    "c2": 0,
+    "iocs": 69,
+    "c2": 4,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
+    "name": "StrelaStealer",
+    "iocs": 56,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 39,
+    "iocs": 55,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "IClickFix",
-    "iocs": 39,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
-   },
-   {
     "name": "Remcos",
-    "iocs": 34,
+    "iocs": 35,
     "c2": 34,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    },
    {
-    "name": "Cobalt Strike",
+    "name": "Coinminer",
     "iocs": 33,
-    "c2": 26,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
-    "name": "Unknown RAT",
-    "iocs": 31,
-    "c2": 5,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
-   },
-   {
-    "name": "Unknown Stealer",
-    "iocs": 29,
-    "c2": 6,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 835,
+  "online": 828,
   "top_tags": [
    {
     "name": "mirai",
-    "count": 349
-   },
-   {
-    "name": "elf",
-    "count": 343
+    "count": 292
    },
    {
     "name": "github",
-    "count": 217
+    "count": 244
    },
    {
     "name": "js",
-    "count": 194
+    "count": 213
    },
    {
     "name": "VSCode",
-    "count": 181
+    "count": 201
    },
    {
     "name": "Mozi",
-    "count": 162
+    "count": 196
    },
    {
-    "name": "vshell",
-    "count": 137
+    "name": "elf",
+    "count": 194
    },
    {
-    "name": "hajime",
-    "count": 124
+    "name": "32-bit",
+    "count": 167
+   },
+   {
+    "name": "dakkatoni",
+    "count": 104
    }
   ]
  },
@@ -109,72 +109,72 @@
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 258902,
-   "targets": 272,
-   "sources": 9521
+   "records": 577468,
+   "targets": 295,
+   "sources": 16328
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 241829,
-   "targets": 272,
-   "sources": 5781
+   "records": 484035,
+   "targets": 280,
+   "sources": 10840
   },
   {
    "port": 22,
    "service": "SSH",
-   "records": 194345,
-   "targets": 281,
-   "sources": 5547
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 90316,
-   "targets": 271,
-   "sources": 3063
-  },
-  {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 86999,
-   "targets": 244,
-   "sources": 4209
+   "records": 468382,
+   "targets": 299,
+   "sources": 10092
   },
   {
    "port": 2222,
    "service": null,
-   "records": 81856,
-   "targets": 263,
-   "sources": 3587
+   "records": 191861,
+   "targets": 279,
+   "sources": 6097
   },
   {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 77202,
-   "targets": 262,
-   "sources": 1889
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 164064,
+   "targets": 275,
+   "sources": 7360
   },
   {
-   "port": 9000,
-   "service": null,
-   "records": 69462,
-   "targets": 238,
-   "sources": 1531
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 141633,
+   "targets": 280,
+   "sources": 5396
   },
   {
    "port": 16767,
    "service": null,
-   "records": 57116,
-   "targets": 19,
-   "sources": 2869
+   "records": 139495,
+   "targets": 21,
+   "sources": 4497
   },
   {
-   "port": 7547,
-   "service": "Router management (TR-069)",
-   "records": 56509,
-   "targets": 219,
-   "sources": 1079
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 115623,
+   "targets": 281,
+   "sources": 3277
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 100732,
+   "targets": 260,
+   "sources": 2653
+  },
+  {
+   "port": 123,
+   "service": "NTP",
+   "records": 80988,
+   "targets": 259,
+   "sources": 3435
   }
  ],
  "ports_date": "2026-12-05",
@@ -486,10 +486,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-05T13:16:10+00:00",
-  "sans": "2026-12-05T13:16:10+00:00",
-  "otx": "2026-12-05T13:16:10+00:00",
-  "urlhaus": "2026-12-05T13:16:10+00:00"
+  "threatfox": "2026-12-05T21:22:40+00:00",
+  "sans": "2026-12-05T21:22:40+00:00",
+  "otx": "2026-12-05T21:22:40+00:00",
+  "urlhaus": "2026-12-05T21:22:40+00:00"
  },
- "generated_at": "2026-12-05T13:16:10+00:00"
+ "generated_at": "2026-12-05T21:22:40+00:00"
 }

@@ -4,6 +4,22 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Mixpanel discloses new security breach impacting customers",
+     "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-05T20:33:30+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "GL.iNet admits using reverse shells on routers during breach response",
+     "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-05T15:05:15+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "G.SKILL website hacked to distribute malware in software downloads",
      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
      "source": "BleepingComputer",
@@ -66,20 +82,28 @@
      "date": "2026-12-04T01:08:48+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-     "summary": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-03T22:14:03+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+     "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-05T19:29:11+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased…",
+     "source": "The Hacker News",
+     "date": "2026-12-05T18:12:30+00:00",
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+     "group": "Exploited right now"
+    },
     {
      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by…",
@@ -183,22 +207,6 @@
      ]
     },
     {
-     "title": "Critical vBulletin flaw lets attackers run commands without logging in",
-     "summary": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-03T21:04:26+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-     "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-03T19:21:39+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
-     "group": "Exploited right now"
-    },
-    {
      "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
      "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as…",
      "source": "The Hacker News",
@@ -212,14 +220,6 @@
      "source": "The Hacker News",
      "date": "2026-12-03T17:45:35+00:00",
      "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-     "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action…",
-     "source": "The Hacker News",
-     "date": "2026-12-03T17:43:10+00:00",
-     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
      "group": "Exploited right now"
     }
    ]
@@ -250,28 +250,36 @@
      "date": "2026-12-04T14:15:23+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
      "group": "Malware and campaigns"
-    },
-    {
-     "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-     "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the…",
-     "source": "The Hacker News",
-     "date": "2026-12-03T17:24:41+00:00",
-     "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-     "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the…",
-     "source": "The Hacker News",
-     "date": "2026-12-03T17:04:49+00:00",
-     "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-     "group": "Malware and campaigns"
     }
    ]
   },
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+     "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first…",
+     "source": "SecurityWeek",
+     "date": "2026-12-05T18:48:22+00:00",
+     "url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
+     "group": "Other news"
+    },
+    {
+     "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+     "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI)…",
+     "source": "The Hacker News",
+     "date": "2026-12-05T17:28:53+00:00",
+     "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+     "group": "Other news"
+    },
+    {
+     "title": "CTM360: Fake Google Play and App Store pages push casino scams",
+     "summary": "[...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-05T14:10:19+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
+     "group": "Other news"
+    },
     {
      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that…",
@@ -342,14 +350,6 @@
      "source": "SecurityWeek",
      "date": "2026-12-04T08:54:17+00:00",
      "url": "https://www.securityweek.com/f5-bets-700-million-on-ai-agent-security-with-zenity-deal/",
-     "group": "Other news"
-    },
-    {
-     "title": "American Bar Association battles AI-powered cyberattack",
-     "summary": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-03T21:39:06+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
      "group": "Other news"
     }
    ]

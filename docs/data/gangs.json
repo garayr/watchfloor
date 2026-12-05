@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:16:10+00:00",
+ "generated_at": "2026-12-05T21:22:40+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -1479,8 +1479,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-07-06",
-   "last_seen": "2026-11-12",
-   "victims_total": 31,
+   "last_seen": "2026-12-05",
+   "victims_total": 38,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -1493,40 +1493,40 @@
      },
      {
       "name": "US",
-      "count": 5
+      "count": 6
      },
      {
       "name": "BR",
-      "count": 4
+      "count": 5
      },
      {
-      "name": "VN",
+      "name": "BG",
       "count": 2
      },
      {
-      "name": "AR",
-      "count": 1
+      "name": "GB",
+      "count": 2
      },
      {
-      "name": "AU",
-      "count": 1
+      "name": "IT",
+      "count": 2
      }
     ],
     "sectors": [
      {
       "name": "Technology",
-      "count": 11
+      "count": 12
      },
      {
       "name": "Retail & E-Commerce",
       "count": 5
      },
      {
-      "name": "Manufacturing",
-      "count": 3
+      "name": "Other",
+      "count": 4
      },
      {
-      "name": "Other",
+      "name": "Manufacturing",
       "count": 3
      },
      {
@@ -1540,10 +1540,6 @@
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -1586,11 +1582,15 @@
     },
     {
      "month": "2026-11",
-     "count": 6
+     "count": 10
+    },
+    {
+     "month": "2026-12",
+     "count": 3
     }
    ],
-   "history_size": 31,
-   "updated": "2026-11-13T04:27:21+00:00"
+   "history_size": 38,
+   "updated": "2026-12-05T21:22:40+00:00"
   },
   "Eclipse": {
    "name": "Eclipse",
@@ -8389,6 +8389,100 @@
    ],
    "history_size": 6,
    "updated": "2026-12-05T13:16:10+00:00"
+  },
+  "Kotik": {
+   "name": "Kotik",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-11-30",
+   "last_seen": "2026-12-05",
+   "victims_total": 6,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "US",
+      "count": 4
+     },
+     {
+      "name": "CH",
+      "count": 1
+     },
+     {
+      "name": "IE",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "count": 4
+     },
+     {
+      "name": "Healthcare",
+      "count": 1
+     },
+     {
+      "name": "Transportation",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 6
+    }
+   ],
+   "history_size": 6,
+   "updated": "2026-12-05T21:22:40+00:00"
   }
  }
 }
