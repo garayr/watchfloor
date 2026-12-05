@@ -2,24 +2,24 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 4049,
-  "c2_servers": 854,
+  "total_iocs": 4333,
+  "c2_servers": 872,
   "families": [
    {
     "name": "VShell",
-    "iocs": 1641,
-    "c2": 13,
+    "iocs": 1675,
+    "c2": 10,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
     "name": "Mirai",
-    "iocs": 422,
-    "c2": 11,
+    "iocs": 444,
+    "c2": 13,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "SNOWLIGHT",
-    "iocs": 299,
+    "iocs": 310,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.snowlight"
    },
@@ -31,25 +31,25 @@
    },
    {
     "name": "Cobalt Strike",
-    "iocs": 109,
+    "iocs": 112,
     "c2": 24,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
+    "name": "Unknown Loader",
+    "iocs": 83,
+    "c2": 1,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
     "name": "Drifter",
-    "iocs": 50,
-    "c2": 50,
+    "iocs": 57,
+    "c2": 57,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
    },
    {
-    "name": "Vidar",
-    "iocs": 43,
-    "c2": 43,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
     "name": "IClickFix",
-    "iocs": 39,
+    "iocs": 46,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    },
@@ -61,7 +61,7 @@
    },
    {
     "name": "Unknown Stealer",
-    "iocs": 37,
+    "iocs": 39,
     "c2": 8,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
@@ -69,39 +69,39 @@
  },
  "urls": {
   "sample": 1000,
-  "online": 834,
+  "online": 845,
   "top_tags": [
    {
     "name": "github",
-    "count": 328
+    "count": 338
    },
    {
     "name": "js",
-    "count": 272
+    "count": 288
    },
    {
     "name": "VSCode",
-    "count": 267
-   },
-   {
-    "name": "mirai",
-    "count": 205
+    "count": 283
    },
    {
     "name": "Mozi",
-    "count": 179
+    "count": 207
+   },
+   {
+    "name": "mirai",
+    "count": 207
    },
    {
     "name": "elf",
-    "count": 119
+    "count": 123
    },
    {
     "name": "vshell",
-    "count": 96
+    "count": 97
    },
    {
     "name": "ua-wget",
-    "count": 83
+    "count": 84
    }
   ]
  },
@@ -486,10 +486,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-04T22:58:27+00:00",
-  "sans": "2026-12-04T22:58:27+00:00",
-  "otx": "2026-12-04T22:58:27+00:00",
-  "urlhaus": "2026-12-04T22:58:27+00:00"
+  "threatfox": "2026-12-05T04:07:16+00:00",
+  "sans": "2026-12-05T04:07:16+00:00",
+  "otx": "2026-12-05T04:07:16+00:00",
+  "urlhaus": "2026-12-05T04:07:16+00:00"
  },
- "generated_at": "2026-12-04T22:58:27+00:00"
+ "generated_at": "2026-12-05T04:07:16+00:00"
 }
