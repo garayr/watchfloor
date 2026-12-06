@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T21:22:40+00:00",
+ "generated_at": "2026-12-06T18:59:04+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -1715,8 +1715,8 @@
    "description": "Qilin ransomware was first observed in July of 2022. Qilin Ransomware is written in Golang and supports multiple encryption modes; all of which are controlled by the operator. Qilin actors practice double extortion – demanding payment for a decryptor, as well as for the non-release of stolen data.",
    "aliases": [],
    "first_seen": "2022-10-08",
-   "last_seen": "2026-11-29",
-   "victims_total": 2616,
+   "last_seen": "2026-12-06",
+   "victims_total": 2658,
    "cves": [
     {
      "id": "CVE-2025-31324",
@@ -1843,61 +1843,57 @@
     "countries": [
      {
       "name": "US",
-      "count": 1095
+      "count": 1112
      },
      {
       "name": "GB",
-      "count": 128
+      "count": 132
      },
      {
       "name": "CA",
       "count": 118
      },
      {
+      "name": "DE",
+      "count": 113
+     },
+     {
       "name": "FR",
       "count": 111
      },
      {
-      "name": "DE",
-      "count": 110
-     },
-     {
       "name": "ES",
-      "count": 87
+      "count": 90
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 541
+      "count": 547
      },
      {
       "name": "Professional Services",
-      "count": 424
+      "count": 438
      },
      {
       "name": "Technology",
-      "count": 284
+      "count": 287
      },
      {
       "name": "Healthcare",
-      "count": 211
+      "count": 214
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 191
+      "count": 193
      },
      {
       "name": "Financial Services",
-      "count": 169
+      "count": 172
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 192
-    },
     {
      "month": "2026-01",
      "count": 114
@@ -1940,11 +1936,15 @@
     },
     {
      "month": "2026-11",
-     "count": 72
+     "count": 80
+    },
+    {
+     "month": "2026-12",
+     "count": 34
     }
    ],
-   "history_size": 2616,
-   "updated": "2026-11-29T18:18:32+00:00"
+   "history_size": 2658,
+   "updated": "2026-12-06T18:59:04+00:00"
   },
   "incransom": {
    "name": "incransom",
@@ -2445,104 +2445,6 @@
    ],
    "history_size": 1681,
    "updated": "2026-11-14T00:39:34+00:00"
-  },
-  "Redact": {
-   "name": "Redact",
-   "description": null,
-   "aliases": [],
-   "first_seen": "2026-06-28",
-   "last_seen": "2026-11-05",
-   "victims_total": 10,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 10
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Energy & Utilities",
-      "count": 2
-     },
-     {
-      "name": "Healthcare",
-      "count": 2
-     },
-     {
-      "name": "Manufacturing",
-      "count": 2
-     },
-     {
-      "name": "Professional Services",
-      "count": 2
-     },
-     {
-      "name": "Financial Services",
-      "count": 1
-     },
-     {
-      "name": "Hospitality",
-      "count": 1
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 2
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 0
-    },
-    {
-     "month": "2026-09",
-     "count": 0
-    },
-    {
-     "month": "2026-10",
-     "count": 6
-    },
-    {
-     "month": "2026-11",
-     "count": 2
-    }
-   ],
-   "history_size": 10,
-   "updated": "2026-11-05T23:26:52+00:00"
   },
   "krybit": {
    "name": "krybit",
@@ -8483,6 +8385,104 @@
    ],
    "history_size": 6,
    "updated": "2026-12-05T21:22:40+00:00"
+  },
+  "2027 Dataleaks": {
+   "name": "2027 Dataleaks",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-06",
+   "last_seen": "2026-12-06",
+   "victims_total": 8,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "GB",
+      "count": 4
+     },
+     {
+      "name": "AU",
+      "count": 3
+     },
+     {
+      "name": "CA",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "count": 5
+     },
+     {
+      "name": "Financial Services",
+      "count": 1
+     },
+     {
+      "name": "Healthcare",
+      "count": 1
+     },
+     {
+      "name": "Technology",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 8
+    }
+   ],
+   "history_size": 8,
+   "updated": "2026-12-06T18:59:04+00:00"
   }
  }
 }

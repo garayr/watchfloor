@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2472,
-  "c2_servers": 1299,
+  "total_iocs": 2877,
+  "c2_servers": 1142,
   "families": [
    {
-    "name": "Mirai",
-    "iocs": 186,
-    "c2": 32,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+    "name": "Unknown Loader",
+    "iocs": 475,
+    "c2": 2,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "StrelaStealer",
-    "iocs": 184,
+    "iocs": 190,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
    },
    {
-    "name": "SalatStealer",
-    "iocs": 162,
-    "c2": 152,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer"
-   },
-   {
-    "name": "Unknown Loader",
-    "iocs": 116,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
-    "name": "Drifter",
-    "iocs": 73,
-    "c2": 73,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
-   },
-   {
-    "name": "VShell",
-    "iocs": 65,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
-   },
-   {
-    "name": "ClearFake",
-    "iocs": 58,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
-   },
-   {
-    "name": "Mozi",
-    "iocs": 36,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
     "name": "Coinminer",
-    "iocs": 33,
+    "iocs": 186,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
    },
    {
-    "name": "Unknown Stealer",
-    "iocs": 29,
+    "name": "Mirai",
+    "iocs": 111,
+    "c2": 29,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
+    "name": "php.shin_webshell",
+    "iocs": 98,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/php.shin_webshell"
+   },
+   {
+    "name": "VShell",
+    "iocs": 88,
     "c2": 3,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 72,
+    "c2": 72,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
+    "name": "ClearFake",
+    "iocs": 53,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
+    "name": "Unknown RAT",
+    "iocs": 53,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 42,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 997,
+  "online": 971,
   "top_tags": [
    {
     "name": "github",
-    "count": 988
+    "count": 883
    },
    {
     "name": "DEVPOPPER",
-    "count": 899
+    "count": 882
    },
    {
     "name": "js",
-    "count": 899
+    "count": 881
    },
    {
     "name": "TxDataHiding",
-    "count": 679
+    "count": 560
    },
    {
     "name": "VSCode",
-    "count": 220
-   },
-   {
-    "name": "RemusStealer",
-    "count": 86
+    "count": 321
    },
    {
     "name": "mirai",
-    "count": 5
+    "count": 14
    },
    {
-    "name": "Mozi",
-    "count": 3
+    "name": "dakkatoni",
+    "count": 6
+   },
+   {
+    "name": "SilverFox",
+    "count": 4
    }
   ]
  },
@@ -109,72 +109,72 @@
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 214131,
-   "targets": 259,
-   "sources": 10734
+   "records": 472316,
+   "targets": 292,
+   "sources": 15609
   },
   {
    "port": 22,
    "service": "SSH",
-   "records": 174385,
-   "targets": 275,
-   "sources": 5968
+   "records": 420409,
+   "targets": 298,
+   "sources": 10753
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 167046,
-   "targets": 271,
-   "sources": 5784
-  },
-  {
-   "port": 2323,
-   "service": "Telnet (alt)",
-   "records": 79438,
-   "targets": 235,
-   "sources": 901
+   "records": 408257,
+   "targets": 285,
+   "sources": 11093
   },
   {
    "port": 2222,
    "service": null,
-   "records": 66291,
-   "targets": 261,
-   "sources": 3093
+   "records": 169836,
+   "targets": 277,
+   "sources": 5010
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 60830,
-   "targets": 258,
-   "sources": 4299
+   "records": 158948,
+   "targets": 283,
+   "sources": 7849
   },
   {
    "port": 16767,
    "service": null,
-   "records": 56736,
-   "targets": 15,
-   "sources": 2647
-  },
-  {
-   "port": 137,
-   "service": null,
-   "records": 31445,
-   "targets": 182,
-   "sources": 405
-  },
-  {
-   "port": 123,
-   "service": "NTP",
-   "records": 30704,
-   "targets": 251,
-   "sources": 1979
+   "records": 131834,
+   "targets": 25,
+   "sources": 4543
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 27389,
-   "targets": 267,
-   "sources": 2917
+   "records": 107054,
+   "targets": 280,
+   "sources": 5921
+  },
+  {
+   "port": 2323,
+   "service": "Telnet (alt)",
+   "records": 104539,
+   "targets": 256,
+   "sources": 1658
+  },
+  {
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 80007,
+   "targets": 280,
+   "sources": 3580
+  },
+  {
+   "port": 137,
+   "service": null,
+   "records": 73925,
+   "targets": 205,
+   "sources": 672
   }
  ],
  "ports_date": "2026-12-06",
@@ -403,25 +403,6 @@
    "url": "https://otx.alienvault.com/pulse/6b1264831de3f149f87a8b18"
   },
   {
-   "name": "M365 Device Code Phishing Campaign Leads to Hundreds of Rogue Entra ID Registrations",
-   "summary": "An active device code phishing campaign targeting Microsoft 365 environments resulted in 468 rogue device registrations across 326 identities in 305 organizations throughout November 2026. The threat actor leverages…",
-   "date": "2026-12-03T17:21:16+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "device code phishing",
-    "roadtools",
-    "m365 compromise",
-    "rogue device registration",
-    "graphspy",
-    "entra id"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b11a50c18ae24e42b4f5f25"
-  },
-  {
    "name": "On-Chain and Out of Reach: ClickFix Campaign Delivers Windows and macOS Malware from the Blockchain",
    "summary": "An active ClickFix campaign leverages public blockchains to distribute malware targeting both Windows and macOS systems. Attackers inject loaders into compromised legitimate websites that retrieve malicious scripts from…",
    "date": "2026-12-03T17:16:04+00:00",
@@ -441,6 +422,28 @@
     "clickfix"
    ],
    "url": "https://otx.alienvault.com/pulse/6b11a3d479fb2def922291aa"
+  },
+  {
+   "name": "Armorsteal Unpacked: Breaking Down a Python Malware Kit That Steals Data and Mines Crypto",
+   "summary": "Armorsteal is a sophisticated Python-based malware kit that combines information stealing, cryptocurrency mining, and backdoor capabilities. Distributed through fake download pages for legitimate tools, it installs into…",
+   "date": "2026-11-06T14:11:04+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Armorsteal",
+    "XMRig"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "pyarmor obfuscation",
+    "credential harvesting",
+    "clipper",
+    "xmrig",
+    "xmrig miner",
+    "keylogger"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6aeddff8a8cf552b829954c3"
   },
   {
    "name": "ARTEX: Agentic Asbestos",
@@ -497,10 +500,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-06T10:53:02+00:00",
-  "sans": "2026-12-06T10:53:02+00:00",
-  "otx": "2026-12-06T10:53:02+00:00",
-  "urlhaus": "2026-12-06T10:53:02+00:00"
+  "threatfox": "2026-12-06T18:59:04+00:00",
+  "sans": "2026-12-06T18:59:04+00:00",
+  "otx": "2026-12-06T18:59:04+00:00",
+  "urlhaus": "2026-12-06T18:59:04+00:00"
  },
- "generated_at": "2026-12-06T10:53:02+00:00"
+ "generated_at": "2026-12-06T18:59:04+00:00"
 }
