@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2196,
-  "c2_servers": 931,
+  "total_iocs": 2472,
+  "c2_servers": 1299,
   "families": [
    {
-    "name": "SalatStealer",
-    "iocs": 171,
-    "c2": 158,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer"
-   },
-   {
     "name": "Mirai",
-    "iocs": 170,
-    "c2": 25,
+    "iocs": 186,
+    "c2": 32,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "VShell",
-    "iocs": 163,
-    "c2": 7,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
-   },
-   {
     "name": "StrelaStealer",
-    "iocs": 132,
+    "iocs": 184,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
    },
    {
-    "name": "Drifter",
-    "iocs": 81,
-    "c2": 81,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
-   },
-   {
-    "name": "ClearFake",
-    "iocs": 52,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+    "name": "SalatStealer",
+    "iocs": 162,
+    "c2": 152,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer"
    },
    {
     "name": "Unknown Loader",
-    "iocs": 46,
+    "iocs": 116,
     "c2": 4,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "Remcos",
-    "iocs": 35,
-    "c2": 34,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+    "name": "Drifter",
+    "iocs": 73,
+    "c2": 73,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
    },
    {
-    "name": "Unknown Stealer",
-    "iocs": 34,
-    "c2": 7,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+    "name": "VShell",
+    "iocs": 65,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+   },
+   {
+    "name": "ClearFake",
+    "iocs": 58,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 36,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "Coinminer",
     "iocs": 33,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
+   },
+   {
+    "name": "Unknown Stealer",
+    "iocs": 29,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 826,
+  "online": 997,
   "top_tags": [
    {
-    "name": "mirai",
-    "count": 318
-   },
-   {
     "name": "github",
-    "count": 269
+    "count": 988
    },
    {
-    "name": "Mozi",
-    "count": 247
-   },
-   {
-    "name": "VSCode",
-    "count": 226
+    "name": "DEVPOPPER",
+    "count": 899
    },
    {
     "name": "js",
-    "count": 226
+    "count": 899
    },
    {
-    "name": "elf",
-    "count": 199
+    "name": "TxDataHiding",
+    "count": 679
    },
    {
-    "name": "32-bit",
-    "count": 172
+    "name": "VSCode",
+    "count": 220
    },
    {
-    "name": "dakkatoni",
-    "count": 123
+    "name": "RemusStealer",
+    "count": 86
+   },
+   {
+    "name": "mirai",
+    "count": 5
+   },
+   {
+    "name": "Mozi",
+    "count": 3
    }
   ]
  },
@@ -109,75 +109,75 @@
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 577468,
-   "targets": 295,
-   "sources": 16328
-  },
-  {
-   "port": 23,
-   "service": "Telnet",
-   "records": 484035,
-   "targets": 280,
-   "sources": 10840
+   "records": 214131,
+   "targets": 259,
+   "sources": 10734
   },
   {
    "port": 22,
    "service": "SSH",
-   "records": 468382,
-   "targets": 299,
-   "sources": 10092
+   "records": 174385,
+   "targets": 275,
+   "sources": 5968
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 167046,
+   "targets": 271,
+   "sources": 5784
+  },
+  {
+   "port": 2323,
+   "service": "Telnet (alt)",
+   "records": 79438,
+   "targets": 235,
+   "sources": 901
   },
   {
    "port": 2222,
    "service": null,
-   "records": 191861,
-   "targets": 279,
-   "sources": 6097
+   "records": 66291,
+   "targets": 261,
+   "sources": 3093
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 164064,
-   "targets": 275,
-   "sources": 7360
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 141633,
-   "targets": 280,
-   "sources": 5396
+   "records": 60830,
+   "targets": 258,
+   "sources": 4299
   },
   {
    "port": 16767,
    "service": null,
-   "records": 139495,
-   "targets": 21,
-   "sources": 4497
+   "records": 56736,
+   "targets": 15,
+   "sources": 2647
   },
   {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 115623,
-   "targets": 281,
-   "sources": 3277
-  },
-  {
-   "port": 9000,
+   "port": 137,
    "service": null,
-   "records": 100732,
-   "targets": 260,
-   "sources": 2653
+   "records": 31445,
+   "targets": 182,
+   "sources": 405
   },
   {
    "port": 123,
    "service": "NTP",
-   "records": 80988,
-   "targets": 259,
-   "sources": 3435
+   "records": 30704,
+   "targets": 251,
+   "sources": 1979
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 27389,
+   "targets": 267,
+   "sources": 2917
   }
  ],
- "ports_date": "2026-12-05",
+ "ports_date": "2026-12-06",
  "diary": [
   {
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
@@ -443,23 +443,29 @@
    "url": "https://otx.alienvault.com/pulse/6b11a3d479fb2def922291aa"
   },
   {
-   "name": "A primer on AI Skill Security",
-   "summary": "This analysis explores security challenges associated with AI Skills, which are natural language instructions that guide AI agents in automating complex tasks. The document examines the structure of AI Skills, including…",
-   "date": "2026-12-03T14:01:14+00:00",
+   "name": "ARTEX: Agentic Asbestos",
+   "summary": "ARTEX is an open-source, LLM-driven autonomous penetration testing framework released in July 2026 that integrates AI agents with reconnaissance and exploitation capabilities. As of November 2026, 1,465 hosts run…",
+   "date": "2026-11-06T08:02:59+00:00",
    "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "agent security",
-    "ai skills",
-    "skill registry",
-    "supply chain attack",
-    "backdoor",
-    "mitre atlas"
+   "adversary": "Storm-0940",
+   "malware": [
+    "Cobalt Strike - S0154",
+    "Vshell",
+    "Adaptix C2"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b11762a0d645a6607f43c7b"
+   "countries": [],
+   "industries": [
+    "Finance"
+   ],
+   "tags": [
+    "cobalt strike",
+    "autonomous pentesting",
+    "artex",
+    "adaptix c2",
+    "vshell",
+    "connectwise compromise"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6aed89b36eddd48d6b209367"
   },
   {
    "name": "A Dish Served Lukewarm: The Refrigerator Botnet",
@@ -491,10 +497,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-06T02:30:26+00:00",
-  "sans": "2026-12-06T02:30:26+00:00",
-  "otx": "2026-12-06T02:30:26+00:00",
-  "urlhaus": "2026-12-06T02:30:26+00:00"
+  "threatfox": "2026-12-06T10:53:02+00:00",
+  "sans": "2026-12-06T10:53:02+00:00",
+  "otx": "2026-12-06T10:53:02+00:00",
+  "urlhaus": "2026-12-06T10:53:02+00:00"
  },
- "generated_at": "2026-12-06T02:30:26+00:00"
+ "generated_at": "2026-12-06T10:53:02+00:00"
 }
