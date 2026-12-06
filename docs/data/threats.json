@@ -2,21 +2,9 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2436,
-  "c2_servers": 990,
+  "total_iocs": 2196,
+  "c2_servers": 931,
   "families": [
-   {
-    "name": "VShell",
-    "iocs": 244,
-    "c2": 8,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 204,
-    "c2": 24,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
    {
     "name": "SalatStealer",
     "iocs": 171,
@@ -24,40 +12,52 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer"
    },
    {
-    "name": "Drifter",
-    "iocs": 82,
-    "c2": 82,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
+    "name": "Mirai",
+    "iocs": 170,
+    "c2": 25,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "SNOWLIGHT",
-    "iocs": 72,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.snowlight"
-   },
-   {
-    "name": "Unknown Loader",
-    "iocs": 69,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+    "name": "VShell",
+    "iocs": 163,
+    "c2": 7,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
     "name": "StrelaStealer",
-    "iocs": 56,
+    "iocs": 132,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
    },
    {
+    "name": "Drifter",
+    "iocs": 81,
+    "c2": 81,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 55,
+    "iocs": 52,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
+    "name": "Unknown Loader",
+    "iocs": 46,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Remcos",
     "iocs": 35,
     "c2": 34,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+   },
+   {
+    "name": "Unknown Stealer",
+    "iocs": 34,
+    "c2": 7,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
     "name": "Coinminer",
@@ -69,39 +69,39 @@
  },
  "urls": {
   "sample": 1000,
-  "online": 828,
+  "online": 826,
   "top_tags": [
    {
     "name": "mirai",
-    "count": 292
+    "count": 318
    },
    {
     "name": "github",
-    "count": 244
-   },
-   {
-    "name": "js",
-    "count": 213
-   },
-   {
-    "name": "VSCode",
-    "count": 201
+    "count": 269
    },
    {
     "name": "Mozi",
-    "count": 196
+    "count": 247
+   },
+   {
+    "name": "VSCode",
+    "count": 226
+   },
+   {
+    "name": "js",
+    "count": 226
    },
    {
     "name": "elf",
-    "count": 194
+    "count": 199
    },
    {
     "name": "32-bit",
-    "count": 167
+    "count": 172
    },
    {
     "name": "dakkatoni",
-    "count": 104
+    "count": 123
    }
   ]
  },
@@ -462,34 +462,39 @@
    "url": "https://otx.alienvault.com/pulse/6b11762a0d645a6607f43c7b"
   },
   {
-   "name": "Risk Alert: Widespread Propagation of the FlyLegit Botnet",
-   "summary": "In September 2026, CNCERT and NSFOCUS identified the continued spread of FlyLegit, a botnet targeting Linux servers and IoT devices. Named after the attackers' Telegram group, FlyLegit supports multiple DDoS attack…",
-   "date": "2026-12-03T12:41:36+00:00",
+   "name": "A Dish Served Lukewarm: The Refrigerator Botnet",
+   "summary": "Exposed Dixell/Copeland XWEB PRO refrigeration controllers are being exploited as abuse infrastructure. The STRIKE Team discovered a suspected SMTP botnet comprising nine IP addresses, with three confirmed as…",
+   "date": "2026-11-06T01:52:08+00:00",
    "author": "AlienVault",
    "adversary": null,
-   "malware": [
-    "FlyLegit"
-   ],
+   "malware": [],
    "countries": [
-    "China"
+    "Argentina",
+    "Belgium",
+    "Estonia",
+    "Finland",
+    "France",
+    "Hungary"
    ],
-   "industries": [],
+   "industries": [
+    "Retail"
+   ],
    "tags": [
-    "flylegit",
-    "shell access",
-    "cve-2018-10561",
-    "telnet",
-    "ddos",
-    "linux"
+    "cve-2026-25085",
+    "dixell copeland",
+    "proxy abuse",
+    "spam infrastructure",
+    "smtp botnet",
+    "refrigeration infrastructure"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1163804294eba2f567474f"
+   "url": "https://otx.alienvault.com/pulse/6aed32c8b1c53b811aaa8bb0"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-05T21:22:40+00:00",
-  "sans": "2026-12-05T21:22:40+00:00",
-  "otx": "2026-12-05T21:22:40+00:00",
-  "urlhaus": "2026-12-05T21:22:40+00:00"
+  "threatfox": "2026-12-06T02:30:26+00:00",
+  "sans": "2026-12-06T02:30:26+00:00",
+  "otx": "2026-12-06T02:30:26+00:00",
+  "urlhaus": "2026-12-06T02:30:26+00:00"
  },
- "generated_at": "2026-12-05T21:22:40+00:00"
+ "generated_at": "2026-12-06T02:30:26+00:00"
 }
