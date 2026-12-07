@@ -2,14 +2,26 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 3193,
-  "c2_servers": 1252,
+  "total_iocs": 3506,
+  "c2_servers": 1520,
   "families": [
    {
     "name": "Unknown Loader",
-    "iocs": 465,
+    "iocs": 428,
     "c2": 2,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
+    "name": "GammaLoad",
+    "iocs": 249,
+    "c2": 249,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/vbs.gammaload"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 192,
+    "c2": 159,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "Coinminer",
@@ -19,7 +31,7 @@
    },
    {
     "name": "StrelaStealer",
-    "iocs": 144,
+    "iocs": 139,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
    },
@@ -31,154 +43,147 @@
    },
    {
     "name": "Unknown RAT",
-    "iocs": 121,
+    "iocs": 126,
     "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    },
    {
+    "name": "Mirai",
+    "iocs": 112,
+    "c2": 29,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
     "name": "php.shin_webshell",
-    "iocs": 99,
+    "iocs": 100,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/php.shin_webshell"
    },
    {
-    "name": "Mirai",
-    "iocs": 97,
-    "c2": 30,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
-    "name": "Unknown Stealer",
-    "iocs": 97,
-    "c2": 50,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
-   },
-   {
     "name": "VShell",
-    "iocs": 84,
-    "c2": 5,
+    "iocs": 97,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
-   },
-   {
-    "name": "Vidar",
-    "iocs": 79,
-    "c2": 79,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 999,
+  "online": 963,
   "top_tags": [
    {
-    "name": "DEVPOPPER",
-    "count": 987
+    "name": "github",
+    "count": 816
    },
    {
-    "name": "github",
-    "count": 987
+    "name": "DEVPOPPER",
+    "count": 812
    },
    {
     "name": "js",
-    "count": 987
+    "count": 812
    },
    {
     "name": "TxDataHiding",
-    "count": 525
+    "count": 555
    },
    {
     "name": "VSCode",
-    "count": 462
+    "count": 257
    },
    {
-    "name": "Mozi",
-    "count": 6
+    "name": "elf",
+    "count": 85
    },
    {
-    "name": "mirai",
-    "count": 5
+    "name": "vshell",
+    "count": 80
    },
    {
-    "name": "dakkatoni",
-    "count": 4
+    "name": "linux",
+    "count": 40
    }
   ]
  },
  "ports": [
   {
-   "port": 443,
-   "service": "Web (HTTPS)",
-   "records": 472316,
-   "targets": 292,
-   "sources": 15609
-  },
-  {
    "port": 22,
    "service": "SSH",
-   "records": 420409,
-   "targets": 298,
-   "sources": 10753
+   "records": 102076,
+   "targets": 253,
+   "sources": 3830
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 408257,
-   "targets": 285,
-   "sources": 11093
+   "records": 66166,
+   "targets": 251,
+   "sources": 2008
   },
   {
-   "port": 2222,
-   "service": null,
-   "records": 169836,
-   "targets": 277,
-   "sources": 5010
-  },
-  {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 158948,
-   "targets": 283,
-   "sources": 7849
-  },
-  {
-   "port": 16767,
-   "service": null,
-   "records": 131834,
-   "targets": 25,
-   "sources": 4543
+   "port": 443,
+   "service": "Web (HTTPS)",
+   "records": 45066,
+   "targets": 235,
+   "sources": 3822
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 107054,
-   "targets": 280,
-   "sources": 5921
+   "records": 30741,
+   "targets": 233,
+   "sources": 1382
   },
   {
-   "port": 2323,
-   "service": "Telnet (alt)",
-   "records": 104539,
-   "targets": 256,
-   "sources": 1658
+   "port": 2222,
+   "service": null,
+   "records": 26198,
+   "targets": 228,
+   "sources": 1725
   },
   {
    "port": 8000,
    "service": "Web (alt)",
-   "records": 80007,
-   "targets": 280,
-   "sources": 3580
+   "records": 24743,
+   "targets": 233,
+   "sources": 956
   },
   {
-   "port": 137,
+   "port": 9000,
    "service": null,
-   "records": 73925,
-   "targets": 205,
-   "sources": 672
+   "records": 23538,
+   "targets": 195,
+   "sources": 579
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 22061,
+   "targets": 231,
+   "sources": 1523
+  },
+  {
+   "port": 7547,
+   "service": "Router management (TR-069)",
+   "records": 19327,
+   "targets": 176,
+   "sources": 419
+  },
+  {
+   "port": 5555,
+   "service": "Android debug (ADB)",
+   "records": 13635,
+   "targets": 183,
+   "sources": 421
   }
  ],
- "ports_date": "2026-12-06",
+ "ports_date": "2026-12-07",
  "diary": [
+  {
+   "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
+   "url": "https://isc.sans.edu/diary/rss/33580",
+   "date": "2026-12-07T02:15:11+00:00"
+  },
   {
    "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
    "url": "https://isc.sans.edu/diary/rss/33578",
@@ -203,11 +208,6 @@
    "title": "[Guest Diary] Shell probes exposed a potential honeypot fingerprint, (Thu, Dec 3rd)",
    "url": "https://isc.sans.edu/diary/rss/33546",
    "date": "2026-12-03T03:17:01+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
-   "url": "https://isc.sans.edu/diary/rss/33572",
-   "date": "2026-12-03T02:00:03+00:00"
   }
  ],
  "pulses": [
@@ -403,25 +403,30 @@
    "url": "https://otx.alienvault.com/pulse/6b1264831de3f149f87a8b18"
   },
   {
-   "name": "On-Chain and Out of Reach: ClickFix Campaign Delivers Windows and macOS Malware from the Blockchain",
-   "summary": "An active ClickFix campaign leverages public blockchains to distribute malware targeting both Windows and macOS systems. Attackers inject loaders into compromised legitimate websites that retrieve malicious scripts from…",
-   "date": "2026-12-03T17:16:04+00:00",
+   "name": "ARTEX abuse expands as cybercriminals target financial sector",
+   "summary": "In October 2026, the Cambodia-based threat actor Storm-3358 began leveraging the agentic AI offensive framework ARTEX to target financial organizations primarily in Southeast Asia and select global institutions. The…",
+   "date": "2026-11-07T05:23:08+00:00",
    "author": "AlienVault",
-   "adversary": null,
+   "adversary": "Storm-3358",
    "malware": [
-    "RtkAudioService"
+    "ARTEX",
+    "WISP",
+    "vshell",
+    "AdaptixC2"
    ],
    "countries": [],
-   "industries": [],
-   "tags": [
-    "infostealer",
-    "etherhiding",
-    "smart contracts",
-    "cross-platform",
-    "rtkaudioservice",
-    "clickfix"
+   "industries": [
+    "Finance"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b11a3d479fb2def922291aa"
+   "tags": [
+    "agentic ai",
+    "credential compromise",
+    "wisp",
+    "wisp rat",
+    "southeast asia",
+    "adaptixc2"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6aeeb5bc2f487ae6d84ea7e9"
   },
   {
    "name": "Armorsteal Unpacked: Breaking Down a Python Malware Kit That Steals Data and Mines Crypto",
@@ -500,10 +505,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-07T01:02:55+00:00",
-  "sans": "2026-12-07T01:02:55+00:00",
-  "otx": "2026-12-07T01:02:55+00:00",
-  "urlhaus": "2026-12-07T01:02:55+00:00"
+  "threatfox": "2026-12-07T09:46:53+00:00",
+  "sans": "2026-12-07T09:46:53+00:00",
+  "otx": "2026-12-07T09:46:53+00:00",
+  "urlhaus": "2026-12-07T09:46:53+00:00"
  },
- "generated_at": "2026-12-07T01:02:55+00:00"
+ "generated_at": "2026-12-07T09:46:53+00:00"
 }

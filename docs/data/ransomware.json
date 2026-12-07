@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-07T01:02:55+00:00",
+ "generated_at": "2026-12-07T09:46:53+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
- "total": 100,
+ "total": 99,
  "by_group": [
   {
    "name": "N0n",
-   "count": 41
+   "count": 40
   },
   {
    "name": "qilin",
@@ -21,19 +21,19 @@
    "count": 8
   },
   {
-   "name": "everest",
-   "count": 4
+   "name": "Spirals",
+   "count": 3
   },
   {
-   "name": "thegentlemen",
-   "count": 4
+   "name": "Vexy Ransomware",
+   "count": 3
+  },
+  {
+   "name": "emperador",
+   "count": 3
   },
   {
    "name": "Kotik",
-   "count": 2
-  },
-  {
-   "name": "Redwire",
    "count": 2
   }
  ],
@@ -43,36 +43,36 @@
    "count": 12
   },
   {
-   "name": "Manufacturing",
-   "count": 9
+   "name": "Technology",
+   "count": 7
   },
   {
-   "name": "Technology",
-   "count": 8
+   "name": "Manufacturing",
+   "count": 6
   },
   {
    "name": "Healthcare",
    "count": 5
   },
   {
-   "name": "Financial Services",
+   "name": "Other",
    "count": 4
   },
   {
-   "name": "Other",
+   "name": "Retail & E-Commerce",
    "count": 4
   }
  ],
  "by_country": [
   {
    "code": "GB",
-   "count": 46,
+   "count": 45,
    "lat": 51.5,
    "lon": -0.1
   },
   {
    "code": "US",
-   "count": 22,
+   "count": 25,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -83,28 +83,28 @@
    "lon": 151.2
   },
   {
-   "code": "AR",
-   "count": 2,
-   "lat": -34.6,
-   "lon": -58.4
-  },
-  {
    "code": "DE",
    "count": 2,
    "lat": 50.1,
    "lon": 8.7
   },
   {
-   "code": "JP",
+   "code": "IN",
    "count": 2,
-   "lat": 35.7,
-   "lon": 139.7
+   "lat": 19.1,
+   "lon": 72.9
   },
   {
-   "code": "TR",
-   "count": 2,
-   "lat": 41.0,
-   "lon": 29.0
+   "code": "AR",
+   "count": 1,
+   "lat": -34.6,
+   "lon": -58.4
+  },
+  {
+   "code": "BE",
+   "count": 1,
+   "lat": 50.8,
+   "lon": 4.4
   },
   {
    "code": "CA",
@@ -113,16 +113,22 @@
    "lon": -79.4
   },
   {
+   "code": "CH",
+   "count": 1,
+   "lat": 46.9,
+   "lon": 7.4
+  },
+  {
+   "code": "ES",
+   "count": 1,
+   "lat": 40.4,
+   "lon": -3.7
+  },
+  {
    "code": "FR",
    "count": 1,
    "lat": 48.9,
    "lon": 2.35
-  },
-  {
-   "code": "GR",
-   "count": 1,
-   "lat": 38.0,
-   "lon": 23.7
   },
   {
    "code": "IE",
@@ -131,16 +137,16 @@
    "lon": -6.3
   },
   {
-   "code": "IN",
-   "count": 1,
-   "lat": 19.1,
-   "lon": 72.9
-  },
-  {
    "code": "IT",
    "count": 1,
    "lat": 41.9,
    "lon": 12.5
+  },
+  {
+   "code": "JP",
+   "count": 1,
+   "lat": 35.7,
+   "lon": 139.7
   },
   {
    "code": "MY",
@@ -153,9 +159,87 @@
    "count": 1,
    "lat": 24.9,
    "lon": 67.0
+  },
+  {
+   "code": "TR",
+   "count": 1,
+   "lat": 41.0,
+   "lon": 29.0
   }
  ],
  "victims": [
+  {
+   "victim": "ShipMonk",
+   "group": "emperador",
+   "date": "2026-12-07T03:21:48+00:00",
+   "attack_date": "2026-12-07",
+   "country": "US",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/U2hpcE1vbmtAZW1wZXJhZG9y"
+  },
+  {
+   "victim": "Destin Solutions Ltd",
+   "group": "Spirals",
+   "date": "2026-12-07T02:59:03+00:00",
+   "attack_date": "2026-12-07",
+   "country": null,
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/RGVzdGluIFNvbHV0aW9ucyBMdGRAU3BpcmFscw=="
+  },
+  {
+   "victim": "Lauderdale County",
+   "group": "SoulGroup",
+   "date": "2026-12-07T02:58:41+00:00",
+   "attack_date": "2026-12-07",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/TGF1ZGVyZGFsZSBDb3VudHlAU291bEdyb3Vw"
+  },
+  {
+   "victim": "Kotak",
+   "group": "medusalocker",
+   "date": "2026-12-06T22:12:10+00:00",
+   "attack_date": "2026-12-06",
+   "country": "IN",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/S290YWtAbWVkdXNhbG9ja2Vy"
+  },
+  {
+   "victim": "Learnboost",
+   "group": "medusalocker",
+   "date": "2026-12-06T22:11:34+00:00",
+   "attack_date": "2026-12-06",
+   "country": "US",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/TGVhcm5ib29zdEBtZWR1c2Fsb2NrZXI="
+  },
+  {
+   "victim": "Nestle",
+   "group": "emperador",
+   "date": "2026-12-06T21:51:58+00:00",
+   "attack_date": "2026-12-06",
+   "country": "CH",
+   "sector": "Agriculture and Food Production",
+   "url": "https://www.ransomware.live/id/TmVzdGxlQGVtcGVyYWRvcg=="
+  },
+  {
+   "victim": "Unknown - Spain",
+   "group": "Vexy Ransomware",
+   "date": "2026-12-06T21:03:14+00:00",
+   "attack_date": "2026-12-06",
+   "country": "ES",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/VW5rbm93biAtIFNwYWluQFZleHkgUmFuc29td2FyZQ=="
+  },
+  {
+   "victim": "Unknown - Belgium",
+   "group": "Vexy Ransomware",
+   "date": "2026-12-06T21:02:54+00:00",
+   "attack_date": "2026-12-06",
+   "country": "BE",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/VW5rbm93biAtIEJlbGdpdW1AVmV4eSBSYW5zb213YXJl"
+  },
   {
    "victim": "Estia Health Pty Ltd",
    "group": "2027 Dataleaks",
@@ -508,42 +592,6 @@
    "url": "https://www.ransomware.live/id/SmFzcGVyIENvdW50eSBSZW1jQHBsYXk="
   },
   {
-   "victim": "Jacobi Group",
-   "group": "thegentlemen",
-   "date": "2026-12-04T19:24:51+00:00",
-   "attack_date": "2026-12-04",
-   "country": null,
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/SmFjb2JpIEdyb3VwQHRoZWdlbnRsZW1lbg=="
-  },
-  {
-   "victim": "Banco de San Juan",
-   "group": "thegentlemen",
-   "date": "2026-12-04T19:24:31+00:00",
-   "attack_date": "2026-12-04",
-   "country": "AR",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/QmFuY28gZGUgU2FuIEp1YW5AdGhlZ2VudGxlbWVu"
-  },
-  {
-   "victim": "Jure Law Firm",
-   "group": "thegentlemen",
-   "date": "2026-12-04T19:24:10+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GR",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/SnVyZSBMYXcgRmlybUB0aGVnZW50bGVtZW4="
-  },
-  {
-   "victim": "MailMak",
-   "group": "thegentlemen",
-   "date": "2026-12-04T19:23:59+00:00",
-   "attack_date": "2026-12-04",
-   "country": "TR",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/TWFpbE1ha0B0aGVnZW50bGVtZW4="
-  },
-  {
    "victim": "Bauer Engineering India Private",
    "group": "Global Secret Group",
    "date": "2026-12-04T19:22:47+00:00",
@@ -650,15 +698,6 @@
    "country": "GB",
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ1QE4wbg=="
-  },
-  {
-   "victim": "Company #344",
-   "group": "N0n",
-   "date": "2026-12-04T19:01:48+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ0QE4wbg=="
   },
   {
    "victim": "Company #343",
@@ -1019,42 +1058,6 @@
    "country": "US",
    "sector": "Technology",
    "url": "https://www.ransomware.live/id/SW5mb3JAZXZlcmVzdA=="
-  },
-  {
-   "victim": "Fly Timber Company",
-   "group": "Doommageddon",
-   "date": "2026-12-04T14:22:02+00:00",
-   "attack_date": "2026-12-04",
-   "country": null,
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/Rmx5IFRpbWJlciBDb21wYW55QERvb21tYWdlZGRvbg=="
-  },
-  {
-   "victim": "am*****s.com",
-   "group": "everstake",
-   "date": "2026-12-04T12:35:58+00:00",
-   "attack_date": "2026-12-04",
-   "country": null,
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/YW0qKioqKnMuY29tQGV2ZXJzdGFrZQ=="
-  },
-  {
-   "victim": "Publication Has Begun: 1.5 Million Files From a Large US Insurance Company",
-   "group": "everest",
-   "date": "2026-12-04T12:35:20+00:00",
-   "attack_date": "2026-12-04",
-   "country": null,
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/UHVibGljYXRpb24gSGFzIEJlZ3VuOiAxLjUgTWlsbGlvbiBGaWxlcyBGcm9tIGEgTGFyZ2UgVVMgSW5zdXJhbmNlIENvbXBhbnlAZXZlcmVzdA=="
-  },
-  {
-   "victim": "Toyota",
-   "group": "everest",
-   "date": "2026-12-04T12:34:42+00:00",
-   "attack_date": "2026-12-04",
-   "country": "JP",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/VG95b3RhQGV2ZXJlc3Q="
   }
  ]
 }

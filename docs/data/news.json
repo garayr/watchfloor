@@ -82,20 +82,71 @@
      "date": "2026-12-04T10:42:06+00:00",
      "url": "https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-     "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive…",
-     "source": "The Hacker News",
-     "date": "2026-12-04T07:08:57+00:00",
-     "url": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From P-256",
+     "summary": "Anthropic and OpenAI say AI models uncovered flaws in the math behind existing cryptography as browser makers prepare to drop P-256. The post OpenAI, Anthropic Confirm Cryptographic Flaws as Browsers Move Away From…",
+     "source": "SecurityWeek",
+     "date": "2026-12-07T09:35:00+00:00",
+     "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+     "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API…",
+     "source": "BleepingComputer",
+     "date": "2026-12-07T09:34:17+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-139934"
+     ]
+    },
+    {
+     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+     "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-07T08:30:41+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+     "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and…",
+     "source": "The Hacker News",
+     "date": "2026-12-07T08:28:10+00:00",
+     "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+     "summary": "The flaw allows an unauthenticated attacker to read a recipient’s emails or send mail on their behalf. The post Microsoft Warns of Exploited Exchange Zero-Day appeared first on SecurityWeek.",
+     "source": "SecurityWeek",
+     "date": "2026-12-07T07:48:45+00:00",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious…",
+     "source": "The Hacker News",
+     "date": "2026-12-07T06:16:21+00:00",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+     "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as…",
+     "source": "The Hacker News",
+     "date": "2026-12-07T05:42:14+00:00",
+     "url": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+     "group": "Exploited right now"
+    },
     {
      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
@@ -158,14 +209,6 @@
      "group": "Exploited right now"
     },
     {
-     "title": "OpenEMR healthcare software bugs exploited for credential theft",
-     "summary": "Threat actors began exploiting multiple vulnerabilities in the open-source OpenEMR electronic health records system within 24 hours of their public disclosure. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-04T13:05:24+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
-     "group": "Exploited right now"
-    },
-    {
      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on…",
      "source": "SecurityWeek",
@@ -174,49 +217,11 @@
      "group": "Exploited right now"
     },
     {
-     "title": "Another Acronis Backup Plugin Zero-Day Exploited in Attacks",
-     "summary": "A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure. The post Another Acronis Backup Plugin Zero-Day Exploited in Attacks appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-04T08:02:45+00:00",
-     "url": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-87887"
-     ]
-    },
-    {
      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on…",
      "source": "The Hacker News",
      "date": "2026-12-04T07:26:58+00:00",
      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension…",
-     "source": "The Hacker News",
-     "date": "2026-12-04T04:19:14+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-87887"
-     ]
-    },
-    {
-     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-     "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as…",
-     "source": "The Hacker News",
-     "date": "2026-12-03T18:23:43+00:00",
-     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-     "summary": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about…",
-     "source": "The Hacker News",
-     "date": "2026-12-03T17:45:35+00:00",
-     "url": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
      "group": "Exploited right now"
     }
    ]
@@ -238,14 +243,6 @@
      "source": "The Hacker News",
      "date": "2026-12-04T16:16:11+00:00",
      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
-     "summary": "A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-04T14:15:23+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
      "group": "Malware and campaigns"
     }
    ]
