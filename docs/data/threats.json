@@ -2,20 +2,14 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2877,
-  "c2_servers": 1142,
+  "total_iocs": 3193,
+  "c2_servers": 1252,
   "families": [
    {
     "name": "Unknown Loader",
-    "iocs": 475,
+    "iocs": 465,
     "c2": 2,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
-    "name": "StrelaStealer",
-    "iocs": 190,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
    },
    {
     "name": "Coinminer",
@@ -24,83 +18,89 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
    },
    {
-    "name": "Mirai",
-    "iocs": 111,
-    "c2": 29,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+    "name": "StrelaStealer",
+    "iocs": 144,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
+   },
+   {
+    "name": "Amadey",
+    "iocs": 133,
+    "c2": 5,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.amadey"
+   },
+   {
+    "name": "Unknown RAT",
+    "iocs": 121,
+    "c2": 9,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    },
    {
     "name": "php.shin_webshell",
-    "iocs": 98,
+    "iocs": 99,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/php.shin_webshell"
    },
    {
+    "name": "Mirai",
+    "iocs": 97,
+    "c2": 30,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
+    "name": "Unknown Stealer",
+    "iocs": 97,
+    "c2": 50,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
+   {
     "name": "VShell",
-    "iocs": 88,
-    "c2": 3,
+    "iocs": 84,
+    "c2": 5,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
     "name": "Vidar",
-    "iocs": 72,
-    "c2": 72,
+    "iocs": 79,
+    "c2": 79,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "ClearFake",
-    "iocs": 53,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
-   },
-   {
-    "name": "Unknown RAT",
-    "iocs": 53,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
-   },
-   {
-    "name": "Mozi",
-    "iocs": 42,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 971,
+  "online": 999,
   "top_tags": [
    {
-    "name": "github",
-    "count": 883
+    "name": "DEVPOPPER",
+    "count": 987
    },
    {
-    "name": "DEVPOPPER",
-    "count": 882
+    "name": "github",
+    "count": 987
    },
    {
     "name": "js",
-    "count": 881
+    "count": 987
    },
    {
     "name": "TxDataHiding",
-    "count": 560
+    "count": 525
    },
    {
     "name": "VSCode",
-    "count": 321
+    "count": 462
    },
    {
-    "name": "mirai",
-    "count": 14
-   },
-   {
-    "name": "dakkatoni",
+    "name": "Mozi",
     "count": 6
    },
    {
-    "name": "SilverFox",
+    "name": "mirai",
+    "count": 5
+   },
+   {
+    "name": "dakkatoni",
     "count": 4
    }
   ]
@@ -180,6 +180,11 @@
  "ports_date": "2026-12-06",
  "diary": [
   {
+   "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
+   "url": "https://isc.sans.edu/diary/rss/33578",
+   "date": "2026-12-06T21:21:01+00:00"
+  },
+  {
    "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
    "url": "https://isc.sans.edu/diary/rss/33576",
    "date": "2026-12-04T17:26:31+00:00"
@@ -203,11 +208,6 @@
    "title": "ISC Stormcast For Thursday, December 3rd, 2026 https://isc.sans.edu/podcastdetail/10202, (Thu, Dec 3rd)",
    "url": "https://isc.sans.edu/diary/rss/33572",
    "date": "2026-12-03T02:00:03+00:00"
-  },
-  {
-   "title": "SSH Bots Are Guessing Passwords for AI Agents' Accounts, (Wed, Dec 2nd)",
-   "url": "https://isc.sans.edu/diary/rss/33570",
-   "date": "2026-12-02T20:15:39+00:00"
   }
  ],
  "pulses": [
@@ -500,10 +500,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-06T18:59:04+00:00",
-  "sans": "2026-12-06T18:59:04+00:00",
-  "otx": "2026-12-06T18:59:04+00:00",
-  "urlhaus": "2026-12-06T18:59:04+00:00"
+  "threatfox": "2026-12-07T01:02:55+00:00",
+  "sans": "2026-12-07T01:02:55+00:00",
+  "otx": "2026-12-07T01:02:55+00:00",
+  "urlhaus": "2026-12-07T01:02:55+00:00"
  },
- "generated_at": "2026-12-06T18:59:04+00:00"
+ "generated_at": "2026-12-07T01:02:55+00:00"
 }

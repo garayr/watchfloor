@@ -17,7 +17,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
    "kev": true,
-   "epss": 0.015,
+   "epss": 0.0283,
    "cvss": 9.8,
    "sev": "critical",
    "news": [
@@ -46,7 +46,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
    "kev": true,
-   "epss": 0.007,
+   "epss": 0.0306,
    "cvss": 9.3,
    "sev": "critical",
    "news": [
@@ -75,7 +75,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
    "kev": true,
-   "epss": 0.006,
+   "epss": 0.0253,
    "cvss": 9.3,
    "sev": "critical",
    "news": [
@@ -172,30 +172,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125160",
    "kev": true,
-   "epss": 0.0086,
+   "epss": 0.0092,
    "cvss": 6.3,
    "sev": "high"
-  },
-  {
-   "id": "CVE-2026-129243",
-   "date": "2026-11-27",
-   "src": "CISA",
-   "vendor": "OSGeo GeoServer",
-   "vendor_name": "OSGeo",
-   "product": "GeoServer",
-   "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
-   "detail": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code…",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-30",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-129243"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
-   "kev": true,
-   "epss": 0.7119,
-   "cvss": 8.8,
-   "sev": "critical"
   },
   {
    "id": "CVE-2026-136716",
@@ -235,8 +214,29 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120705",
    "kev": true,
-   "epss": 0.2274,
+   "epss": 0.4019,
    "cvss": 8.6,
+   "sev": "high"
+  },
+  {
+   "id": "CVE-2026-129243",
+   "date": "2026-11-27",
+   "src": "CISA",
+   "vendor": "OSGeo GeoServer",
+   "vendor_name": "OSGeo",
+   "product": "GeoServer",
+   "title": "OSGeo GeoServer Incorrect Authorization Vulnerability",
+   "detail": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-11-30",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-129243"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-129243",
+   "kev": true,
+   "epss": 0.3851,
+   "cvss": 8.8,
    "sev": "high"
   },
   {
@@ -298,7 +298,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
    "kev": true,
-   "epss": 0.0294,
+   "epss": 0.0296,
    "cvss": 9.9,
    "sev": "critical"
   },
@@ -676,7 +676,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-40217",
    "kev": true,
-   "epss": 0.8312,
+   "epss": 0.8403,
    "cvss": 8.8,
    "sev": "critical"
   },
@@ -994,27 +994,6 @@
    "epss": 0.0101,
    "cvss": 9.8,
    "sev": "critical"
-  },
-  {
-   "id": "CVE-2026-19868",
-   "date": "2026-11-06",
-   "src": "CISA",
-   "vendor": "SonicWall SonicOS SSLVPN",
-   "vendor_name": "SonicWall",
-   "product": "SonicOS SSLVPN",
-   "title": "SonicWall SonicOS SSLVPN Use of Single-factor Authentication Vulnerability",
-   "detail": "SonicWall SonicOS SSLVPN contains a use of single-factor authentication vulnerability that may allow a user with valid credentials for an alternate authentication method to bypass SAML authentication controls. Successful exploitation may also bypass SAML-enforced multi-factor authentication (MFA).",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-20",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-19868"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-19868",
-   "kev": true,
-   "epss": 0.0804,
-   "cvss": 7.5,
-   "sev": "high"
   }
  ]
 }
