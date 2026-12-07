@@ -1,6 +1,46 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-145693",
+   "date": "2026-12-07",
+   "src": "CISA",
+   "vendor": "Microsoft Exchange Server",
+   "vendor_name": "Microsoft",
+   "product": "Exchange Server",
+   "title": "Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+   "detail": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can execute attacker-controlled script in the user's session, allowing the attacker to read or send mail as that user.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-10",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-145693"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145693",
+   "kev": true,
+   "cvss": 9.3,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-07T08:30:41+00:00"
+    },
+    {
+     "title": "Microsoft Warns of Exploited Exchange Zero-Day",
+     "url": "https://www.securityweek.com/microsoft-warns-of-exploited-exchange-zero-day/",
+     "source": "SecurityWeek",
+     "date": "2026-12-07T07:48:45+00:00"
+    },
+    {
+     "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+     "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+     "source": "The Hacker News",
+     "date": "2026-12-07T06:16:21+00:00"
+    }
+   ]
+  },
+  {
    "id": "CVE-2026-139934",
    "date": "2026-12-04",
    "src": "CISA",
@@ -22,8 +62,14 @@
    "sev": "critical",
    "news": [
     {
-     "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+     "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
+     "source": "SecurityWeek",
+     "date": "2026-12-07T11:03:36+00:00"
+    },
+    {
+     "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
      "source": "BleepingComputer",
      "date": "2026-12-07T09:34:17+00:00"
     },
@@ -374,7 +420,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
    "kev": true,
-   "epss": 0.0218,
+   "epss": 0.022,
    "cvss": 8.8,
    "sev": "high"
   },
@@ -710,7 +756,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-90436",
    "kev": true,
-   "epss": 0.6663,
+   "epss": 0.7071,
    "cvss": 9.8,
    "sev": "critical"
   },
