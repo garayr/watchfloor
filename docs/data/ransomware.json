@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T08:28:21+00:00",
+ "generated_at": "2026-12-08T20:43:53+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 98,
@@ -9,12 +9,12 @@
    "count": 18
   },
   {
-   "name": "N0n",
-   "count": 12
+   "name": "qilin",
+   "count": 13
   },
   {
-   "name": "qilin",
-   "count": 12
+   "name": "BrainCipher",
+   "count": 7
   },
   {
    "name": "incransom",
@@ -40,47 +40,53 @@
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 21
+   "count": 22
   },
   {
    "name": "Professional Services",
-   "count": 14
+   "count": 15
   },
   {
    "name": "Manufacturing",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Technology",
-   "count": 7
+   "count": 10
+  },
+  {
+   "name": "Other",
+   "count": 5
   },
   {
    "name": "Energy & Utilities",
-   "count": 3
-  },
-  {
-   "name": "Financial Services",
    "count": 3
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 31,
+   "count": 32,
    "lat": 39.0,
    "lon": -77.5
   },
   {
+   "code": "AU",
+   "count": 12,
+   "lat": -33.9,
+   "lon": 151.2
+  },
+  {
    "code": "GB",
-   "count": 17,
+   "count": 10,
    "lat": 51.5,
    "lon": -0.1
   },
   {
-   "code": "AU",
-   "count": 11,
-   "lat": -33.9,
-   "lon": 151.2
+   "code": "DE",
+   "count": 6,
+   "lat": 50.1,
+   "lon": 8.7
   },
   {
    "code": "CH",
@@ -89,28 +95,28 @@
    "lon": 7.4
   },
   {
-   "code": "DE",
-   "count": 3,
-   "lat": 50.1,
-   "lon": 8.7
-  },
-  {
    "code": "CA",
-   "count": 2,
+   "count": 3,
    "lat": 43.7,
    "lon": -79.4
   },
   {
-   "code": "IN",
+   "code": "ES",
    "count": 2,
-   "lat": 19.1,
-   "lon": 72.9
+   "lat": 40.4,
+   "lon": -3.7
   },
   {
    "code": "IT",
    "count": 2,
    "lat": 41.9,
    "lon": 12.5
+  },
+  {
+   "code": "SG",
+   "count": 2,
+   "lat": 1.35,
+   "lon": 103.8
   },
   {
    "code": "TR",
@@ -137,10 +143,10 @@
    "lon": 4.4
   },
   {
-   "code": "ES",
+   "code": "BR",
    "count": 1,
-   "lat": 40.4,
-   "lon": -3.7
+   "lat": -23.5,
+   "lon": -46.6
   },
   {
    "code": "FI",
@@ -155,10 +161,16 @@
    "lon": 2.35
   },
   {
-   "code": "IE",
+   "code": "IN",
    "count": 1,
-   "lat": 53.3,
-   "lon": -6.3
+   "lat": 19.1,
+   "lon": 72.9
+  },
+  {
+   "code": "IR",
+   "count": 1,
+   "lat": 35.7,
+   "lon": 51.4
   },
   {
    "code": "JP",
@@ -185,12 +197,6 @@
    "lon": 67.0
   },
   {
-   "code": "SG",
-   "count": 1,
-   "lat": 1.35,
-   "lon": 103.8
-  },
-  {
    "code": "TH",
    "count": 1,
    "lat": 13.75,
@@ -198,6 +204,141 @@
   }
  ],
  "victims": [
+  {
+   "victim": "alvandigroup.com",
+   "group": "BrainCipher",
+   "date": "2026-12-08T15:51:37+00:00",
+   "attack_date": "2026-12-08",
+   "country": "IR",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/YWx2YW5kaWdyb3VwLmNvbUBCcmFpbkNpcGhlcg=="
+  },
+  {
+   "victim": "dubinlawoffice.com",
+   "group": "BrainCipher",
+   "date": "2026-12-08T15:51:00+00:00",
+   "attack_date": "2026-12-08",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/ZHViaW5sYXdvZmZpY2UuY29tQEJyYWluQ2lwaGVy"
+  },
+  {
+   "victim": "FISOTEC",
+   "group": "qilin",
+   "date": "2026-12-08T15:40:54+00:00",
+   "attack_date": "2026-12-08",
+   "country": "BR",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/RklTT1RFQ0BxaWxpbg=="
+  },
+  {
+   "victim": "1stmile.com",
+   "group": "BrainCipher",
+   "date": "2026-12-08T14:52:25+00:00",
+   "attack_date": "2026-12-08",
+   "country": "SG",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/MXN0bWlsZS5jb21AQnJhaW5DaXBoZXI="
+  },
+  {
+   "victim": "axis.bc.ca",
+   "group": "BrainCipher",
+   "date": "2026-12-08T14:51:50+00:00",
+   "attack_date": "2026-12-08",
+   "country": "CA",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/YXhpcy5iYy5jYUBCcmFpbkNpcGhlcg=="
+  },
+  {
+   "victim": "alanbiller.com",
+   "group": "BrainCipher",
+   "date": "2026-12-08T14:51:12+00:00",
+   "attack_date": "2026-12-08",
+   "country": "GB",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/YWxhbmJpbGxlci5jb21AQnJhaW5DaXBoZXI="
+  },
+  {
+   "victim": "Energo",
+   "group": "aurora",
+   "date": "2026-12-08T13:58:18+00:00",
+   "attack_date": "2026-12-08",
+   "country": null,
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/RW5lcmdvQGF1cm9yYQ=="
+  },
+  {
+   "victim": "H.J. Langdon & Co Pty Ltd",
+   "group": "aurora",
+   "date": "2026-12-08T12:31:35+00:00",
+   "attack_date": "2026-12-08",
+   "country": "AU",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/SC5KLiBMYW5nZG9uICYgQ28gUHR5IEx0ZEBhdXJvcmE="
+  },
+  {
+   "victim": "M-Powered Solutions",
+   "group": "AiLock",
+   "date": "2026-12-08T10:50:09+00:00",
+   "attack_date": "2026-12-08",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/TS1Qb3dlcmVkIFNvbHV0aW9uc0BBaUxvY2s="
+  },
+  {
+   "victim": "Benigar Corporación",
+   "group": "Wallstreet",
+   "date": "2026-12-08T08:58:32+00:00",
+   "attack_date": "2026-12-08",
+   "country": "ES",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/QmVuaWdhciBDb3Jwb3JhY2nDs25AV2FsbHN0cmVldA=="
+  },
+  {
+   "victim": "SAVANT CARE / OAK VIEW LAW GROUP / GRMTECH GROUP",
+   "group": "morpheus",
+   "date": "2026-12-08T07:39:22+00:00",
+   "attack_date": "2026-12-08",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/U0FWQU5UIENBUkUgLyBPQUsgVklFVyBMQVcgR1JPVVAgLyBHUk1URUNIIEdST1VQQG1vcnBoZXVz"
+  },
+  {
+   "victim": "SAATI Deutschland GmbH",
+   "group": "payload",
+   "date": "2026-12-08T06:45:06+00:00",
+   "attack_date": "2026-12-08",
+   "country": "DE",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/U0FBVEkgRGV1dHNjaGxhbmQgR21iSEBwYXlsb2Fk"
+  },
+  {
+   "victim": "CeCon Computer Systems GmbH",
+   "group": "payload",
+   "date": "2026-12-08T06:44:08+00:00",
+   "attack_date": "2026-12-08",
+   "country": "DE",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/Q2VDb24gQ29tcHV0ZXIgU3lzdGVtcyBHbWJIQHBheWxvYWQ="
+  },
+  {
+   "victim": "Häcker Planungsbüro für Aufzugs- und Fördertechnik GmbH & Co. KG",
+   "group": "payload",
+   "date": "2026-12-08T06:43:11+00:00",
+   "attack_date": "2026-12-08",
+   "country": "DE",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/SMOkY2tlciBQbGFudW5nc2LDvHJvIGbDvHIgQXVmenVncy0gdW5kIEbDtnJkZXJ0ZWNobmlrIEdtYkggJiBDby4gS0dAcGF5bG9hZA=="
+  },
+  {
+   "victim": "familywall.com",
+   "group": "Kotik",
+   "date": "2026-12-08T05:52:53+00:00",
+   "attack_date": "2026-12-08",
+   "country": "GB",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/ZmFtaWx5d2FsbC5jb21AS290aWs="
+  },
   {
    "victim": "ExxonMobil",
    "group": "Whitearmor",
@@ -944,141 +1085,6 @@
    "country": null,
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/TC4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw"
-  },
-  {
-   "victim": "Consolidated Electrical Distributors",
-   "group": "takahashi",
-   "date": "2026-12-04T20:25:47+00:00",
-   "attack_date": "2026-12-04",
-   "country": "US",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/Q29uc29saWRhdGVkIEVsZWN0cmljYWwgRGlzdHJpYnV0b3JzQHRha2FoYXNoaQ=="
-  },
-  {
-   "victim": "dubapp.com",
-   "group": "Kotik",
-   "date": "2026-12-04T19:52:16+00:00",
-   "attack_date": "2026-12-04",
-   "country": "IE",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/ZHViYXBwLmNvbUBLb3Rpaw=="
-  },
-  {
-   "victim": "Jasper County Remc",
-   "group": "play",
-   "date": "2026-12-04T19:51:52+00:00",
-   "attack_date": "2026-12-04",
-   "country": "US",
-   "sector": "Energy & Utilities",
-   "url": "https://www.ransomware.live/id/SmFzcGVyIENvdW50eSBSZW1jQHBsYXk="
-  },
-  {
-   "victim": "Bauer Engineering India Private",
-   "group": "Global Secret Group",
-   "date": "2026-12-04T19:22:47+00:00",
-   "attack_date": "2026-12-04",
-   "country": "IN",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/QmF1ZXIgRW5naW5lZXJpbmcgSW5kaWEgUHJpdmF0ZUBHbG9iYWwgU2VjcmV0IEdyb3Vw"
-  },
-  {
-   "victim": "Company #356",
-   "group": "N0n",
-   "date": "2026-12-04T19:09:21+00:00",
-   "attack_date": "2026-12-04",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU2QE4wbg=="
-  },
-  {
-   "victim": "Company #355",
-   "group": "N0n",
-   "date": "2026-12-04T19:08:44+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU1QE4wbg=="
-  },
-  {
-   "victim": "Company #354",
-   "group": "N0n",
-   "date": "2026-12-04T19:08:07+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzU0QE4wbg=="
-  },
-  {
-   "victim": "Company #353",
-   "group": "N0n",
-   "date": "2026-12-04T19:07:30+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUzQE4wbg=="
-  },
-  {
-   "victim": "Company #352",
-   "group": "N0n",
-   "date": "2026-12-04T19:06:53+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUyQE4wbg=="
-  },
-  {
-   "victim": "Company #351",
-   "group": "N0n",
-   "date": "2026-12-04T19:06:16+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUxQE4wbg=="
-  },
-  {
-   "victim": "Company #350",
-   "group": "N0n",
-   "date": "2026-12-04T19:05:39+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzUwQE4wbg=="
-  },
-  {
-   "victim": "Company #349",
-   "group": "N0n",
-   "date": "2026-12-04T19:05:00+00:00",
-   "attack_date": "2026-12-04",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ5QE4wbg=="
-  },
-  {
-   "victim": "Company #348",
-   "group": "N0n",
-   "date": "2026-12-04T19:04:14+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ4QE4wbg=="
-  },
-  {
-   "victim": "Company #347",
-   "group": "N0n",
-   "date": "2026-12-04T19:03:38+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ3QE4wbg=="
-  },
-  {
-   "victim": "Company #345",
-   "group": "N0n",
-   "date": "2026-12-04T19:02:24+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ1QE4wbg=="
   }
  ]
 }

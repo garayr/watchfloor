@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 3075,
+  "total_iocs": 2937,
   "c2_servers": 2076,
   "families": [
    {
     "name": "StrelaStealer",
-    "iocs": 139,
+    "iocs": 105,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
    },
    {
-    "name": "VShell",
-    "iocs": 67,
-    "c2": 12,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+    "name": "Mirai",
+    "iocs": 50,
+    "c2": 9,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 48,
+    "c2": 48,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
+    "name": "ZStealer",
+    "iocs": 48,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
+   },
+   {
+    "name": "Drifter",
+    "iocs": 40,
+    "c2": 40,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 34,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
+    "name": "Remcos",
+    "iocs": 33,
+    "c2": 33,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    },
    {
     "name": "AMOS",
-    "iocs": 47,
+    "iocs": 29,
     "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
-    "name": "Vidar",
-    "iocs": 47,
-    "c2": 47,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "Remcos",
-    "iocs": 41,
-    "c2": 41,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 37,
+    "iocs": 29,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Mirai",
-    "iocs": 37,
-    "c2": 2,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
-    "name": "Drifter",
-    "iocs": 36,
-    "c2": 36,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 34,
+    "iocs": 26,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
-    "name": "Unknown Stealer",
-    "iocs": 31,
-    "c2": 5,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 997,
+  "online": 1000,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 985
+    "count": 982
    },
    {
     "name": "github",
-    "count": 985
+    "count": 982
    },
    {
     "name": "js",
-    "count": 985
+    "count": 982
    },
    {
     "name": "TxDataHiding",
-    "count": 833
+    "count": 779
    },
    {
     "name": "VSCode",
-    "count": 153
+    "count": 203
    },
    {
     "name": "Mozi",
-    "count": 12
+    "count": 16
    },
    {
     "name": "32-bit",
-    "count": 1
+    "count": 2
    },
    {
     "name": "elf",
-    "count": 1
+    "count": 2
    }
   ]
  },
@@ -109,75 +109,75 @@
   {
    "port": 22,
    "service": "SSH",
-   "records": 137684,
-   "targets": 291,
-   "sources": 5842
+   "records": 559007,
+   "targets": 293,
+   "sources": 11153
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 108350,
-   "targets": 275,
-   "sources": 4625
-  },
-  {
-   "port": 443,
-   "service": "Web (HTTPS)",
-   "records": 72576,
-   "targets": 306,
-   "sources": 5482
+   "records": 329527,
+   "targets": 281,
+   "sources": 10123
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 38688,
-   "targets": 273,
-   "sources": 2248
-  },
-  {
-   "port": 0,
-   "service": null,
-   "records": 36856,
-   "targets": 63,
-   "sources": 1198
-  },
-  {
-   "port": 2222,
-   "service": null,
-   "records": 35433,
-   "targets": 272,
-   "sources": 2184
-  },
-  {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 34202,
-   "targets": 273,
-   "sources": 2618
+   "records": 226156,
+   "targets": 278,
+   "sources": 5279
   },
   {
    "port": 8000,
    "service": "Web (alt)",
-   "records": 30656,
-   "targets": 276,
-   "sources": 1372
+   "records": 191036,
+   "targets": 279,
+   "sources": 3125
+  },
+  {
+   "port": 443,
+   "service": "Web (HTTPS)",
+   "records": 188750,
+   "targets": 302,
+   "sources": 7487
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 186025,
+   "targets": 273,
+   "sources": 6916
   },
   {
    "port": 9000,
    "service": null,
-   "records": 28756,
-   "targets": 250,
-   "sources": 1080
+   "records": 178320,
+   "targets": 263,
+   "sources": 2522
+  },
+  {
+   "port": 2222,
+   "service": null,
+   "records": 154096,
+   "targets": 277,
+   "sources": 5825
   },
   {
    "port": 7547,
    "service": "Router management (TR-069)",
-   "records": 22338,
-   "targets": 219,
-   "sources": 787
+   "records": 141719,
+   "targets": 238,
+   "sources": 2153
+  },
+  {
+   "port": 5555,
+   "service": "Android debug (ADB)",
+   "records": 108323,
+   "targets": 259,
+   "sources": 2192
   }
  ],
- "ports_date": "2026-12-07",
+ "ports_date": "2026-12-08",
  "diary": [
   {
    "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
@@ -211,6 +211,122 @@
   }
  ],
  "pulses": [
+  {
+   "name": "QuartzLine Malware Hides Inside PDF Reader to Steal Chrome History and Evade Removal",
+   "summary": "QuartzLine malware was distributed in October 2026 as a versioned Windows installer disguised as a PDF reader application. The malware utilized scheduled tasks for persistence and was designed to steal Google Chrome…",
+   "date": "2026-12-08T09:17:39+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "QuartzLine"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "industries": [
+    "Education",
+    "Government",
+    "Healthcare"
+   ],
+   "tags": [
+    "scheduled tasks",
+    "chrome data exfiltration",
+    "staged deployment",
+    "cloud storage upload",
+    "persistence mechanism",
+    "quartzline"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b17cb33dc856c3c36ec1939"
+  },
+  {
+   "name": "Risk Alert: Widespread Propagation of the RCtea Botnet",
+   "summary": "A new botnet named RCtea has been detected propagating widely across the internet since late December 2025. The botnet primarily targets IoT devices like routers and cameras, specifically those running on ARM and MIPS…",
+   "date": "2026-12-08T08:31:54+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "RCtea",
+    "AISURU"
+   ],
+   "countries": [
+    "China"
+   ],
+   "industries": [],
+   "tags": [
+    "botnet",
+    "arm mips targeting",
+    "iot devices",
+    "aisuru",
+    "telnet brute-force",
+    "encryption evasion"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b17c07aee0098e7094ea22a"
+  },
+  {
+   "name": "Inside a 500,000-Domain SEO Poisoning Ecosystem",
+   "summary": "An investigation uncovered a massive SEO poisoning operation spanning over 500,000 domains that redirects users searching for gaming content, particularly Roblox-related queries, to adult websites. The scheme exploits…",
+   "date": "2026-12-08T08:30:54+00:00",
+   "author": "AlienVault",
+   "adversary": "The Group",
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Education",
+    "Technology",
+    "Media"
+   ],
+   "tags": [
+    "domain abuse",
+    "indonesian threat actors",
+    "ad fraud",
+    "seo poisoning",
+    "adsterra",
+    "cloudflare pages"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b17c03ef5f7decbb6d8164d"
+  },
+  {
+   "name": "Over 3,500 GitHub Repositories Distribute Mops Stealer Through Fake Software Downloads",
+   "summary": "A large-scale distribution campaign leveraged over 3,500 GitHub repositories across 350+ accounts to spread Mops Stealer, an information-stealing malware. The operation used fake software lures including Roblox scripts…",
+   "date": "2026-12-08T08:11:39+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Mops Stealer"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "mops stealer",
+    "github campaign",
+    "c2 framework",
+    "infostealer",
+    "rust malware",
+    "gaming accounts"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b17bbbbee0098e7094ea229"
+  },
+  {
+   "name": "Kimsuky Attacks Targeting Japanese Organizations in 2026",
+   "summary": "In October 2026, the Kimsuky threat group conducted spear-phishing attacks against organizations in Japan using spoofed sender emails. The attacks involved links to cloud storage hosting compressed archives containing…",
+   "date": "2026-12-08T02:51:49+00:00",
+   "author": "AlienVault",
+   "adversary": "Kimsuky",
+   "malware": [],
+   "countries": [
+    "Japan"
+   ],
+   "industries": [],
+   "tags": [
+    "remote access",
+    "shortcut file",
+    "vbs",
+    "spear-phishing",
+    "anydesk",
+    "kimsuky"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1770c5567269919b1a94e8"
+  },
   {
    "name": "Operation Silent Payout: Payment Fraud Across Latin America and Beyond, and a Quarter-Million-Dollar Theft",
    "summary": "An investigation uncovered a coordinated financial fraud operation targeting institutions across at least nine countries through three exposed directories on two VPS hosts. The operator compromised three Chilean SMS…",
@@ -389,133 +505,13 @@
     "cloud credentials"
    ],
    "url": "https://otx.alienvault.com/pulse/6b135c3f443b660c15a06b98"
-  },
-  {
-   "name": "4EverAble2Shell three weeks on: who came after the first miner",
-   "summary": "A proof-of-concept exploit for Apache Axis vulnerability CVE-2024-90436 affecting N-central remote management servers was rapidly weaponized by multiple threat operators over three weeks starting November 12, 2024…",
-   "date": "2026-12-04T15:47:38+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [
-    "Technology"
-   ],
-   "tags": [
-    "credential theft",
-    "cve-2024-90436",
-    "cryptocurrency mining",
-    "remote access trojan",
-    "4everable2shell",
-    "n-central"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b12e09a14bcfa1978ab19cf"
-  },
-  {
-   "name": "PhantomScan: A Multi-Stage Malware Loader Abusing Canon's Signed Scan Utility",
-   "summary": "A sophisticated Windows x64 loader exploits a legitimately signed Canon scanning utility through DLL sideloading to execute a multi-stage infection chain. Delivered via a password-protected RAR archive in hijacked email…",
-   "date": "2026-12-04T15:47:37+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "process injection",
-    "dll sideloading",
-    "phantomscan",
-    "ldrinitializethunk",
-    "vbscript dropper",
-    "canon utility abuse"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b12e0991e9d262434bdc0bd"
-  },
-  {
-   "name": "OpenEMR Electronic Health Record Platform Under Siege",
-   "summary": "OpenEMR, a free electronic health record platform used by approximately 100,000 medical providers serving over 200 million patients globally, faced intensive exploitation following disclosure of over 100 vulnerabilities…",
-   "date": "2026-12-04T15:44:52+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [
-    "Australia",
-    "Brazil",
-    "Canada",
-    "Italy",
-    "Japan",
-    "Spain"
-   ],
-   "industries": [
-    "Healthcare"
-   ],
-   "tags": [
-    "openemr",
-    "cve-2026-124450",
-    "implant dropper",
-    "credential theft",
-    "cve-2026-32238",
-    "healthcare"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b12dff4c084d4ce012cc0bd"
-  },
-  {
-   "name": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
-   "summary": "A large-scale malicious campaign on YouTube targets Roblox players through fraudulent browser extensions advertised in over 1,075 videos across 334 channels, accumulating 3.57 million views. The extensions promise…",
-   "date": "2026-12-04T15:40:57+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Multi Roblox Manager",
-    "MultiRBL",
-    "RBX Nexus",
-    "RBXFLUX",
-    "RBXNEXUS",
-    "MultiRbx"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "rbxrash",
-    "multi roblox manager",
-    "browser extensions",
-    "rbx multiple",
-    "multi roblox",
-    "rbxshaders"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b12df0915f7d7e5419ba72d"
-  },
-  {
-   "name": "ARTEX abuse expands as cybercriminals target financial sector",
-   "summary": "In October 2026, the Cambodia-based threat actor Storm-3358 began leveraging the agentic AI offensive framework ARTEX to target financial organizations primarily in Southeast Asia and select global institutions. The…",
-   "date": "2026-11-07T05:23:08+00:00",
-   "author": "AlienVault",
-   "adversary": "Storm-3358",
-   "malware": [
-    "ARTEX",
-    "WISP",
-    "vshell",
-    "AdaptixC2"
-   ],
-   "countries": [],
-   "industries": [
-    "Finance"
-   ],
-   "tags": [
-    "agentic ai",
-    "credential compromise",
-    "wisp",
-    "wisp rat",
-    "southeast asia",
-    "adaptixc2"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6aeeb5bc2f487ae6d84ea7e9"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-08T08:28:21+00:00",
-  "sans": "2026-12-08T08:28:21+00:00",
-  "otx": "2026-12-08T08:28:21+00:00",
-  "urlhaus": "2026-12-08T08:28:21+00:00"
+  "threatfox": "2026-12-08T20:43:53+00:00",
+  "sans": "2026-12-08T20:43:53+00:00",
+  "otx": "2026-12-08T20:43:53+00:00",
+  "urlhaus": "2026-12-08T20:43:53+00:00"
  },
- "generated_at": "2026-12-08T08:28:21+00:00"
+ "generated_at": "2026-12-08T20:43:53+00:00"
 }
