@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T23:28:47+00:00",
+ "generated_at": "2026-12-08T08:28:21+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -4921,8 +4921,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-10-21",
-   "last_seen": "2026-11-26",
-   "victims_total": 28,
+   "last_seen": "2026-12-08",
+   "victims_total": 33,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -4931,7 +4931,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 8
+      "count": 10
      },
      {
       "name": "CO",
@@ -4942,50 +4942,46 @@
       "count": 1
      },
      {
+      "name": "BR",
+      "count": 1
+     },
+     {
       "name": "CN",
       "count": 1
      },
      {
       "name": "DE",
       "count": 1
-     },
-     {
-      "name": "DK",
-      "count": 1
      }
     ],
     "sectors": [
      {
       "name": "Technology",
-      "count": 6
+      "count": 7
      },
      {
       "name": "Healthcare",
-      "count": 5
+      "count": 6
      },
      {
       "name": "Transportation",
       "count": 5
      },
      {
+      "name": "Manufacturing",
+      "count": 4
+     },
+     {
       "name": "Other",
       "count": 4
      },
      {
-      "name": "Manufacturing",
-      "count": 3
-     },
-     {
       "name": "Retail & E-Commerce",
-      "count": 3
+      "count": 4
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -5028,11 +5024,15 @@
     },
     {
      "month": "2026-11",
-     "count": 11
+     "count": 13
+    },
+    {
+     "month": "2026-12",
+     "count": 3
     }
    ],
-   "history_size": 28,
-   "updated": "2026-11-27T04:23:05+00:00"
+   "history_size": 33,
+   "updated": "2026-12-08T08:28:21+00:00"
   },
   "chaos": {
    "name": "chaos",
@@ -8646,6 +8646,108 @@
    ],
    "history_size": 30,
    "updated": "2026-12-07T23:28:47+00:00"
+  },
+  "TheCabal": {
+   "name": "TheCabal",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-11-22",
+   "last_seen": "2026-12-07",
+   "victims_total": 4,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "CA",
+      "count": 1
+     },
+     {
+      "name": "CH",
+      "count": 1
+     },
+     {
+      "name": "JP",
+      "count": 1
+     },
+     {
+      "name": "US",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Agriculture and Food Production",
+      "count": 1
+     },
+     {
+      "name": "Manufacturing",
+      "count": 1
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "count": 1
+     },
+     {
+      "name": "Technology",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 4
+    }
+   ],
+   "history_size": 4,
+   "updated": "2026-12-08T08:28:21+00:00"
   }
  }
 }

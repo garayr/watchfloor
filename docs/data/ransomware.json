@@ -1,86 +1,98 @@
 {
- "generated_at": "2026-12-07T23:28:47+00:00",
+ "generated_at": "2026-12-08T08:28:21+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 98,
  "by_group": [
   {
+   "name": "2027 Dataleaks",
+   "count": 18
+  },
+  {
    "name": "N0n",
-   "count": 32
+   "count": 12
   },
   {
    "name": "qilin",
    "count": 12
   },
   {
-   "name": "2027 Dataleaks",
-   "count": 11
+   "name": "incransom",
+   "count": 6
   },
   {
-   "name": "incransom",
+   "name": "Vortex",
    "count": 5
+  },
+  {
+   "name": "lamashtu",
+   "count": 5
+  },
+  {
+   "name": "emperador",
+   "count": 4
   },
   {
    "name": "medusalocker",
    "count": 4
-  },
-  {
-   "name": "SoulGroup",
-   "count": 3
-  },
-  {
-   "name": "Spirals",
-   "count": 3
-  },
-  {
-   "name": "Vexy Ransomware",
-   "count": 3
   }
  ],
  "by_sector": [
+  {
+   "name": "Healthcare",
+   "count": 21
+  },
   {
    "name": "Professional Services",
    "count": 14
   },
   {
-   "name": "Healthcare",
-   "count": 10
-  },
-  {
    "name": "Manufacturing",
-   "count": 8
+   "count": 9
   },
   {
    "name": "Technology",
-   "count": 6
+   "count": 7
   },
   {
-   "name": "Hospitality",
+   "name": "Energy & Utilities",
    "count": 3
   },
   {
-   "name": "Transportation",
+   "name": "Financial Services",
    "count": 3
   }
  ],
  "by_country": [
   {
-   "code": "GB",
-   "count": 36,
-   "lat": 51.5,
-   "lon": -0.1
-  },
-  {
    "code": "US",
-   "count": 26,
+   "count": 31,
    "lat": 39.0,
    "lon": -77.5
   },
   {
+   "code": "GB",
+   "count": 17,
+   "lat": 51.5,
+   "lon": -0.1
+  },
+  {
    "code": "AU",
-   "count": 5,
+   "count": 11,
    "lat": -33.9,
    "lon": 151.2
+  },
+  {
+   "code": "CH",
+   "count": 4,
+   "lat": 46.9,
+   "lon": 7.4
+  },
+  {
+   "code": "DE",
+   "count": 3,
+   "lat": 50.1,
+   "lon": 8.7
   },
   {
    "code": "CA",
@@ -89,16 +101,16 @@
    "lon": -79.4
   },
   {
-   "code": "CH",
-   "count": 2,
-   "lat": 46.9,
-   "lon": 7.4
-  },
-  {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
    "lon": 72.9
+  },
+  {
+   "code": "IT",
+   "count": 2,
+   "lat": 41.9,
+   "lon": 12.5
   },
   {
    "code": "TR",
@@ -125,12 +137,6 @@
    "lon": 4.4
   },
   {
-   "code": "DE",
-   "count": 1,
-   "lat": 50.1,
-   "lon": 8.7
-  },
-  {
    "code": "ES",
    "count": 1,
    "lat": 40.4,
@@ -153,12 +159,6 @@
    "count": 1,
    "lat": 53.3,
    "lon": -6.3
-  },
-  {
-   "code": "IT",
-   "count": 1,
-   "lat": 41.9,
-   "lon": 12.5
   },
   {
    "code": "JP",
@@ -185,6 +185,12 @@
    "lon": 67.0
   },
   {
+   "code": "SG",
+   "count": 1,
+   "lat": 1.35,
+   "lon": 103.8
+  },
+  {
    "code": "TH",
    "count": 1,
    "lat": 13.75,
@@ -192,6 +198,186 @@
   }
  ],
  "victims": [
+  {
+   "victim": "ExxonMobil",
+   "group": "Whitearmor",
+   "date": "2026-12-08T02:00:14+00:00",
+   "attack_date": "2026-12-08",
+   "country": "US",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/RXh4b25Nb2JpbEBXaGl0ZWFybW9y"
+  },
+  {
+   "victim": "SkyNet Italia",
+   "group": "emperador",
+   "date": "2026-12-08T01:54:24+00:00",
+   "attack_date": "2026-12-08",
+   "country": "IT",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/U2t5TmV0IEl0YWxpYUBlbXBlcmFkb3I="
+  },
+  {
+   "victim": "Meridian Bioscience",
+   "group": "Vortex",
+   "date": "2026-12-07T22:58:18+00:00",
+   "attack_date": "2026-12-07",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/TWVyaWRpYW4gQmlvc2NpZW5jZUBWb3J0ZXg="
+  },
+  {
+   "victim": "Nestle - Partial",
+   "group": "TheCabal",
+   "date": "2026-12-07T22:56:21+00:00",
+   "attack_date": "2026-12-07",
+   "country": "CH",
+   "sector": "Agriculture and Food Production",
+   "url": "https://www.ransomware.live/id/TmVzdGxlIC0gUGFydGlhbEBUaGVDYWJhbA=="
+  },
+  {
+   "victim": "Certara, Inc.",
+   "group": "Vortex",
+   "date": "2026-12-07T22:03:52+00:00",
+   "attack_date": "2026-12-07",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2VydGFyYSwgSW5jLkBWb3J0ZXg="
+  },
+  {
+   "victim": "Cabrini Health Australia",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-07T21:53:34+00:00",
+   "attack_date": "2026-12-07",
+   "country": "AU",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGggQXVzdHJhbGlhQDIwMjcgRGF0YWxlYWtz"
+  },
+  {
+   "victim": "Mind Australia",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-07T21:53:00+00:00",
+   "attack_date": "2026-12-07",
+   "country": "AU",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/TWluZCBBdXN0cmFsaWFAMjAyNyBEYXRhbGVha3M="
+  },
+  {
+   "victim": "Regis Healthcare",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-07T21:52:26+00:00",
+   "attack_date": "2026-12-07",
+   "country": "AU",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/UmVnaXMgSGVhbHRoY2FyZUAyMDI3IERhdGFsZWFrcw=="
+  },
+  {
+   "victim": "4Cyte Pathology",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-07T21:51:52+00:00",
+   "attack_date": "2026-12-07",
+   "country": "AU",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/NEN5dGUgUGF0aG9sb2d5QDIwMjcgRGF0YWxlYWtz"
+  },
+  {
+   "victim": "Albury Wodonga Health",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-07T21:51:29+00:00",
+   "attack_date": "2026-12-07",
+   "country": "AU",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QWxidXJ5IFdvZG9uZ2EgSGVhbHRoQDIwMjcgRGF0YWxlYWtz"
+  },
+  {
+   "victim": "Latrobe Community Health Service",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-07T21:50:56+00:00",
+   "attack_date": "2026-12-07",
+   "country": "AU",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/TGF0cm9iZSBDb21tdW5pdHkgSGVhbHRoIFNlcnZpY2VAMjAyNyBEYXRhbGVha3M="
+  },
+  {
+   "victim": "Everlight Radiology",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-07T21:50:10+00:00",
+   "attack_date": "2026-12-07",
+   "country": null,
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/RXZlcmxpZ2h0IFJhZGlvbG9neUAyMDI3IERhdGFsZWFrcw=="
+  },
+  {
+   "victim": "CompuGroup Medical",
+   "group": "Vortex",
+   "date": "2026-12-07T20:57:00+00:00",
+   "attack_date": "2026-12-07",
+   "country": "DE",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q29tcHVHcm91cCBNZWRpY2FsQFZvcnRleA=="
+  },
+  {
+   "victim": "Halozyme",
+   "group": "Vortex",
+   "date": "2026-12-07T20:56:23+00:00",
+   "attack_date": "2026-12-07",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/SGFsb3p5bWVAVm9ydGV4"
+  },
+  {
+   "victim": "Climate Pros",
+   "group": "Vortex",
+   "date": "2026-12-07T20:55:48+00:00",
+   "attack_date": "2026-12-07",
+   "country": "US",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/Q2xpbWF0ZSBQcm9zQFZvcnRleA=="
+  },
+  {
+   "victim": "Venus Beauty Pte Ltd",
+   "group": "lamashtu",
+   "date": "2026-12-07T20:13:30+00:00",
+   "attack_date": "2026-12-07",
+   "country": "SG",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/VmVudXMgQmVhdXR5IFB0ZSBMdGRAbGFtYXNodHU="
+  },
+  {
+   "victim": "Collischan GmbH & Co. KG",
+   "group": "lamashtu",
+   "date": "2026-12-07T20:12:52+00:00",
+   "attack_date": "2026-12-07",
+   "country": "DE",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/Q29sbGlzY2hhbiBHbWJIICYgQ28uIEtHQGxhbWFzaHR1"
+  },
+  {
+   "victim": "Maerki Baumann & Co. AG",
+   "group": "incransom",
+   "date": "2026-12-07T20:11:46+00:00",
+   "attack_date": "2026-12-07",
+   "country": "CH",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/TWFlcmtpIEJhdW1hbm4gJiBDby4gQUdAaW5jcmFuc29t"
+  },
+  {
+   "victim": "H...n",
+   "group": "SilentRansomGroup",
+   "date": "2026-12-07T20:00:10+00:00",
+   "attack_date": "2026-12-07",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/SC4uLm5AU2lsZW50UmFuc29tR3JvdXA="
+  },
+  {
+   "victim": "C... G...",
+   "group": "SilentRansomGroup",
+   "date": "2026-12-07T19:59:46+00:00",
+   "attack_date": "2026-12-07",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/Qy4uLiBHLi4uQFNpbGVudFJhbnNvbUdyb3Vw"
+  },
   {
    "victim": "ForHealth Group Australia",
    "group": "2027 Dataleaks",
@@ -893,186 +1079,6 @@
    "country": "GB",
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQ1QE4wbg=="
-  },
-  {
-   "victim": "Company #343",
-   "group": "N0n",
-   "date": "2026-12-04T19:01:12+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQzQE4wbg=="
-  },
-  {
-   "victim": "Company #342",
-   "group": "N0n",
-   "date": "2026-12-04T19:00:35+00:00",
-   "attack_date": "2026-12-04",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQyQE4wbg=="
-  },
-  {
-   "victim": "Company #341",
-   "group": "N0n",
-   "date": "2026-12-04T18:59:58+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQxQE4wbg=="
-  },
-  {
-   "victim": "Company #340",
-   "group": "N0n",
-   "date": "2026-12-04T18:59:22+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzQwQE4wbg=="
-  },
-  {
-   "victim": "Company #339",
-   "group": "N0n",
-   "date": "2026-12-04T18:58:45+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM5QE4wbg=="
-  },
-  {
-   "victim": "Company #338",
-   "group": "N0n",
-   "date": "2026-12-04T18:58:09+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM4QE4wbg=="
-  },
-  {
-   "victim": "Company #337",
-   "group": "N0n",
-   "date": "2026-12-04T18:57:33+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM3QE4wbg=="
-  },
-  {
-   "victim": "Company #336",
-   "group": "N0n",
-   "date": "2026-12-04T18:56:54+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM2QE4wbg=="
-  },
-  {
-   "victim": "Company #335",
-   "group": "N0n",
-   "date": "2026-12-04T18:56:18+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM1QE4wbg=="
-  },
-  {
-   "victim": "Company #334",
-   "group": "N0n",
-   "date": "2026-12-04T18:55:42+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzM0QE4wbg=="
-  },
-  {
-   "victim": "Company #333",
-   "group": "N0n",
-   "date": "2026-12-04T18:55:06+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMzQE4wbg=="
-  },
-  {
-   "victim": "Company #332",
-   "group": "N0n",
-   "date": "2026-12-04T18:54:29+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMyQE4wbg=="
-  },
-  {
-   "victim": "Company #331",
-   "group": "N0n",
-   "date": "2026-12-04T18:53:38+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMxQE4wbg=="
-  },
-  {
-   "victim": "Company #330",
-   "group": "N0n",
-   "date": "2026-12-04T18:53:00+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzMwQE4wbg=="
-  },
-  {
-   "victim": "Company #329",
-   "group": "N0n",
-   "date": "2026-12-04T18:52:23+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI5QE4wbg=="
-  },
-  {
-   "victim": "Company #328",
-   "group": "N0n",
-   "date": "2026-12-04T18:51:47+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI4QE4wbg=="
-  },
-  {
-   "victim": "Company #327",
-   "group": "N0n",
-   "date": "2026-12-04T18:51:10+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI3QE4wbg=="
-  },
-  {
-   "victim": "Company #326",
-   "group": "N0n",
-   "date": "2026-12-04T18:50:33+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI2QE4wbg=="
-  },
-  {
-   "victim": "Company #325",
-   "group": "N0n",
-   "date": "2026-12-04T18:49:57+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI1QE4wbg=="
-  },
-  {
-   "victim": "Company #324",
-   "group": "N0n",
-   "date": "2026-12-04T18:49:20+00:00",
-   "attack_date": "2026-12-04",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzI0QE4wbg=="
   }
  ]
 }
