@@ -2,25 +2,19 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2937,
-  "c2_servers": 2076,
+  "total_iocs": 3008,
+  "c2_servers": 2040,
   "families": [
    {
     "name": "StrelaStealer",
-    "iocs": 105,
+    "iocs": 69,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
    },
    {
-    "name": "Mirai",
-    "iocs": 50,
-    "c2": 9,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "Vidar",
-    "iocs": 48,
-    "c2": 48,
+    "iocs": 51,
+    "c2": 51,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
@@ -30,16 +24,22 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
    },
    {
-    "name": "Drifter",
-    "iocs": 40,
-    "c2": 40,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.drifter"
+    "name": "Mirai",
+    "iocs": 45,
+    "c2": 9,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "Mozi",
-    "iocs": 34,
+    "iocs": 42,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
+    "name": "Unknown Loader",
+    "iocs": 41,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Remcos",
@@ -48,60 +48,60 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    },
    {
-    "name": "AMOS",
-    "iocs": 29,
-    "c2": 1,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
-   },
-   {
     "name": "ClearFake",
     "iocs": 29,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Unknown Loader",
-    "iocs": 26,
+    "name": "IClickFix",
+    "iocs": 27,
     "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
+   },
+   {
+    "name": "Unknown Webinject",
+    "iocs": 23,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_webinject"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 1000,
+  "online": 999,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 982
+    "count": 939
    },
    {
     "name": "github",
-    "count": 982
+    "count": 939
    },
    {
     "name": "js",
-    "count": 982
+    "count": 939
    },
    {
     "name": "TxDataHiding",
-    "count": 779
+    "count": 636
    },
    {
     "name": "VSCode",
-    "count": 203
-   },
-   {
-    "name": "Mozi",
-    "count": 16
-   },
-   {
-    "name": "32-bit",
-    "count": 2
+    "count": 303
    },
    {
     "name": "elf",
-    "count": 2
+    "count": 39
+   },
+   {
+    "name": "P2Pinfect",
+    "count": 35
+   },
+   {
+    "name": "ua-wget",
+    "count": 35
    }
   ]
  },
@@ -180,6 +180,16 @@
  "ports_date": "2026-12-08",
  "diary": [
   {
+   "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
+   "url": "https://isc.sans.edu/diary/rss/33590",
+   "date": "2026-12-09T02:00:02+00:00"
+  },
+  {
+   "title": "Microsoft Patch Tuesday: December 2026, (Tue, Dec 8th)",
+   "url": "https://isc.sans.edu/diary/rss/33588",
+   "date": "2026-12-08T22:19:54+00:00"
+  },
+  {
    "title": "ISC Stormcast For Tuesday, December 8th, 2026 https://isc.sans.edu/podcastdetail/10208, (Tue, Dec 8th)",
    "url": "https://isc.sans.edu/diary/rss/33586",
    "date": "2026-12-08T02:00:03+00:00"
@@ -198,16 +208,6 @@
    "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
    "url": "https://isc.sans.edu/diary/rss/33580",
    "date": "2026-12-07T02:15:11+00:00"
-  },
-  {
-   "title": "Wireshark 5.0.0 Released, (Sun, Dec 6th)",
-   "url": "https://isc.sans.edu/diary/rss/33578",
-   "date": "2026-12-06T21:21:01+00:00"
-  },
-  {
-   "title": "Exposing a Vulnerable Keycloak Server to the Internet, (Fri, Dec 4th)",
-   "url": "https://isc.sans.edu/diary/rss/33576",
-   "date": "2026-12-04T17:26:31+00:00"
   }
  ],
  "pulses": [
@@ -508,10 +508,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-08T20:43:53+00:00",
-  "sans": "2026-12-08T20:43:53+00:00",
-  "otx": "2026-12-08T20:43:53+00:00",
-  "urlhaus": "2026-12-08T20:43:53+00:00"
+  "threatfox": "2026-12-09T05:06:06+00:00",
+  "sans": "2026-12-09T05:06:06+00:00",
+  "otx": "2026-12-09T05:06:06+00:00",
+  "urlhaus": "2026-12-09T05:06:06+00:00"
  },
- "generated_at": "2026-12-08T20:43:53+00:00"
+ "generated_at": "2026-12-09T05:06:06+00:00"
 }

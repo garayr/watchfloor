@@ -4,6 +4,14 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+     "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-08T22:26:09+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
      "source": "BleepingComputer",
@@ -25,14 +33,6 @@
      "source": "BleepingComputer",
      "date": "2026-12-08T08:38:40+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-     "summary": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-07T22:15:18+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
      "group": "Breaches and ransomware"
     },
     {
@@ -168,14 +168,6 @@
      "date": "2026-12-07T12:56:26+00:00",
      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-     "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and…",
-     "source": "The Hacker News",
-     "date": "2026-12-07T08:28:10+00:00",
-     "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-     "group": "Exploited right now"
     }
    ]
   },
@@ -199,14 +191,6 @@
      "group": "Malware and campaigns"
     },
     {
-     "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-     "summary": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-07T22:32:02+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
-     "group": "Malware and campaigns"
-    },
-    {
      "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on…",
      "source": "The Hacker News",
@@ -219,6 +203,38 @@
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+     "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting…",
+     "source": "The Hacker News",
+     "date": "2026-12-09T04:52:38+00:00",
+     "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+     "group": "Other news"
+    },
+    {
+     "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+     "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in…",
+     "source": "BleepingComputer",
+     "date": "2026-12-08T22:56:57+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+     "group": "Other news"
+    },
+    {
+     "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+     "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-08T21:55:55+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+     "group": "Other news"
+    },
+    {
+     "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
+     "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-08T20:55:48+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+     "group": "Other news"
+    },
     {
      "title": "Texas Workforce Commission down for days amid account hijack reports",
      "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers…",
@@ -329,22 +345,6 @@
      "source": "BleepingComputer",
      "date": "2026-12-08T07:36:09+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
-     "group": "Other news"
-    },
-    {
-     "title": "AARP takes systems offline over AI-related security concerns",
-     "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-08T01:25:53+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
-     "group": "Other news"
-    },
-    {
-     "title": "LG Energy Solution cyberattack disrupts global production",
-     "summary": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-07T20:30:40+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
      "group": "Other news"
     }
    ]
