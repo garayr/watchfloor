@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T20:43:53+00:00",
+ "generated_at": "2026-12-09T18:54:21+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -652,8 +652,8 @@
    "description": "Rhysida is a ransomware-as-a-service (RAAS) group that emerged in May 2023. The group utilizes a namesake ransomware through phishing attacks and Cobalt Strike to breach the targets' networks and deploy their payloads. The group threatens to publicly distribute exfiltrated data if the ransom is not paid, and it's worth mentioning that Rhysida is still in the early stages of development. The ransomware leaves PDF notes in the affected folders, instructing victims to contact the group through its portal, and payment is made via Bitcoin. After encryption, the ransomware appends the extension '.ryshida' to encrypted files. Source: https://github.com/crocodyli/ThreatActors-TTPs",
    "aliases": [],
    "first_seen": "2023-06-05",
-   "last_seen": "2026-11-30",
-   "victims_total": 345,
+   "last_seen": "2026-12-09",
+   "victims_total": 349,
    "cves": [
     {
      "id": "CVE-2026-50751",
@@ -733,11 +733,11 @@
       "count": 12
      },
      {
-      "name": "AU",
-      "count": 8
+      "name": "IT",
+      "count": 9
      },
      {
-      "name": "IT",
+      "name": "AU",
       "count": 8
      }
     ],
@@ -752,7 +752,7 @@
      },
      {
       "name": "Healthcare",
-      "count": 52
+      "count": 53
      },
      {
       "name": "Manufacturing",
@@ -764,7 +764,7 @@
      },
      {
       "name": "Technology",
-      "count": 22
+      "count": 24
      }
     ]
    },
@@ -815,11 +815,11 @@
     },
     {
      "month": "2026-12",
-     "count": 0
+     "count": 4
     }
    ],
-   "history_size": 345,
-   "updated": "2026-12-01T10:53:29+00:00"
+   "history_size": 349,
+   "updated": "2026-12-09T18:54:21+00:00"
   },
   "Doommageddon": {
    "name": "Doommageddon",
@@ -2451,8 +2451,8 @@
    "description": "Booba",
    "aliases": [],
    "first_seen": "2026-06-24",
-   "last_seen": "2026-12-01",
-   "victims_total": 75,
+   "last_seen": "2026-12-09",
+   "victims_total": 95,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -2461,7 +2461,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 51
+      "count": 67
      },
      {
       "name": "CA",
@@ -2469,6 +2469,10 @@
      },
      {
       "name": "CH",
+      "count": 3
+     },
+     {
+      "name": "DE",
       "count": 2
      },
      {
@@ -2478,24 +2482,20 @@
      {
       "name": "GB",
       "count": 2
-     },
-     {
-      "name": "MX",
-      "count": 2
      }
     ],
     "sectors": [
      {
       "name": "Healthcare",
-      "count": 25
+      "count": 29
      },
      {
       "name": "Government & Defense",
-      "count": 13
+      "count": 20
      },
      {
       "name": "Education",
-      "count": 8
+      "count": 13
      },
      {
       "name": "Professional Services",
@@ -2503,10 +2503,10 @@
      },
      {
       "name": "Manufacturing",
-      "count": 6
+      "count": 7
      },
      {
-      "name": "Technology",
+      "name": "Other",
       "count": 5
      }
     ]
@@ -2558,11 +2558,11 @@
     },
     {
      "month": "2026-12",
-     "count": 5
+     "count": 25
     }
    ],
-   "history_size": 75,
-   "updated": "2026-12-02T08:23:41+00:00"
+   "history_size": 95,
+   "updated": "2026-12-09T18:54:21+00:00"
   },
   "Barracuda": {
    "name": "Barracuda",
@@ -5705,8 +5705,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-09-17",
-   "last_seen": "2026-12-02",
-   "victims_total": 48,
+   "last_seen": "2026-12-08",
+   "victims_total": 56,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -5715,11 +5715,11 @@
     "countries": [
      {
       "name": "US",
-      "count": 40
+      "count": 45
      },
      {
       "name": "DE",
-      "count": 2
+      "count": 4
      },
      {
       "name": "GB",
@@ -5733,7 +5733,7 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "count": 27
+      "count": 33
      },
      {
       "name": "Manufacturing",
@@ -5744,16 +5744,16 @@
       "count": 5
      },
      {
+      "name": "Energy & Utilities",
+      "count": 2
+     },
+     {
       "name": "Financial Services",
       "count": 2
      },
      {
       "name": "Other",
       "count": 2
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "count": 1
      }
     ]
    },
@@ -5804,11 +5804,11 @@
     },
     {
      "month": "2026-12",
-     "count": 15
+     "count": 23
     }
    ],
-   "history_size": 48,
-   "updated": "2026-12-02T08:23:41+00:00"
+   "history_size": 56,
+   "updated": "2026-12-09T18:54:21+00:00"
   },
   "Black X": {
    "name": "Black X",

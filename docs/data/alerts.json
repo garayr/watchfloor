@@ -1,6 +1,140 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-142748",
+   "date": "2026-12-09",
+   "src": "CISA",
+   "vendor": "Microsoft .NET Framework",
+   "vendor_name": "Microsoft",
+   "product": ".NET Framework",
+   "title": "Microsoft .NET Framework Code Injection Vulnerability",
+   "detail": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
+   "kev": true,
+   "epss": 0.0918,
+   "cvss": 9.8,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+     "source": "SecurityWeek",
+     "date": "2026-12-09T11:41:47+00:00"
+    },
+    {
+     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "source": "The Hacker News",
+     "date": "2026-12-09T11:26:24+00:00"
+    },
+    {
+     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-09T09:00:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-145717",
+   "date": "2026-12-09",
+   "src": "CISA",
+   "vendor": "F5 BIG-IP APM",
+   "vendor_name": "F5",
+   "product": "BIG-IP APM",
+   "title": "F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval Injection') Vulnerability",
+   "detail": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-145717"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
+   "kev": true,
+   "cvss": 9.3,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-144435",
+   "date": "2026-12-09",
+   "src": "CISA",
+   "vendor": "F5 AI Guardrails and Red Team",
+   "vendor_name": "F5",
+   "product": "AI Guardrails and Red Team",
+   "title": "F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability",
+   "detail": "F5 AI Guardrails and F5 AI Red Team contains a server-side request forgery vulnerability. When configured with the non-default CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL setting enabled, an authenticated attacker with high-level administrative access may cause the affected system to send HTTP requests to services on the local network.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-23",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-144435"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
+   "kev": true,
+   "cvss": 8.5,
+   "sev": "high"
+  },
+  {
+   "id": "CVE-2026-131530",
+   "date": "2026-12-09",
+   "src": "CISA",
+   "vendor": "Cisco Secure Email Gateway",
+   "vendor_name": "Cisco",
+   "product": "Secure Email Gateway",
+   "title": "Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code Vulnerability",
+   "detail": "Cisco AsyncOS Software for Cisco Secure Email Gateway contains an improper neutralization of directives in dynamically evaluated code vulnerability in the Anti-Spam engine's email-header parsing logic. An unauthenticated remote attacker can send a crafted email containing arbitrary code in certain SMTP headers, which may result in root-level command execution on the underlying operating system.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-12",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-131530"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
+   "kev": true,
+   "sev": "high"
+  },
+  {
+   "id": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+   "date": "2026-12-09",
+   "src": "NCSC",
+   "vendor": "NCSC",
+   "title": "Active exploitation of vulnerability affecting Microsoft.NET Framework ASP.NET",
+   "detail": "The NCSC is urging UK organisations to take immediate action to mitigate CVE-2026-142748, a critical vulnerability affecting Microsoft.NET Framework ASP.NET.",
+   "todo": "Read the advisory for affected products and mitigations.",
+   "cves": [
+    "CVE-2026-142748"
+   ],
+   "url": "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet",
+   "sev": "medium",
+   "news": [
+    {
+     "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
+     "source": "SecurityWeek",
+     "date": "2026-12-09T11:41:47+00:00"
+    },
+    {
+     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "source": "The Hacker News",
+     "date": "2026-12-09T11:26:24+00:00"
+    },
+    {
+     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-09T09:00:37+00:00"
+    }
+   ]
+  },
+  {
    "id": "CVE-2026-145693",
    "date": "2026-12-07",
    "src": "CISA",
@@ -22,16 +156,16 @@
    "sev": "critical",
    "news": [
     {
+     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-09T09:00:37+00:00"
+    },
+    {
      "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
      "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
      "source": "SecurityWeek",
      "date": "2026-12-08T18:58:50+00:00"
-    },
-    {
-     "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-     "url": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-     "source": "The Hacker News",
-     "date": "2026-12-08T06:10:57+00:00"
     }
    ]
   },
@@ -52,7 +186,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139934",
    "kev": true,
-   "epss": 0.0404,
+   "epss": 0.0973,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -115,17 +249,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
    "kev": true,
-   "epss": 0.0184,
+   "epss": 0.0483,
    "cvss": 7.5,
-   "sev": "high",
-   "news": [
-    {
-     "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-08T15:01:11+00:00"
-    }
-   ]
+   "sev": "high"
   },
   {
    "id": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
@@ -198,7 +324,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136716",
    "kev": true,
-   "epss": 0.5473,
+   "epss": 0.5534,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -492,7 +618,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
    "kev": true,
-   "epss": 0.1495,
+   "epss": 0.1685,
    "cvss": 9.8,
    "sev": "critical"
   },

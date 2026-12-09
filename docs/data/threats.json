@@ -1,107 +1,107 @@
 {
- "infocon": "green",
+ "infocon": "yellow",
  "malware": {
   "window": "24h",
-  "total_iocs": 3008,
-  "c2_servers": 2040,
+  "total_iocs": 2450,
+  "c2_servers": 1609,
   "families": [
    {
-    "name": "StrelaStealer",
-    "iocs": 69,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
-   },
-   {
-    "name": "Vidar",
-    "iocs": 51,
-    "c2": 51,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "ZStealer",
-    "iocs": 48,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
-   },
-   {
     "name": "Mirai",
-    "iocs": 45,
-    "c2": 9,
+    "iocs": 100,
+    "c2": 8,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "Mozi",
-    "iocs": 42,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
-    "name": "Unknown Loader",
-    "iocs": 41,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
-    "name": "Remcos",
-    "iocs": 33,
-    "c2": 33,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+    "name": "Vidar",
+    "iocs": 52,
+    "c2": 52,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "ClearFake",
-    "iocs": 29,
+    "iocs": 50,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "IClickFix",
-    "iocs": 27,
+    "name": "Remcos",
+    "iocs": 36,
+    "c2": 36,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+   },
+   {
+    "name": "Unknown Loader",
+    "iocs": 33,
     "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 32,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
+    "name": "Astaroth",
+    "iocs": 30,
+    "c2": 30,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.astaroth"
    },
    {
     "name": "Unknown Webinject",
-    "iocs": 23,
+    "iocs": 27,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_webinject"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 26,
+    "c2": 26,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "IClickFix",
+    "iocs": 20,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 999,
+  "online": 962,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 939
+    "count": 898
    },
    {
     "name": "github",
-    "count": 939
+    "count": 898
    },
    {
     "name": "js",
-    "count": 939
+    "count": 898
    },
    {
     "name": "TxDataHiding",
-    "count": 636
+    "count": 717
    },
    {
     "name": "VSCode",
-    "count": 303
+    "count": 181
    },
    {
     "name": "elf",
-    "count": 39
-   },
-   {
-    "name": "P2Pinfect",
-    "count": 35
+    "count": 68
    },
    {
     "name": "ua-wget",
-    "count": 35
+    "count": 63
+   },
+   {
+    "name": "mirai",
+    "count": 45
    }
   ]
  },
@@ -109,76 +109,86 @@
   {
    "port": 22,
    "service": "SSH",
-   "records": 559007,
-   "targets": 293,
-   "sources": 11153
+   "records": 854016,
+   "targets": 300,
+   "sources": 11512
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 329527,
-   "targets": 281,
-   "sources": 10123
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 226156,
-   "targets": 278,
-   "sources": 5279
-  },
-  {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 191036,
-   "targets": 279,
-   "sources": 3125
+   "records": 450045,
+   "targets": 285,
+   "sources": 10059
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 188750,
-   "targets": 302,
-   "sources": 7487
+   "records": 231816,
+   "targets": 307,
+   "sources": 8885
   },
   {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 186025,
-   "targets": 273,
-   "sources": 6916
-  },
-  {
-   "port": 9000,
-   "service": null,
-   "records": 178320,
-   "targets": 263,
-   "sources": 2522
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 182844,
+   "targets": 274,
+   "sources": 5713
   },
   {
    "port": 2222,
    "service": null,
-   "records": 154096,
-   "targets": 277,
-   "sources": 5825
+   "records": 181600,
+   "targets": 279,
+   "sources": 5795
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 175562,
+   "targets": 276,
+   "sources": 6561
+  },
+  {
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 155281,
+   "targets": 276,
+   "sources": 3773
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 140456,
+   "targets": 271,
+   "sources": 3398
+  },
+  {
+   "port": 2323,
+   "service": "Telnet (alt)",
+   "records": 123816,
+   "targets": 251,
+   "sources": 1585
   },
   {
    "port": 7547,
    "service": "Router management (TR-069)",
-   "records": 141719,
-   "targets": 238,
-   "sources": 2153
-  },
-  {
-   "port": 5555,
-   "service": "Android debug (ADB)",
-   "records": 108323,
-   "targets": 259,
-   "sources": 2192
+   "records": 114679,
+   "targets": 237,
+   "sources": 2251
   }
  ],
- "ports_date": "2026-12-08",
+ "ports_date": "2026-12-09",
  "diary": [
+  {
+   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+   "url": "https://isc.sans.edu/diary/rss/33592",
+   "date": "2026-12-09T18:20:17+00:00"
+  },
+  {
+   "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
+   "url": "https://isc.sans.edu/diary/rss/33594",
+   "date": "2026-12-09T18:12:08+00:00"
+  },
   {
    "title": "ISC Stormcast For Wednesday, December 9th, 2026 https://isc.sans.edu/podcastdetail/10210, (Wed, Dec 9th)",
    "url": "https://isc.sans.edu/diary/rss/33590",
@@ -198,19 +208,134 @@
    "title": "Shoulders I Have Stood Upon, (Mon, Dec 7th)",
    "url": "https://isc.sans.edu/diary/rss/33584",
    "date": "2026-12-07T21:49:52+00:00"
-  },
-  {
-   "title": "One Does Not Simply Panic About Agentic AI, (Mon, Dec 7th)",
-   "url": "https://isc.sans.edu/diary/rss/33582",
-   "date": "2026-12-07T20:05:35+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Monday, December 7th, 2026 https://isc.sans.edu/podcastdetail/10206, (Mon, Dec 7th)",
-   "url": "https://isc.sans.edu/diary/rss/33580",
-   "date": "2026-12-07T02:15:11+00:00"
   }
  ],
  "pulses": [
+  {
+   "name": "Two HashiCorp Bots Pushed Secret-Stealing Code to 12 Repositories",
+   "summary": "On December 5, 2026, two legitimate automation accounts at HashiCorp were compromised and used to push malicious code designed to steal CI/CD secrets across 12 repositories within six hours. The compromised bots…",
+   "date": "2026-12-09T12:37:27+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Technology"
+   ],
+   "tags": [
+    "supply-chain",
+    "github-actions",
+    "hashicorp",
+    "automation-bot-compromise",
+    "credential-theft",
+    "secret-exfiltration"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b194b87e98fff44fe951563"
+  },
+  {
+   "name": "One Breach, Two Victims: Emperador Ransomware Group Pivots to Sister Company",
+   "summary": "Emperador is a ransomware operation active since August 2026, operated by the Imperialis group, which has claimed over sixty victims by November. In one notable incident, attackers leveraged initial access at a…",
+   "date": "2026-12-09T11:10:54+00:00",
+   "author": "AlienVault",
+   "adversary": "Imperialis",
+   "malware": [
+    "Emperador",
+    "SystemKiller",
+    "Chisel",
+    "Impacket",
+    "RemCom"
+   ],
+   "countries": [],
+   "industries": [
+    "Finance",
+    "Manufacturing"
+   ],
+   "tags": [
+    "impacket",
+    "ransomware",
+    "kernel driver",
+    "chacha20",
+    "imperialis",
+    "corporate pivot"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b19373ea1ca373c1d1ad50f"
+  },
+  {
+   "name": "ClickFix campaign targets crypto users with AI coding agent",
+   "summary": "A sophisticated ClickFix campaign targeting cryptocurrency users employs fake CAPTCHA verification pages to trick victims into executing malicious PowerShell commands. The attack deploys a malicious browser extension…",
+   "date": "2026-12-08T21:49:52+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "PDF Viewer extension"
+   ],
+   "countries": [],
+   "industries": [
+    "Finance"
+   ],
+   "tags": [
+    "browser extension",
+    "ai agent abuse",
+    "credential theft",
+    "pdf viewer extension",
+    "opencode",
+    "cryptocurrency targeting"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b187b80d60127d4d0f622bc"
+  },
+  {
+   "name": "QuickBooks Tech Support Scam Hides an Account in QBO",
+   "summary": "A sophisticated tech support scam campaign impersonating Intuit QuickBooks grants attackers persistent access to victims' QuickBooks Online accounts. Threat actors initiate contact via phone, convincing small business…",
+   "date": "2026-12-08T17:35:49+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "QuickBooks Support Manager",
+    "IntuitFileScanUtil",
+    "QB Premium Help"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "chrome extension",
+    "tech support scam",
+    "quickbooks support manager",
+    "quickbooks online",
+    "phishing voice",
+    "persistent access"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b183ff5336f4d7a2aeb3f56"
+  },
+  {
+   "name": "QuartzLine's Update Checker Routine Hides a Multi-Stage Persistence Campaign",
+   "summary": "In October 2026, a sophisticated campaign delivering the QuartzLine application was tracked, arriving as properly versioned installers through Chrome downloads from pre-signed cloud storage URLs. The campaign…",
+   "date": "2026-12-08T12:15:26+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "QuartzLine",
+    "Caira",
+    "IronBark",
+    "Sharkel"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "industries": [
+    "Healthcare",
+    "Education",
+    "Government"
+   ],
+   "tags": [
+    "ci/cd deployment",
+    "caira",
+    "sharkel",
+    "cloud storage abuse",
+    "multi-stage persistence",
+    "ironbark"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b17f4deea834e11a0f254a9"
+  },
   {
    "name": "QuartzLine Malware Hides Inside PDF Reader to Steal Chrome History and Evade Removal",
    "summary": "QuartzLine malware was distributed in October 2026 as a versioned Windows installer disguised as a PDF reader application. The malware utilized scheduled tasks for persistence and was designed to steal Google Chrome…",
@@ -384,134 +509,13 @@
     "financially-motivated"
    ],
    "url": "https://otx.alienvault.com/pulse/6b16c5a11d27c4a923e90bad"
-  },
-  {
-   "name": "LawfulRAT: Rust-Based macOS RAT Poses as TradingView",
-   "summary": "A sophisticated Rust-based remote access trojan targeting macOS systems has been discovered, disguising itself as system components and legitimate applications like TradingView. The malware establishes persistence…",
-   "date": "2026-12-07T14:28:43+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "LawfulRAT",
-    "MacSync",
-    "AmnesiaStealer"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "remote access trojan",
-    "tradingview lure",
-    "macos",
-    "amnesiastealer",
-    "cryptocurrency theft",
-    "lawfulrat"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b16c29b37a78da5b5e3f041"
-  },
-  {
-   "name": "Settra Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "summary": "Settra is a financially motivated cyber extortion group that emerged in June 2026, executing double-extortion attacks against vulnerable organizations across multiple sectors. The group gains initial access through…",
-   "date": "2026-12-07T08:11:14+00:00",
-   "author": "AlienVault",
-   "adversary": "settra",
-   "malware": [
-    "MeshAgent"
-   ],
-   "countries": [
-    "United States of America",
-    "Argentina",
-    "Germany",
-    "Italy",
-    "Russian Federation",
-    "United Kingdom of Great Britain and Northern Ireland"
-   ],
-   "industries": [
-    "Retail",
-    "Transportation",
-    "Hospitality",
-    "Manufacturing",
-    "Energy",
-    "Finance"
-   ],
-   "tags": [
-    "ransomware",
-    "data leak",
-    "encryption",
-    "tor site",
-    "double-extortion",
-    "cyber extortion"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b166a2291f022b6bdf94dad"
-  },
-  {
-   "name": "Fake GTA VI Download and Cloud Gaming Sites use ClickFix to Deliver HijackLoader",
-   "summary": "Threat actors created fraudulent social media advertisements promoting free GTA VI cloud gaming portals and downloads, exploiting recent leaked development builds. Victims clicking these ads were directed to fake gaming…",
-   "date": "2026-12-05T14:07:34+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "HijackLoader",
-    "SnappyClient",
-    "RedLine Stealer"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "snappyclient",
-    "gta vi",
-    "redline stealer",
-    "hijackloader",
-    "powershell",
-    "fake gaming sites"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b141aa69274bf520595cbba"
-  },
-  {
-   "name": "Autonomous AI Agent Attack on Perplexity",
-   "summary": "Between late October and early November 2026, Perplexity detected and contained an autonomous LLM agent-driven exploration of its infrastructure attempting to obtain cloud and AI service credentials. The attack lasted…",
-   "date": "2026-12-05T08:18:57+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [
-    "Technology"
-   ],
-   "tags": [
-    "api enumeration",
-    "llm exploitation",
-    "ssrf attacks",
-    "autonomous ai agent",
-    "disposable accounts",
-    "aws bedrock targeting"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b13c8f1bbe34cba97a00721"
-  },
-  {
-   "name": "Credential-stealing VBS malware references DEUTZ",
-   "summary": "Visual Basic Script malware has been detected on Windows endpoints across multiple client environments, written to the C:\\ProgramData\\zz9911probe\\ directory. The malicious scripts collect browser passwords, Windows…",
-   "date": "2026-12-05T00:35:11+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "ssh keys",
-    "vbs script",
-    "credential theft",
-    "deutzupdatetool",
-    "supply chain compromise",
-    "cloud credentials"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b135c3f443b660c15a06b98"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-09T05:06:06+00:00",
-  "sans": "2026-12-09T05:06:06+00:00",
-  "otx": "2026-12-09T05:06:06+00:00",
-  "urlhaus": "2026-12-09T05:06:06+00:00"
+  "threatfox": "2026-12-09T18:54:21+00:00",
+  "sans": "2026-12-09T18:54:21+00:00",
+  "otx": "2026-12-09T18:54:21+00:00",
+  "urlhaus": "2026-12-09T18:54:21+00:00"
  },
- "generated_at": "2026-12-09T05:06:06+00:00"
+ "generated_at": "2026-12-09T18:54:21+00:00"
 }
