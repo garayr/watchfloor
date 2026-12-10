@@ -4,6 +4,30 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+     "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed…",
+     "source": "BleepingComputer",
+     "date": "2026-12-09T23:05:10+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+     "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-09T20:57:15+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+     "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-09T20:11:08+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
      "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how…",
      "source": "BleepingComputer",
@@ -77,6 +101,36 @@
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+     "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway…",
+     "source": "SecurityWeek",
+     "date": "2026-12-10T07:40:54+00:00",
+     "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-131530"
+     ]
+    },
+    {
+     "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks",
+     "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-10T07:35:31+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+     "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score…",
+     "source": "The Hacker News",
+     "date": "2026-12-10T06:20:08+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-131530"
+     ]
+    },
     {
      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE)…",
@@ -208,33 +262,6 @@
      "date": "2026-12-09T06:22:09+00:00",
      "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-     "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-08T19:55:16+00:00",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-     "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-08T19:03:53+00:00",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
-     "summary": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-08T18:58:50+00:00",
-     "url": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-145693"
-     ]
     }
    ]
   },
@@ -262,6 +289,14 @@
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "The Hidden Cost of Bias in Cybersecurity",
+     "summary": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in…",
+     "source": "SecurityWeek",
+     "date": "2026-12-09T23:00:00+00:00",
+     "url": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/",
+     "group": "Other news"
+    },
     {
      "title": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
      "summary": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared…",
@@ -319,43 +354,11 @@
      "group": "Other news"
     },
     {
-     "title": "ExtendThemes supply chain attack creates rogue WordPress admins",
-     "summary": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-08T20:55:48+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
-     "group": "Other news"
-    },
-    {
-     "title": "Texas Workforce Commission down for days amid account hijack reports",
-     "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers…",
-     "source": "BleepingComputer",
-     "date": "2026-12-08T19:34:56+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-     "group": "Other news"
-    },
-    {
-     "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-     "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared…",
-     "source": "SecurityWeek",
-     "date": "2026-12-08T16:29:40+00:00",
-     "url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
-     "group": "Other news"
-    },
-    {
      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is…",
      "source": "The Hacker News",
      "date": "2026-12-08T13:31:48+00:00",
      "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-     "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to…",
-     "source": "The Hacker News",
-     "date": "2026-12-08T12:50:20+00:00",
-     "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
      "group": "Other news"
     }
    ]
