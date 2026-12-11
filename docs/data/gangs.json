@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:19:23+00:00",
+ "generated_at": "2026-12-11T16:45:26+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -2569,8 +2569,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-08-05",
-   "last_seen": "2026-11-21",
-   "victims_total": 21,
+   "last_seen": "2026-12-11",
+   "victims_total": 25,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -2579,7 +2579,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 6
+      "count": 7
      },
      {
       "name": "KR",
@@ -2604,11 +2604,11 @@
     ],
     "sectors": [
      {
-      "name": "Healthcare",
-      "count": 4
+      "name": "Manufacturing",
+      "count": 5
      },
      {
-      "name": "Manufacturing",
+      "name": "Healthcare",
       "count": 4
      },
      {
@@ -2616,24 +2616,20 @@
       "count": 4
      },
      {
+      "name": "Education",
+      "count": 2
+     },
+     {
       "name": "Other",
       "count": 2
      },
      {
-      "name": "Transportation",
+      "name": "Professional Services",
       "count": 2
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "count": 1
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -2676,11 +2672,15 @@
     },
     {
      "month": "2026-11",
-     "count": 6
+     "count": 8
+    },
+    {
+     "month": "2026-12",
+     "count": 2
     }
    ],
-   "history_size": 21,
-   "updated": "2026-11-21T16:44:46+00:00"
+   "history_size": 25,
+   "updated": "2026-12-11T16:45:26+00:00"
   },
   "Wallstreet": {
    "name": "Wallstreet",
@@ -3082,120 +3082,6 @@
    ],
    "history_size": 143,
    "updated": "2026-11-22T22:27:05+00:00"
-  },
-  "BYOD": {
-   "name": "BYOD",
-   "description": null,
-   "aliases": [],
-   "first_seen": "2026-09-29",
-   "last_seen": "2026-11-10",
-   "victims_total": 19,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 7
-     },
-     {
-      "name": "GB",
-      "count": 1
-     },
-     {
-      "name": "JP",
-      "count": 1
-     },
-     {
-      "name": "MY",
-      "count": 1
-     },
-     {
-      "name": "SG",
-      "count": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Education",
-      "count": 4
-     },
-     {
-      "name": "Technology",
-      "count": 4
-     },
-     {
-      "name": "Hospitality",
-      "count": 2
-     },
-     {
-      "name": "Manufacturing",
-      "count": 2
-     },
-     {
-      "name": "Financial Services",
-      "count": 1
-     },
-     {
-      "name": "Government & Defense",
-      "count": 1
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 0
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 0
-    },
-    {
-     "month": "2026-09",
-     "count": 0
-    },
-    {
-     "month": "2026-10",
-     "count": 10
-    },
-    {
-     "month": "2026-11",
-     "count": 9
-    }
-   ],
-   "history_size": 19,
-   "updated": "2026-11-11T15:08:15+00:00"
   },
   "SilentRansomGroup": {
    "name": "SilentRansomGroup",
@@ -3713,8 +3599,8 @@
    "description": "LockBit 5.0 (\"ChuongDong\") emerged in September 2025 as the group's resurgence following the February 2024 law enforcement takedown, introducing cross-platform payloads targeting Windows, Linux, and VMware ESXi with enhanced evasion capabilities and continuing the RaaS affiliate model of its predecessors.",
    "aliases": [],
    "first_seen": "2023-04-17",
-   "last_seen": "2026-11-15",
-   "victims_total": 399,
+   "last_seen": "2026-12-09",
+   "victims_total": 414,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -3723,7 +3609,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 71
+      "count": 77
      },
      {
       "name": "BR",
@@ -3749,23 +3635,23 @@
     "sectors": [
      {
       "name": "Professional Services",
-      "count": 67
+      "count": 68
      },
      {
       "name": "Manufacturing",
-      "count": 65
+      "count": 67
      },
      {
       "name": "Technology",
-      "count": 48
+      "count": 49
      },
      {
       "name": "Healthcare",
-      "count": 37
+      "count": 39
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 27
+      "count": 29
      },
      {
       "name": "Agriculture and Food Production",
@@ -3774,10 +3660,6 @@
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 111
-    },
     {
      "month": "2026-01",
      "count": 8
@@ -3820,11 +3702,15 @@
     },
     {
      "month": "2026-11",
-     "count": 7
+     "count": 16
+    },
+    {
+     "month": "2026-12",
+     "count": 6
     }
    ],
-   "history_size": 399,
-   "updated": "2026-11-16T08:00:49+00:00"
+   "history_size": 414,
+   "updated": "2026-12-11T16:45:26+00:00"
   },
   "Scarlettgroup": {
    "name": "Scarlettgroup",
@@ -4313,8 +4199,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-09-09",
-   "last_seen": "2026-11-26",
-   "victims_total": 25,
+   "last_seen": "2026-12-10",
+   "victims_total": 33,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -4323,44 +4209,44 @@
     "countries": [
      {
       "name": "US",
-      "count": 3
+      "count": 4
      },
      {
       "name": "IN",
+      "count": 3
+     },
+     {
+      "name": "FR",
+      "count": 2
+     },
+     {
+      "name": "ID",
+      "count": 2
+     },
+     {
+      "name": "KR",
       "count": 2
      },
      {
       "name": "TR",
       "count": 2
-     },
-     {
-      "name": "VN",
-      "count": 2
-     },
-     {
-      "name": "AU",
-      "count": 1
-     },
-     {
-      "name": "BR",
-      "count": 1
      }
     ],
     "sectors": [
      {
       "name": "Technology",
-      "count": 5
+      "count": 6
      },
      {
       "name": "Government & Defense",
-      "count": 3
-     },
-     {
-      "name": "Financial Services",
-      "count": 2
+      "count": 5
      },
      {
       "name": "Manufacturing",
+      "count": 4
+     },
+     {
+      "name": "Financial Services",
       "count": 2
      },
      {
@@ -4368,16 +4254,12 @@
       "count": 2
      },
      {
-      "name": "Retail & E-Commerce",
+      "name": "Professional Services",
       "count": 2
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -4420,11 +4302,15 @@
     },
     {
      "month": "2026-11",
-     "count": 14
+     "count": 16
+    },
+    {
+     "month": "2026-12",
+     "count": 6
     }
    ],
-   "history_size": 25,
-   "updated": "2026-11-26T13:08:32+00:00"
+   "history_size": 33,
+   "updated": "2026-12-11T16:45:26+00:00"
   },
   "iah6477": {
    "name": "iah6477",

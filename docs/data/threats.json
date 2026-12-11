@@ -2,9 +2,15 @@
  "infocon": "yellow",
  "malware": {
   "window": "24h",
-  "total_iocs": 2784,
-  "c2_servers": 1747,
+  "total_iocs": 2257,
+  "c2_servers": 1402,
   "families": [
+   {
+    "name": "Cobalt Strike",
+    "iocs": 174,
+    "c2": 164,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
    {
     "name": "ZStealer",
     "iocs": 171,
@@ -12,114 +18,181 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
    },
    {
-    "name": "Vidar",
-    "iocs": 65,
-    "c2": 44,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 56,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
-    "name": "NjRAT",
-    "iocs": 51,
-    "c2": 2,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat"
-   },
-   {
-    "name": "Cobalt Strike",
-    "iocs": 41,
-    "c2": 32,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 39,
-    "c2": 7,
+    "iocs": 163,
+    "c2": 8,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "SalatStealer",
-    "iocs": 36,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.salatstealer"
-   },
-   {
     "name": "VShell",
-    "iocs": 33,
-    "c2": 30,
+    "iocs": 63,
+    "c2": 63,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
+    "name": "Vidar",
+    "iocs": 53,
+    "c2": 50,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
+    "name": "Sliver",
+    "iocs": 46,
+    "c2": 30,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver"
+   },
+   {
+    "name": "Mirai",
+    "iocs": 36,
+    "c2": 2,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 26,
+    "iocs": 28,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
+    "name": "Mozi",
+    "iocs": 25,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
     "name": "Remcos",
-    "iocs": 26,
-    "c2": 26,
+    "iocs": 25,
+    "c2": 25,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 605,
+  "online": 578,
   "top_tags": [
    {
     "name": "Mozi",
-    "count": 211
+    "count": 302
    },
    {
-    "name": "mirai",
-    "count": 124
+    "name": "github",
+    "count": 101
+   },
+   {
+    "name": "VSCode",
+    "count": 100
+   },
+   {
+    "name": "js",
+    "count": 100
    },
    {
     "name": "elf",
-    "count": 41
+    "count": 93
    },
    {
-    "name": "32-bit",
-    "count": 28
+    "name": "DEVPOPPER",
+    "count": 51
    },
    {
-    "name": "CoinMiner",
-    "count": 19
+    "name": "TxDataHiding",
+    "count": 51
    },
    {
-    "name": "mips",
-    "count": 16
-   },
-   {
-    "name": "arm",
-    "count": 10
-   },
-   {
-    "name": "sh",
-    "count": 8
+    "name": "DEVBOX",
+    "count": 49
    }
   ]
  },
  "ports": [
   {
-   "port": 143,
+   "port": 22,
+   "service": "SSH",
+   "records": 283777,
+   "targets": 281,
+   "sources": 6615
+  },
+  {
+   "port": 2222,
    "service": null,
-   "records": 7,
-   "targets": 2,
-   "sources": 7
+   "records": 228038,
+   "targets": 262,
+   "sources": 4327
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 166137,
+   "targets": 251,
+   "sources": 5713
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 149230,
+   "targets": 266,
+   "sources": 3498
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 148376,
+   "targets": 266,
+   "sources": 5589
+  },
+  {
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 130358,
+   "targets": 266,
+   "sources": 2510
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 114314,
+   "targets": 247,
+   "sources": 1696
+  },
+  {
+   "port": 443,
+   "service": "Web (HTTPS)",
+   "records": 113321,
+   "targets": 261,
+   "sources": 5705
+  },
+  {
+   "port": 7547,
+   "service": "Router management (TR-069)",
+   "records": 88919,
+   "targets": 217,
+   "sources": 1146
+  },
+  {
+   "port": 5555,
+   "service": "Android debug (ADB)",
+   "records": 69663,
+   "targets": 252,
+   "sources": 1253
   }
  ],
- "ports_date": "2026-12-10",
+ "ports_date": "2026-12-11",
  "diary": [
   {
    "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
    "url": "https://isc.sans.edu/diary/rss/33604",
-   "date": "2026-12-11T00:05:04+00:00"
+   "date": "2026-12-11T12:37:07+00:00"
+  },
+  {
+   "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
+   "url": "https://isc.sans.edu/diary/rss/33608",
+   "date": "2026-12-11T12:00:14+00:00"
+  },
+  {
+   "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
+   "url": "https://isc.sans.edu/diary/rss/33606",
+   "date": "2026-12-11T02:00:03+00:00"
   },
   {
    "title": "NemesiIIS Malware Upload, (Thu, Dec 10th)",
@@ -135,318 +208,326 @@
    "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
    "url": "https://isc.sans.edu/diary/rss/33598",
    "date": "2026-12-10T10:35:11+00:00"
-  },
-  {
-   "title": "NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-   "url": "https://isc.sans.edu/diary/rss/33592",
-   "date": "2026-12-09T18:20:17+00:00"
-  },
-  {
-   "title": "Threat Hunting With Cloudflare's GraphQL Analytics API, (Wed, Dec 9th)",
-   "url": "https://isc.sans.edu/diary/rss/33594",
-   "date": "2026-12-09T18:12:08+00:00"
   }
  ],
  "pulses": [
   {
-   "name": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
-   "summary": "A critical remote code execution vulnerability affecting ASP.NET applications on Microsoft IIS has been actively exploited following Microsoft's security update release on December 8, 2026. The vulnerability, with a…",
-   "date": "2026-12-10T14:32:12+00:00",
+   "name": "Hackers Deploy New Nvalt RMM Tool and PureHVNC RAT Through Phishing Emails",
+   "summary": "A phishing campaign observed in October and November 2026 distributed Nvalt, a newly identified Python-based remote monitoring and management tool, which subsequently deployed PureHVNC, a commercial remote access…",
+   "date": "2026-12-11T09:28:52+00:00",
    "author": "AlienVault",
    "adversary": null,
-   "malware": [],
+   "malware": [
+    "Nvalt",
+    "PureHVNC",
+    "Donut"
+   ],
    "countries": [],
-   "industries": [],
-   "tags": [
-    "windows server",
-    ".net framework",
-    "remote code execution",
-    "cve-2026-142748",
-    "iis",
-    "asp.net"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1ab7ec7167c3191063ae3b"
-  },
-  {
-   "name": "Orova Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "summary": "Orova is a recently emerged ransomware extortion group that has been active since mid-2026, focusing on compromising corporate networks through data exfiltration and encryption tactics. The group operates a dedicated…",
-   "date": "2026-12-10T08:24:32+00:00",
-   "author": "AlienVault",
-   "adversary": "Orova",
-   "malware": [],
-   "countries": [
-    "United States of America",
-    "British Indian Ocean Territory",
-    "Hong Kong",
-    "India",
-    "Indonesia",
-    "Malaysia"
-   ],
    "industries": [
     "Manufacturing",
-    "Hospitality",
-    "Technology",
     "Retail",
-    "Healthcare"
+    "NGO"
    ],
    "tags": [
-    "corporate-targeting",
-    "ransomware",
-    "double-extortion",
-    "leak-site",
-    "asia-focused",
-    "data-extortion"
+    "python-based",
+    "donut",
+    "cryptocurrency theft",
+    "plugin-based architecture",
+    "rmm tool",
+    "phishing campaign"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1a61c0965b73e62159dacd"
+   "url": "https://otx.alienvault.com/pulse/6b1bc2544625f42baa71d02d"
   },
   {
-   "name": "Weyhro Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "summary": "Weyhro is a ransomware group that emerged in late 2024, conducting high-impact cyber attacks primarily for financial gain. The group utilizes a custom-built ransomware strain written in Golang, often obfuscated with…",
-   "date": "2026-12-10T08:23:33+00:00",
-   "author": "AlienVault",
-   "adversary": "weyhro",
-   "malware": [
-    "Weyhro"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "weyhro",
-    "double extortion",
-    "encryption",
-    "vmware esxi",
-    "ransomware",
-    "data exfiltration"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1a61851f67ca5abddb3dde"
-  },
-  {
-   "name": "CVE-2026-142748: Pre-Authentication Remote Code Execution in IIS and ASP.NET Framework",
-   "summary": "CVE-2026-142748, also known as NemesIIS, is a critical pre-authentication remote code execution vulnerability affecting Microsoft.NET Framework ASP.NET applications hosted on Internet Information Services (IIS)…",
-   "date": "2026-12-10T05:08:22+00:00",
+   "name": "PhantomPulse Malware Gains Stealthy PowerShell Execution to Evade Security Monitoring",
+   "summary": "An updated version of PhantomPulse, a Windows remote access trojan, now executes PowerShell commands within its own process without launching powershell.exe, making detection more difficult for security systems. The…",
+   "date": "2026-12-11T09:28:30+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "Komari"
+    "PhantomPulse"
    ],
    "countries": [],
-   "industries": [],
-   "tags": [
-    "cryptocurrency miner",
-    "iis",
-    "cve-2026-142748",
-    "komari",
-    "web shell",
-    "asp.net"
+   "industries": [
+    "Finance"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1a33c6ffb3ddb03468b10d"
+   "tags": [
+    "blockchain c2",
+    "powershell",
+    "obsidian",
+    "linkedin social engineering",
+    "in-memory execution",
+    "rat"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1bc23e96de3ad2f4468f35"
   },
   {
-   "name": "How Attackers Abuse Your Organization's AI Resources",
-   "summary": "Threat actors are increasingly exploiting AI resources and cloud services through exposed credentials and compromised servers. Attackers obtain access to large language model services like Amazon Bedrock, Claude, and…",
-   "date": "2026-12-10T05:08:22+00:00",
+   "name": "CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
+   "summary": "In early November 2026, a financially motivated operator leveraged autonomous AI penetration-testing frameworks ARTEX and CyberStrikeAI to compromise a South American non-bank financial institution. The attack chain…",
+   "date": "2026-12-11T08:23:56+00:00",
    "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "llm exploitation",
-    "unauthorized access",
-    "ai resource abuse",
-    "shodan scanning",
-    "amazon bedrock",
-    "proxy hijacking"
+   "adversary": "CyberSuperMan",
+   "malware": [
+    "Chisel",
+    "GodPotato",
+    "Kerbrute",
+    "Coercer",
+    "Impacket"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1a33c6909c37047c173fbd"
-  },
-  {
-   "name": "Fake high-yield investment app runs a UPI Ponzi scheme and harvests Aadhaar data from Indian users",
-   "summary": "A fake investment application impersonating major Indian brands operates a referral-driven Ponzi scheme targeting Indian users. The web app promises returns ranging from 292% to 960% through nine investment plans priced…",
-   "date": "2026-12-10T05:07:17+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
    "countries": [
+    "Argentina",
+    "Bangladesh",
+    "Brazil",
     "British Indian Ocean Territory",
-    "India"
+    "Chile",
+    "Colombia"
    ],
    "industries": [
     "Finance"
    ],
    "tags": [
-    "brand impersonation",
-    "ponzi scheme",
-    "aadhaar harvesting",
-    "india",
-    "financial fraud",
-    "upi fraud"
+    "cyberstrikeai",
+    "active-directory",
+    "micro-lending",
+    "autonomous-ai-agent",
+    "template-injection",
+    "impacket"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1a3385be26f7370e05a7c2"
+   "url": "https://otx.alienvault.com/pulse/6b1bb31c337236a34426a3da"
   },
   {
-   "name": "NemesIIS: Exploitation Attempts and ASP.NET Machine Key Targeting",
-   "summary": "Within 24 hours of Microsoft releasing security updates for CVE-2026-142748, known as NemesIIS, widespread exploitation attempts were observed targeting Microsoft IIS and ASP.NET on the.NET Framework. This critical…",
-   "date": "2026-12-09T20:05:05+00:00",
+   "name": "NemesIIS: How the campaign evolved",
+   "summary": "Following Microsoft's December 8, 2026 disclosure and patch for CVE-2026-142748, exploitation of NemesIIS rapidly progressed from automated execution checks to comprehensive server compromise attempts. Threat actors…",
+   "date": "2026-12-11T08:21:57+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
     "TDGate",
-    "NukeRAT",
     "XMRig",
-    "Godzilla"
+    "Cobalt Strike - S0154",
+    "NukeRAT",
+    "Mallox"
    ],
    "countries": [],
    "industries": [],
    "tags": [
-    "iis exploitation",
+    "nukerat",
+    "mallox",
+    "persistence mechanisms",
+    "web shells",
     "nemesiis",
-    "cryptocurrency mining",
-    "godzilla",
-    "tdgate",
-    "xmrig"
+    "credential harvesting"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b19b471d02b1b83d22f8192"
+   "url": "https://otx.alienvault.com/pulse/6b1bb2a52a3d7fae21123ac5"
   },
   {
-   "name": "China-Nexus Threat Actor Weaponizes Cairn In Large-Scale AI-Assisted Attack",
-   "summary": "In November 2026, an unidentified Chinese-speaking threat actor conducted widespread attacks using Cairn, an open source agentic offensive framework, combined with the DeepSeek-Flash-Cyber AI model. The campaign…",
-   "date": "2026-12-09T19:58:47+00:00",
+   "name": "NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?",
+   "summary": "CVE-2026-142748, known as NemesIIS, allows unauthenticated code execution on Windows servers hosting classic ASP.NET applications under IIS. Within 48 hours of Microsoft's December 8, 2026 security update, at least…",
+   "date": "2026-12-11T03:38:17+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "SNOWLIGHT",
-    "VSHELL",
-    "Mimikatz"
+    "Cobalt Strike - S0154",
+    "XMRig",
+    "GodPotato",
+    "FinalNimAgent"
    ],
-   "countries": [
-    "Germany",
-    "Philippines",
-    "Taiwan"
-   ],
-   "industries": [
-    "Government",
-    "Finance",
-    "Aerospace",
-    "Semiconductor",
-    "Telecommunications",
-    "Technology"
-   ],
+   "countries": [],
+   "industries": [],
    "tags": [
-    "snowlight",
-    "taiwan",
-    "deepseek-flash-cyber",
-    "china-nexus",
-    "zero-day exploitation",
-    "vshell"
+    "godpotato",
+    "cryptomining",
+    "asp.net",
+    "nemesiis",
+    "machine key theft",
+    "winwatchdog"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b19b2f72e4ac1e0fdaa9e05"
+   "url": "https://otx.alienvault.com/pulse/6b1b7029747917a3405e1fd7"
   },
   {
-   "name": "Attackers Target Agents via The Skill Supply Chain",
-   "summary": "An active malware campaign targeting AI agent users was disrupted after exploiting typosquatted skills on skills.sh. The attack targeted users of Paperclip and Browser Use AI tools through trojanized skills and…",
-   "date": "2026-12-09T19:55:57+00:00",
+   "name": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "summary": "Between July 2025 and July 2026, investigators analyzed intrusions by PLUME CASTLE, a suspected PRC-nexus cyber espionage cluster targeting telecommunications, aerospace, and organizations in North America and Europe…",
+   "date": "2026-12-11T03:38:16+00:00",
    "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
+   "adversary": "PLUME CASTLE",
+   "malware": [
+    "FLASHHILL",
+    "COLDSTART",
+    "SMOKEHILL",
+    "WINDHILL",
+    "PEATWIRE",
+    "FLOATWIRE"
+   ],
+   "countries": [
+    "United States of America",
+    "Canada"
+   ],
+   "industries": [
+    "Telecommunications",
+    "Aerospace"
+   ],
+   "tags": [
+    "phasewire",
+    "smokehill",
+    "bootkit",
+    "espionage",
+    "china-nexus",
+    "regeorg.neo"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1b7028722ea3aad393a07c"
+  },
+  {
+   "name": "TeamPCP Part 2: The Threat Outlived Its Makers",
+   "summary": "Between March and May 2026, the financially motivated cybercrime group TeamPCP executed software supply chain attacks against open-source projects, allegedly compromising over 1,000 organizations and stealing more than…",
+   "date": "2026-12-11T03:38:16+00:00",
+   "author": "AlienVault",
+   "adversary": "TeamPCP",
+   "malware": [
+    "CanisterWorm",
+    "Mini Shai-Hulud",
+    "ChainDrop",
+    "IronWorm",
+    "Miasma",
+    "Hades"
+   ],
    "countries": [],
    "industries": [
     "Technology"
    ],
    "tags": [
-    "ai agents",
-    "remote loader",
-    "infostealer",
+    "hades",
+    "npm registry",
     "credential theft",
-    "typosquatting",
-    "trojanized packages"
+    "worm",
+    "teampcp",
+    "supply chain attack"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b19b24d7a76b6f61d917c6f"
+   "url": "https://otx.alienvault.com/pulse/6b1b702885f09441bf24f18d"
   },
   {
-   "name": "SCMBANKER - Analysis of PowerShell Toolkit",
-   "summary": "SCMBANKER is a PowerShell-based toolset targeting customers of Mexican financial institutions, including banks, fintech companies, and cryptocurrency platforms. The toolkit consists of modular PowerShell scripts…",
-   "date": "2026-12-09T15:42:56+00:00",
+   "name": "DowntheDRAIN Infostealer Infection from MacFinger ClickFix Campaign",
+   "summary": "A ClickFix campaign dubbed MacFinger is delivering the DowntheDRAIN infostealer targeting macOS systems. The attack begins with fake CAPTCHA verification pages that trick users into copying and executing malicious…",
+   "date": "2026-12-11T03:03:31+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "SCMBANKER"
+    "DowntheDRAIN"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "macfinger",
+    "downthedrain",
+    "infostealer",
+    "credential theft",
+    "clickfix",
+    "fake captcha"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1b6803e908beb5a2743f25"
+  },
+  {
+   "name": "FACEIT-themed malware distribution campaign",
+   "summary": "A sophisticated credential theft operation targets Counter-Strike players using FACEIT-themed lures distributed through Twitch, Discord, Yandex, and typosquatted domains. The attackers employ multiple infection vectors…",
+   "date": "2026-12-10T22:46:31+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "BerserkGuard",
+    "ShelbyStream"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "counter-strike",
+    "twitch",
+    "credential theft",
+    "shelbystream",
+    "faceit",
+    "clickfix"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1b2bc77a871dd7f13fa083"
+  },
+  {
+   "name": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
+   "summary": "Following widespread exploitation of NemesIIS (CVE-2026-142748), analysis of approximately 19,000 alerts from 630 IIS servers revealed around 280 exhibiting exploitation or post-exploitation activity. Attackers…",
+   "date": "2026-12-10T22:41:57+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "NetExec"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "asp.net machine key",
+    "cve-2026-142748",
+    "credential theft",
+    "iis exploitation",
+    "nemesiis",
+    "netexec"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1b2ab55f3c97cf7643d156"
+  },
+  {
+   "name": "Walletlink: a malicious browser extension adapted for Fraud Operations",
+   "summary": "A sophisticated fraud kit named WalletLink has been identified targeting banking institutions across Europe, specifically in Italy and Germany. The kit operates through a malicious Chrome browser extension that employs…",
+   "date": "2026-12-10T22:39:45+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "WalletLink"
    ],
    "countries": [
-    "Mexico"
+    "Germany",
+    "Italy"
    ],
    "industries": [
     "Finance"
    ],
    "tags": [
-    "vishing",
-    "powershell",
-    "clipboard hijacking",
-    "genai-developed",
+    "ats engine",
+    "chrome extension",
     "clickfix",
-    "scmbanker"
+    "web-inject",
+    "walletlink",
+    "banking fraud"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b197700d14fbf92f6bec6d4"
+   "url": "https://otx.alienvault.com/pulse/6b1b2a31345ff8838ff16817"
   },
   {
-   "name": "Drupal Webshell Attack Builds a Microsoft 365 Phishing Page",
-   "summary": "An attacker leveraged valid Drupal administrator credentials to install a malicious module containing a webshell, then rapidly deployed a Microsoft 365 phishing proxy on the victim's legitimate domain within…",
-   "date": "2026-12-09T15:38:02+00:00",
+   "name": "Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT",
+   "summary": "An opportunistic phishing campaign active in October and November 2026 targeted organizations across 46 countries and multiple sectors through fraudulent customer complaint emails. The campaign distributes PDF…",
+   "date": "2026-12-10T18:30:43+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "EdgeMetricsController",
-    "Chisel"
+    "Nvalt",
+    "PureHVNC",
+    "Donut"
    ],
    "countries": [],
-   "industries": [],
-   "tags": [
-    "cloud-metadata",
-    "drupal",
-    "phishing",
-    "credential-theft",
-    "adversary-in-the-middle",
-    "edgemetricscontroller"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1975da74e17846a2b5db68"
-  },
-  {
-   "name": "Caspian Raven Targets Energy and Defense Across the Caucasus",
-   "summary": "A Russian-speaking state-aligned espionage actor designated Caspian Raven has been conducting sustained cyber espionage operations targeting strategic energy and defense organizations primarily in Kazakhstan and…",
-   "date": "2026-12-09T15:38:01+00:00",
-   "author": "AlienVault",
-   "adversary": "Caspian Raven",
-   "malware": [],
-   "countries": [
-    "Armenia",
-    "Azerbaijan",
-    "Bangladesh",
-    "Bhutan",
-    "Georgia",
-    "Kazakhstan"
-   ],
    "industries": [
-    "Energy",
-    "Defense",
-    "Government",
-    "Aerospace"
+    "Research",
+    "NGO",
+    "Manufacturing",
+    "Retail"
    ],
    "tags": [
-    "password spraying",
-    "energy sector",
-    "defense sector",
-    "spear-phishing",
-    "central asia",
-    "tunneling"
+    "cryptocurrency wallet theft",
+    "remote access trojan",
+    "multi-stage infection",
+    "purehvnc",
+    "nvalt",
+    "donut"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1975d94138072c54c54cdb"
+   "url": "https://otx.alienvault.com/pulse/6b1aefd3df17af99b797e6b9"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-11T01:19:23+00:00",
-  "sans": "2026-12-11T01:19:23+00:00",
-  "otx": "2026-12-11T01:19:23+00:00",
-  "urlhaus": "2026-12-11T01:19:23+00:00"
+  "threatfox": "2026-12-11T16:45:26+00:00",
+  "sans": "2026-12-11T16:45:26+00:00",
+  "otx": "2026-12-11T16:45:26+00:00",
+  "urlhaus": "2026-12-11T16:45:26+00:00"
  },
- "generated_at": "2026-12-11T01:19:23+00:00"
+ "generated_at": "2026-12-11T16:45:26+00:00"
 }
