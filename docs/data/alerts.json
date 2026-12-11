@@ -1,6 +1,123 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-136858",
+   "date": "2026-12-10",
+   "src": "CISA",
+   "vendor": "JetBrains TeamCity",
+   "vendor_name": "JetBrains",
+   "product": "TeamCity",
+   "title": "JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "detail": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-136858",
+   "kev": true,
+   "epss": 0.0166,
+   "cvss": 9.1,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-147577",
+   "date": "2026-12-10",
+   "src": "CISA",
+   "vendor": "Fortinet FortiAnalyzer and FortiManager",
+   "vendor_name": "Fortinet",
+   "product": "FortiAnalyzer and FortiManager",
+   "title": "Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability",
+   "detail": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-147577"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-147577",
+   "kev": true,
+   "epss": 0.0099,
+   "cvss": 9.8,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+     "url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+     "source": "The Hacker News",
+     "date": "2026-12-10T18:44:25+00:00"
+    },
+    {
+     "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-10T17:14:11+00:00"
+    },
+    {
+     "title": "Fortinet Warns of Exploited FortiManager Vulnerability",
+     "url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
+     "source": "SecurityWeek",
+     "date": "2026-12-10T11:32:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-0342",
+   "date": "2026-12-10",
+   "src": "CISA",
+   "vendor": "Palo Alto Networks PAN-OS",
+   "vendor_name": "Palo Alto Networks",
+   "product": "PAN-OS",
+   "title": "Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "detail": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-24",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-0342",
+   "kev": true,
+   "epss": 0.0043,
+   "cvss": 8.3,
+   "sev": "high",
+   "news": [
+    {
+     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-10T22:37:40+00:00"
+    },
+    {
+     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+     "source": "The Hacker News",
+     "date": "2026-12-10T18:18:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-105519",
+   "date": "2026-12-10",
+   "src": "CISA",
+   "vendor": "Microsoft Windows",
+   "vendor_name": "Microsoft",
+   "product": "Windows",
+   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "detail": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "kev": true,
+   "cvss": 8.1,
+   "sev": "high"
+  },
+  {
    "id": "CVE-2026-142748",
    "date": "2026-12-09",
    "src": "CISA",
@@ -11,33 +128,21 @@
    "detail": "Microsoft.NET Framework contains a code injection vulnerability in the ASP.NET dynamic compilation pipeline that allows an unauthenticated attacker to execute arbitrary code via a specially crafted HTTP request path processed by an affected application.",
    "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
    "due": "2026-12-12",
-   "ransomware": false,
+   "ransomware": true,
    "cves": [
     "CVE-2026-142748"
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
    "kev": true,
-   "epss": 0.0918,
+   "epss": 0.9906,
    "cvss": 9.8,
    "sev": "critical",
    "news": [
     {
-     "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-     "source": "SecurityWeek",
-     "date": "2026-12-09T11:41:47+00:00"
-    },
-    {
-     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
      "source": "The Hacker News",
-     "date": "2026-12-09T11:26:24+00:00"
-    },
-    {
-     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-09T09:00:37+00:00"
+     "date": "2026-12-10T14:00:57+00:00"
     }
    ]
   },
@@ -58,6 +163,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145717",
    "kev": true,
+   "epss": 0.0436,
    "cvss": 9.3,
    "sev": "critical"
   },
@@ -78,7 +184,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-23871",
    "kev": true,
-   "epss": 0.0048,
+   "epss": 0.0147,
    "cvss": 3.5,
    "sev": "high"
   },
@@ -99,9 +205,17 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
    "kev": true,
-   "epss": 0.0016,
+   "epss": 0.0041,
    "cvss": 7.8,
-   "sev": "high"
+   "sev": "high",
+   "news": [
+    {
+     "title": "Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV",
+     "url": "https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/",
+     "source": "SecurityWeek",
+     "date": "2026-12-10T14:28:05+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2026-144435",
@@ -120,8 +234,17 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144435",
    "kev": true,
+   "epss": 0.0249,
    "cvss": 8.5,
-   "sev": "high"
+   "sev": "high",
+   "news": [
+    {
+     "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+     "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+     "source": "The Hacker News",
+     "date": "2026-12-10T06:25:53+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2026-131530",
@@ -140,8 +263,16 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
    "kev": true,
+   "epss": 0.0238,
+   "cvss": 6.5,
    "sev": "high",
    "news": [
+    {
+     "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-10T09:44:22+00:00"
+    },
     {
      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
      "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
@@ -171,22 +302,10 @@
    "sev": "medium",
    "news": [
     {
-     "title": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-     "url": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/",
-     "source": "SecurityWeek",
-     "date": "2026-12-09T11:41:47+00:00"
-    },
-    {
-     "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+     "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
+     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
      "source": "The Hacker News",
-     "date": "2026-12-09T11:26:24+00:00"
-    },
-    {
-     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-09T09:00:37+00:00"
+     "date": "2026-12-10T14:00:57+00:00"
     }
    ]
   },
@@ -209,15 +328,7 @@
    "kev": true,
    "epss": 0.0306,
    "cvss": 9.3,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-09T09:00:37+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-139934",
@@ -479,7 +590,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25915",
    "kev": true,
-   "epss": 0.0296,
+   "epss": 0.2832,
    "cvss": 9.9,
    "sev": "critical"
   },
@@ -563,7 +674,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-25914",
    "kev": true,
-   "epss": 0.022,
+   "epss": 0.2205,
    "cvss": 8.8,
    "sev": "high"
   },
@@ -710,7 +821,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133968",
    "kev": true,
-   "epss": 0.6287,
+   "epss": 0.7821,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -964,132 +1075,6 @@
    "kev": true,
    "epss": 0.0327,
    "cvss": 7.8,
-   "sev": "high"
-  },
-  {
-   "id": "CVE-2026-111560",
-   "date": "2026-11-10",
-   "src": "CISA",
-   "vendor": "Barracuda Networks Multiple Products",
-   "vendor_name": "Barracuda Networks",
-   "product": "Multiple Products",
-   "title": "Barracuda Networks Multiple Products OS Command Injection Vulnerability",
-   "detail": "Barracuda Networks Email Security Gateway (ESG), Load Balancer, Application Delivery Controller (ADC), Message Archiver (BMA), WAF Control Center (WCC), Web Application Firewall (WAF), and Web Security Gateway (WSG) contain an OS command injection vulnerability. This vulnerability could allow an authenticated administrator to inject OS commands that execute with root privileges when the crafted…",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-13",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-111560"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111560",
-   "kev": true,
-   "epss": 0.6646,
-   "cvss": 8.6,
-   "sev": "critical"
-  },
-  {
-   "id": "CVE-2026-116606",
-   "date": "2026-11-10",
-   "src": "CISA",
-   "vendor": "Barracuda Networks Barracuda Email Security Gateway (ESG)",
-   "vendor_name": "Barracuda Networks",
-   "product": "Barracuda Email Security Gateway (ESG)",
-   "title": "Barracuda Networks Email Security Gateway (ESG) Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-   "detail": "Barracuda Networks Email Security Gateway (ESG) contains an authentication bypass using an alternate path or channel that could allow an unauthenticated remote attacker to invoke a configuration-import function and restore a crafted, compatible backup archive, resulting in unauthorized modification of the appliance’s global configuration. This vulnerability can be chained with CVE-2026-111560.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-13",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-116606"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-116606",
-   "kev": true,
-   "epss": 0.7709,
-   "cvss": 9.3,
-   "sev": "critical"
-  },
-  {
-   "id": "CVE-2026-124194",
-   "date": "2026-11-10",
-   "src": "CISA",
-   "vendor": "Microsoft Office",
-   "vendor_name": "Microsoft",
-   "product": "Office",
-   "title": "Microsoft Office Outlook Missing User Interaction for Potentially Unsafe Action Vulnerability",
-   "detail": "Microsoft Office Outlook contains a missing user interaction for potentially unsafe action vulnerability that allows an unauthorized attacker to perform spoofing over a network.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-24",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-124194"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-124194",
-   "kev": true,
-   "epss": 0.2489,
-   "cvss": 6.5,
-   "sev": "high"
-  },
-  {
-   "id": "CVE-2026-111793",
-   "date": "2026-11-10",
-   "src": "CISA",
-   "vendor": "Openwave Messaging Limited Webtop Media Transcoder",
-   "vendor_name": "Openwave Messaging Limited",
-   "product": "Webtop Media Transcoder",
-   "title": "Openwave Messaging Limited Webtop Media Transcoder Incorrect Resource Transfer Between Spheres Vulnerability",
-   "detail": "Openwave Messaging Limited Webtop Media Transcoder contains an incorrect resource transfer between spheres vulnerability that may allow an authenticated user to process and convert unintended document types if bypassing the Webmail experience.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-24",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-111793"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-111793",
-   "kev": true,
-   "epss": 0.0132,
-   "cvss": 4.3,
-   "sev": "high"
-  },
-  {
-   "id": "CVE-2026-20320",
-   "date": "2026-11-10",
-   "src": "CISA",
-   "vendor": "Cisco BroadWorks",
-   "vendor_name": "Cisco",
-   "product": "BroadWorks",
-   "title": "Cisco BroadWorks Improper Restriction of XML External Entity Reference Vulnerability",
-   "detail": "Cisco BroadWorks contains an improper restriction of XML external entity reference vulnerability that could allow an unauthenticated, remote attacker to read sensitive configuration information on an affected system.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-24",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-20320"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-20320",
-   "kev": true,
-   "epss": 0.0268,
-   "cvss": 7.5,
-   "sev": "high"
-  },
-  {
-   "id": "CVE-2026-125350",
-   "date": "2026-11-10",
-   "src": "CISA",
-   "vendor": "Google Chromium",
-   "vendor_name": "Google",
-   "product": "Chromium",
-   "title": "Google Chromium Use-After-Free Vulnerability",
-   "detail": "Google Chromium contains a use-after-free vulnerability in the XML component that could allow a remote attacker to execute arbitrary code inside the sandbox via a specially crafted webpage. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-24",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-125350"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125350",
-   "kev": true,
-   "epss": 0.068,
-   "cvss": 8.8,
    "sev": "high"
   }
  ]

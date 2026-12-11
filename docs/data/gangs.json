@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T07:59:37+00:00",
+ "generated_at": "2026-12-11T01:19:23+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -3944,124 +3944,6 @@
    "history_size": 17,
    "updated": "2026-12-04T22:58:27+00:00"
   },
-  "bravox": {
-   "name": "bravox",
-   "description": "BravoX is a selective ransomware-as-a-service operation that surfaced publicly in January 2026 after advertising on the RAMP underground forum, targeting primarily US-based organizations in healthcare and retail while applying strict affiliate vetting requirements including proof of access or a financial deposit.",
-   "aliases": [],
-   "first_seen": "2025-05-15",
-   "last_seen": "2026-11-10",
-   "victims_total": 35,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 11
-     },
-     {
-      "name": "FR",
-      "count": 5
-     },
-     {
-      "name": "CH",
-      "count": 4
-     },
-     {
-      "name": "CA",
-      "count": 3
-     },
-     {
-      "name": "DE",
-      "count": 3
-     },
-     {
-      "name": "BR",
-      "count": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "count": 5
-     },
-     {
-      "name": "Other",
-      "count": 5
-     },
-     {
-      "name": "Technology",
-      "count": 5
-     },
-     {
-      "name": "Professional Services",
-      "count": 4
-     },
-     {
-      "name": "Financial Services",
-      "count": 3
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "count": 2
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 7
-    },
-    {
-     "month": "2026-03",
-     "count": 2
-    },
-    {
-     "month": "2026-04",
-     "count": 2
-    },
-    {
-     "month": "2026-05",
-     "count": 6
-    },
-    {
-     "month": "2026-06",
-     "count": 3
-    },
-    {
-     "month": "2026-07",
-     "count": 2
-    },
-    {
-     "month": "2026-08",
-     "count": 5
-    },
-    {
-     "month": "2026-09",
-     "count": 2
-    },
-    {
-     "month": "2026-10",
-     "count": 5
-    },
-    {
-     "month": "2026-11",
-     "count": 1
-    }
-   ],
-   "history_size": 35,
-   "updated": "2026-11-11T00:38:41+00:00"
-  },
   "metaencryptor": {
    "name": "metaencryptor",
    "description": "MetaEncryptor is a ransomware group first observed in mid-2023, targeting medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance sectors primarily in the UK, Europe, and Southeast Asia, using AES-256/RSA-2048 encryption and double extortion.",
@@ -4303,8 +4185,8 @@
    "description": "First seen 2026-07-07",
    "aliases": [],
    "first_seen": "2026-05-03",
-   "last_seen": "2026-11-26",
-   "victims_total": 70,
+   "last_seen": "2026-12-10",
+   "victims_total": 75,
    "cves": [],
    "tools": [],
    "techniques": [
@@ -4323,7 +4205,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 27
+      "count": 30
      },
      {
       "name": "HK",
@@ -4349,7 +4231,7 @@
     "sectors": [
      {
       "name": "Other",
-      "count": 17
+      "count": 19
      },
      {
       "name": "Technology",
@@ -4357,7 +4239,7 @@
      },
      {
       "name": "Manufacturing",
-      "count": 10
+      "count": 11
      },
      {
       "name": "Healthcare",
@@ -4365,7 +4247,7 @@
      },
      {
       "name": "Professional Services",
-      "count": 6
+      "count": 8
      },
      {
       "name": "Hospitality",
@@ -4374,10 +4256,6 @@
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -4421,10 +4299,14 @@
     {
      "month": "2026-11",
      "count": 14
+    },
+    {
+     "month": "2026-12",
+     "count": 5
     }
    ],
-   "history_size": 70,
-   "updated": "2026-11-26T22:17:55+00:00"
+   "history_size": 75,
+   "updated": "2026-12-11T01:19:23+00:00"
   },
   "HYFLOCK": {
    "name": "HYFLOCK",
@@ -5255,14 +5137,18 @@
    "description": "⚠️ Not affiliated with Everstake, Inc. (everstake.com), a legitimate blockchain infrastructure company whose name this group appears to be misusing.",
    "aliases": [],
    "first_seen": "2026-10-29",
-   "last_seen": "2026-11-20",
-   "victims_total": 12,
+   "last_seen": "2026-12-10",
+   "victims_total": 14,
    "cves": [],
    "tools": [],
    "techniques": [],
    "links": [],
    "targets": {
     "countries": [
+     {
+      "name": "JP",
+      "count": 1
+     },
      {
       "name": "US",
       "count": 1
@@ -5275,15 +5161,15 @@
      },
      {
       "name": "Retail & E-Commerce",
+      "count": 2
+     },
+     {
+      "name": "Manufacturing",
       "count": 1
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -5322,15 +5208,19 @@
     },
     {
      "month": "2026-10",
-     "count": 5
+     "count": 4
     },
     {
      "month": "2026-11",
-     "count": 7
+     "count": 8
+    },
+    {
+     "month": "2026-12",
+     "count": 2
     }
    ],
-   "history_size": 12,
-   "updated": "2026-11-20T20:43:11+00:00"
+   "history_size": 14,
+   "updated": "2026-12-11T01:19:23+00:00"
   },
   "Aoqin": {
    "name": "Aoqin",
@@ -5809,242 +5699,6 @@
    ],
    "history_size": 56,
    "updated": "2026-12-09T18:54:21+00:00"
-  },
-  "Black X": {
-   "name": "Black X",
-   "description": null,
-   "aliases": [],
-   "first_seen": "2025-05-07",
-   "last_seen": "2026-11-10",
-   "victims_total": 17,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "KR",
-      "count": 4
-     },
-     {
-      "name": "DE",
-      "count": 2
-     },
-     {
-      "name": "ES",
-      "count": 2
-     },
-     {
-      "name": "YE",
-      "count": 2
-     },
-     {
-      "name": "GB",
-      "count": 1
-     },
-     {
-      "name": "JP",
-      "count": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "count": 4
-     },
-     {
-      "name": "Financial Services",
-      "count": 3
-     },
-     {
-      "name": "Professional Services",
-      "count": 2
-     },
-     {
-      "name": "Technology",
-      "count": 2
-     },
-     {
-      "name": "Energy & Utilities",
-      "count": 1
-     },
-     {
-      "name": "Government & Defense",
-      "count": 1
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 5
-    },
-    {
-     "month": "2026-07",
-     "count": 3
-    },
-    {
-     "month": "2026-08",
-     "count": 2
-    },
-    {
-     "month": "2026-09",
-     "count": 1
-    },
-    {
-     "month": "2026-10",
-     "count": 3
-    },
-    {
-     "month": "2026-11",
-     "count": 3
-    }
-   ],
-   "history_size": 17,
-   "updated": "2026-11-10T12:50:44+00:00"
-  },
-  "Climax Inc": {
-   "name": "Climax Inc",
-   "description": null,
-   "aliases": [],
-   "first_seen": "2026-10-21",
-   "last_seen": "2026-11-10",
-   "victims_total": 17,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 3
-     },
-     {
-      "name": "IN",
-      "count": 2
-     },
-     {
-      "name": "JP",
-      "count": 2
-     },
-     {
-      "name": "KR",
-      "count": 2
-     },
-     {
-      "name": "BR",
-      "count": 1
-     },
-     {
-      "name": "CN",
-      "count": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "count": 3
-     },
-     {
-      "name": "Other",
-      "count": 3
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "count": 3
-     },
-     {
-      "name": "Hospitality",
-      "count": 2
-     },
-     {
-      "name": "Energy & Utilities",
-      "count": 1
-     },
-     {
-      "name": "Healthcare",
-      "count": 1
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 0
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 0
-    },
-    {
-     "month": "2026-09",
-     "count": 0
-    },
-    {
-     "month": "2026-10",
-     "count": 0
-    },
-    {
-     "month": "2026-11",
-     "count": 17
-    }
-   ],
-   "history_size": 17,
-   "updated": "2026-11-10T20:08:01+00:00"
   },
   "osiris": {
    "name": "osiris",
@@ -8748,6 +8402,108 @@
    ],
    "history_size": 52,
    "updated": "2026-12-08T20:43:53+00:00"
+  },
+  "ven0m": {
+   "name": "ven0m",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "victims_total": 10,
+   "cves": [],
+   "tools": [],
+   "techniques": [
+    "Steal Application Access Token",
+    "Email Collection",
+    "Data Encrypted for Impact"
+   ],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "CH",
+      "count": 9
+     },
+     {
+      "name": "SG",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "count": 2
+     },
+     {
+      "name": "Financial Services",
+      "count": 1
+     },
+     {
+      "name": "Other",
+      "count": 1
+     },
+     {
+      "name": "Professional Services",
+      "count": 1
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 10
+    }
+   ],
+   "history_size": 10,
+   "updated": "2026-12-11T01:19:23+00:00"
   }
  }
 }
