@@ -1,107 +1,107 @@
 {
- "infocon": "yellow",
+ "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2257,
-  "c2_servers": 1402,
+  "total_iocs": 2018,
+  "c2_servers": 1240,
   "families": [
    {
     "name": "Cobalt Strike",
-    "iocs": 174,
-    "c2": 164,
+    "iocs": 169,
+    "c2": 169,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
-    "name": "ZStealer",
-    "iocs": 171,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 163,
-    "c2": 8,
+    "iocs": 153,
+    "c2": 3,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
+    "name": "AMOS",
+    "iocs": 109,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+   },
+   {
     "name": "VShell",
-    "iocs": 63,
-    "c2": 63,
+    "iocs": 72,
+    "c2": 70,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
-    "name": "Vidar",
-    "iocs": 53,
+    "name": "Potassium",
+    "iocs": 50,
     "c2": 50,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "Sliver",
-    "iocs": 46,
-    "c2": 30,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 36,
-    "c2": 2,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.potassium"
    },
    {
     "name": "ClearFake",
-    "iocs": 28,
+    "iocs": 47,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Mozi",
-    "iocs": 25,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+    "name": "Sliver",
+    "iocs": 41,
+    "c2": 32,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver"
    },
    {
     "name": "Remcos",
-    "iocs": 25,
-    "c2": 25,
+    "iocs": 33,
+    "c2": 33,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+   },
+   {
+    "name": "Unknown RAT",
+    "iocs": 28,
+    "c2": 12,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 27,
+    "c2": 27,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 578,
+  "online": 850,
   "top_tags": [
    {
-    "name": "Mozi",
-    "count": 302
-   },
-   {
     "name": "github",
-    "count": 101
-   },
-   {
-    "name": "VSCode",
-    "count": 100
+    "count": 501
    },
    {
     "name": "js",
-    "count": 100
+    "count": 500
    },
    {
-    "name": "elf",
-    "count": 93
-   },
-   {
-    "name": "DEVPOPPER",
-    "count": 51
-   },
-   {
-    "name": "TxDataHiding",
-    "count": 51
+    "name": "VSCode",
+    "count": 496
    },
    {
     "name": "DEVBOX",
-    "count": 49
+    "count": 290
+   },
+   {
+    "name": "Mozi",
+    "count": 223
+   },
+   {
+    "name": "DEVPOPPER",
+    "count": 206
+   },
+   {
+    "name": "TxDataHiding",
+    "count": 206
+   },
+   {
+    "name": "elf",
+    "count": 88
    }
   ]
  },
@@ -180,6 +180,11 @@
  "ports_date": "2026-12-11",
  "diary": [
   {
+   "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
+   "url": "https://isc.sans.edu/diary/rss/33616",
+   "date": "2026-12-11T18:57:58+00:00"
+  },
+  {
    "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
    "url": "https://isc.sans.edu/diary/rss/33604",
    "date": "2026-12-11T12:37:07+00:00"
@@ -203,97 +208,141 @@
    "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
    "url": "https://isc.sans.edu/diary/rss/33600",
    "date": "2026-12-10T20:25:34+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Thursday, December 10th, 2026 https://isc.sans.edu/podcastdetail/10212, (Thu, Dec 10th)",
-   "url": "https://isc.sans.edu/diary/rss/33598",
-   "date": "2026-12-10T10:35:11+00:00"
   }
  ],
  "pulses": [
   {
-   "name": "Hackers Deploy New Nvalt RMM Tool and PureHVNC RAT Through Phishing Emails",
-   "summary": "A phishing campaign observed in October and November 2026 distributed Nvalt, a newly identified Python-based remote monitoring and management tool, which subsequently deployed PureHVNC, a commercial remote access…",
-   "date": "2026-12-11T09:28:52+00:00",
+   "name": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
+   "summary": "In July 2026, coordinated cyberattacks compromised multiple water and wastewater facilities across at least 12 U.S. states using TURNTAG, the tenth known ICS-specific malware. The campaign occurred in two waves…",
+   "date": "2026-12-11T21:18:09+00:00",
+   "author": "AlienVault",
+   "adversary": "The American Reckoning",
+   "malware": [
+    "TURNTAG"
+   ],
+   "countries": [
+    "United States of America",
+    "Australia",
+    "Canada",
+    "France",
+    "Germany",
+    "Italy"
+   ],
+   "industries": [
+    "Energy",
+    "Government",
+    "Water",
+    "Manufacturing"
+   ],
+   "tags": [
+    "rockwell automation",
+    "ai-assisted attack",
+    "industrial control",
+    "plc",
+    "turntag",
+    "water systems"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1c6891e5e310d01fb84fa3"
+  },
+  {
+   "name": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard's.NET arsenal",
+   "summary": "Russian state actor Secret Blizzard employs sophisticated custom.NET-based espionage frameworks featuring modular architectures, layered communications, and custom obfuscation for persistent intelligence collection…",
+   "date": "2026-12-11T21:18:08+00:00",
+   "author": "AlienVault",
+   "adversary": "Turla",
+   "malware": [
+    "ShadowWraith",
+    "FrostyStash",
+    "FrostyMorph",
+    "Kazuar - S0265"
+   ],
+   "countries": [
+    "Ukraine"
+   ],
+   "industries": [
+    "Government",
+    "Defense"
+   ],
+   "tags": [
+    "storm-2453",
+    "secret blizzard",
+    "frostystash",
+    "espionage",
+    "ukraine targeting",
+    "shadowwraith"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1c68907e87a6dea9872816"
+  },
+  {
+   "name": "NemesIIS Exploitation (CVE-2026-142748)",
+   "summary": "In early December 2026, multiple threat actors exploited CVE-2026-142748, a critical remote code execution vulnerability in Microsoft IIS and ASP.NET Framework. Since December 9, hundreds of successful exploits occurred…",
+   "date": "2026-12-11T14:12:51+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "Nvalt",
-    "PureHVNC",
-    "Donut"
+    "Cobalt Strike - S0154",
+    "XMRig",
+    "AntSword",
+    "WolF",
+    "FleetAgent V8",
+    "EtherSnake"
    ],
    "countries": [],
    "industries": [
     "Manufacturing",
-    "Retail",
-    "NGO"
+    "Government",
+    "Healthcare",
+    "Technology"
    ],
    "tags": [
-    "python-based",
-    "donut",
-    "cryptocurrency theft",
-    "plugin-based architecture",
-    "rmm tool",
-    "phishing campaign"
+    "ethersnake",
+    "cobalt strike",
+    "nemesiis",
+    "iis exploitation",
+    "xmrig",
+    "fleetagent v8"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1bc2544625f42baa71d02d"
+   "url": "https://otx.alienvault.com/pulse/6b1c04e30ea591c981b0bd5b"
   },
   {
-   "name": "PhantomPulse Malware Gains Stealthy PowerShell Execution to Evade Security Monitoring",
-   "summary": "An updated version of PhantomPulse, a Windows remote access trojan, now executes PowerShell commands within its own process without launching powershell.exe, making detection more difficult for security systems. The…",
-   "date": "2026-12-11T09:28:30+00:00",
+   "name": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
+   "summary": "Threat actors exploited hype around GTA VI by distributing malware through GitHub repositories disguised as game emulators. The campaign used a fake PlayStation 5 emulator setup that employed DLL sideloading with a…",
+   "date": "2026-12-11T12:46:52+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "infostealer",
+    "gaming lure",
+    "credential theft",
+    "blockchain c2",
+    "dll sideloading",
+    "scheduled tasks"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1bf0bc5a758f18f7be71fe"
+  },
+  {
+   "name": "GTA VI Malware: Two Lures, One Backdoor",
+   "summary": "Threat actors are exploiting hype around GTA VI by distributing malware through fake GitHub repositories. Two repositories advertised fraudulent downloads: a KytyPS5 emulator and a password-protected PC installer. Both…",
+   "date": "2026-12-11T12:46:51+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "PhantomPulse"
+    "RedHive Stealer"
    ],
    "countries": [],
-   "industries": [
-    "Finance"
-   ],
+   "industries": [],
    "tags": [
-    "blockchain c2",
-    "powershell",
-    "obsidian",
-    "linkedin social engineering",
-    "in-memory execution",
-    "rat"
+    "gta vi lure",
+    "modular backdoor",
+    "github distribution",
+    "defender evasion",
+    "uac bypass",
+    "rust crypter"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1bc23e96de3ad2f4468f35"
-  },
-  {
-   "name": "CyberSuperMan's Intrusion: How an AI Agent Targeted Micro-Lending Platforms",
-   "summary": "In early November 2026, a financially motivated operator leveraged autonomous AI penetration-testing frameworks ARTEX and CyberStrikeAI to compromise a South American non-bank financial institution. The attack chain…",
-   "date": "2026-12-11T08:23:56+00:00",
-   "author": "AlienVault",
-   "adversary": "CyberSuperMan",
-   "malware": [
-    "Chisel",
-    "GodPotato",
-    "Kerbrute",
-    "Coercer",
-    "Impacket"
-   ],
-   "countries": [
-    "Argentina",
-    "Bangladesh",
-    "Brazil",
-    "British Indian Ocean Territory",
-    "Chile",
-    "Colombia"
-   ],
-   "industries": [
-    "Finance"
-   ],
-   "tags": [
-    "cyberstrikeai",
-    "active-directory",
-    "micro-lending",
-    "autonomous-ai-agent",
-    "template-injection",
-    "impacket"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1bb31c337236a34426a3da"
+   "url": "https://otx.alienvault.com/pulse/6b1bf0bb08a1402b362762eb"
   },
   {
    "name": "NemesIIS: How the campaign evolved",
@@ -426,49 +475,6 @@
    "url": "https://otx.alienvault.com/pulse/6b1b6803e908beb5a2743f25"
   },
   {
-   "name": "FACEIT-themed malware distribution campaign",
-   "summary": "A sophisticated credential theft operation targets Counter-Strike players using FACEIT-themed lures distributed through Twitch, Discord, Yandex, and typosquatted domains. The attackers employ multiple infection vectors…",
-   "date": "2026-12-10T22:46:31+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "BerserkGuard",
-    "ShelbyStream"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "counter-strike",
-    "twitch",
-    "credential theft",
-    "shelbystream",
-    "faceit",
-    "clickfix"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1b2bc77a871dd7f13fa083"
-  },
-  {
-   "name": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild",
-   "summary": "Following widespread exploitation of NemesIIS (CVE-2026-142748), analysis of approximately 19,000 alerts from 630 IIS servers revealed around 280 exhibiting exploitation or post-exploitation activity. Attackers…",
-   "date": "2026-12-10T22:41:57+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "NetExec"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "asp.net machine key",
-    "cve-2026-142748",
-    "credential theft",
-    "iis exploitation",
-    "nemesiis",
-    "netexec"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1b2ab55f3c97cf7643d156"
-  },
-  {
    "name": "Walletlink: a malicious browser extension adapted for Fraud Operations",
    "summary": "A sophisticated fraud kit named WalletLink has been identified targeting banking institutions across Europe, specifically in Italy and Germany. The kit operates through a malicious Chrome browser extension that employs…",
    "date": "2026-12-10T22:39:45+00:00",
@@ -524,10 +530,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-11T16:45:26+00:00",
-  "sans": "2026-12-11T16:45:26+00:00",
-  "otx": "2026-12-11T16:45:26+00:00",
-  "urlhaus": "2026-12-11T16:45:26+00:00"
+  "threatfox": "2026-12-12T08:31:43+00:00",
+  "sans": "2026-12-12T08:31:43+00:00",
+  "otx": "2026-12-12T08:31:43+00:00",
+  "urlhaus": "2026-12-12T08:31:43+00:00"
  },
- "generated_at": "2026-12-11T16:45:26+00:00"
+ "generated_at": "2026-12-12T08:31:43+00:00"
 }

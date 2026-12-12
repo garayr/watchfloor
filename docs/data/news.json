@@ -4,6 +4,14 @@
    "group": "Arrests, courts and policy",
    "items": [
     {
+     "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+     "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July…",
+     "source": "BleepingComputer",
+     "date": "2026-12-11T17:09:20+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+     "group": "Arrests, courts and policy"
+    },
+    {
      "title": "Authorities Dismantle Chaos Ransomware Infrastructure",
      "summary": "Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine. The post Authorities Dismantle Chaos Ransomware Infrastructure appeared first on SecurityWeek.",
      "source": "SecurityWeek",
@@ -16,6 +24,14 @@
   {
    "group": "Breaches and ransomware",
    "items": [
+    {
+     "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+     "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-11T20:16:48+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+     "group": "Breaches and ransomware"
+    },
     {
      "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
      "summary": "Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware. The post In Other News: Cyber…",
@@ -87,36 +103,39 @@
      "date": "2026-12-10T23:15:51+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "ShinyHunters FBI breach exposed sensitive data of at least 100,000 people",
-     "summary": "The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals…",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T19:39:59+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-     "summary": "Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade automated security detection. Wazuh explains how proactive threat hunting can uncover compromised AWS access keys…",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T17:28:06+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Nestlé confirms cyberattack impacting customer, partner data",
-     "summary": "Nestlé has confirmed that attackers breached its systems and accessed information belonging to employees, consumers, and business partners. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T14:04:41+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Unpatched critical orjson Python library flaws allow code execution",
+     "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…",
+     "source": "BleepingComputer",
+     "date": "2026-12-11T17:48:35+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "FL Studio tells users 'please update' to fix code execution flaw",
+     "summary": "Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1. Opening a crafted.flp project file can run code on a…",
+     "source": "BleepingComputer",
+     "date": "2026-12-11T17:30:58+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+     "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2)…",
+     "source": "The Hacker News",
+     "date": "2026-12-11T16:41:37+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-140097"
+     ]
+    },
     {
      "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
      "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705…",
@@ -229,35 +248,12 @@
      "group": "Exploited right now"
     },
     {
-     "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-     "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T17:14:11+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-147577"
-     ]
-    },
-    {
      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel…",
      "source": "The Hacker News",
      "date": "2026-12-10T16:23:21+00:00",
      "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-     "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as…",
-     "source": "The Hacker News",
-     "date": "2026-12-10T14:00:57+00:00",
-     "url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-142748",
-      "https://www.ncsc.gov.uk/news/active-exploitation-of-vulnerability-affecting-microsoft-net-framework-aspnet"
-     ]
     }
    ]
   },
@@ -285,6 +281,22 @@
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+     "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-11T19:28:28+00:00",
+     "url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+     "group": "Other news"
+    },
+    {
+     "title": "Czech government shuts down IT systems to contain cyberattack",
+     "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-11T18:20:25+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+     "group": "Other news"
+    },
     {
      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
      "summary": "Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot. Learn why businesses need to treat mobile connectivity as…",
@@ -347,22 +359,6 @@
      "source": "The Hacker News",
      "date": "2026-12-11T06:35:13+00:00",
      "url": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-     "group": "Other news"
-    },
-    {
-     "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-     "summary": "ChatGPT is experiencing elevated errors on the web, with users reporting difficulties loading conversations, accessing Projects, GPTs, and other features. OpenAI has also confirmed problems affecting Codex Web. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T12:15:11+00:00",
-     "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-     "group": "Other news"
-    },
-    {
-     "title": "Microsoft fixes printing issues triggered by security updates",
-     "summary": "Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T10:52:26+00:00",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
      "group": "Other news"
     }
    ]

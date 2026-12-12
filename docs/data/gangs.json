@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T16:45:26+00:00",
+ "generated_at": "2026-12-12T08:31:43+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -7,8 +7,8 @@
    "description": "The Gentlemen is a RaaS group that emerged in July–August 2025, rapidly claiming over 320 victims across 17+ countries by offering affiliates a 90% revenue share, deploying a Go-based locker against Windows, Linux, NAS, and BSD systems; a compromised C2 server in 2026 revealed more than 1,570 linked victims.",
    "aliases": [],
    "first_seen": "2025-02-19",
-   "last_seen": "2026-12-04",
-   "victims_total": 1210,
+   "last_seen": "2026-12-11",
+   "victims_total": 1254,
    "cves": [
     {
      "id": "CVE-2025-32433",
@@ -130,14 +130,18 @@
     "countries": [
      {
       "name": "US",
-      "count": 270
+      "count": 285
      },
      {
       "name": "DE",
-      "count": 56
+      "count": 59
      },
      {
       "name": "BR",
+      "count": 51
+     },
+     {
+      "name": "TH",
       "count": 48
      },
      {
@@ -145,38 +149,34 @@
       "count": 47
      },
      {
-      "name": "TH",
-      "count": 46
-     },
-     {
       "name": "IT",
-      "count": 44
+      "count": 46
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 228
+      "count": 236
      },
      {
       "name": "Technology",
-      "count": 160
+      "count": 163
      },
      {
       "name": "Professional Services",
-      "count": 138
+      "count": 145
      },
      {
       "name": "Healthcare",
-      "count": 126
+      "count": 130
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 85
+      "count": 91
      },
      {
       "name": "Other",
-      "count": 70
+      "count": 74
      }
     ]
    },
@@ -227,11 +227,11 @@
     },
     {
      "month": "2026-12",
-     "count": 44
+     "count": 88
     }
    ],
-   "history_size": 1210,
-   "updated": "2026-12-05T04:07:16+00:00"
+   "history_size": 1254,
+   "updated": "2026-12-12T08:31:43+00:00"
   },
   "safepay": {
    "name": "safepay",
@@ -940,8 +940,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-04",
-   "victims_total": 378,
+   "last_seen": "2026-12-11",
+   "victims_total": 402,
    "cves": [],
    "tools": [],
    "techniques": [
@@ -961,15 +961,15 @@
     "countries": [
      {
       "name": "US",
-      "count": 167
+      "count": 178
      },
      {
       "name": "GB",
-      "count": 53
+      "count": 67
      },
      {
       "name": "CA",
-      "count": 35
+      "count": 39
      },
      {
       "name": "KR",
@@ -987,27 +987,27 @@
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "count": 48
+      "count": 90
+     },
+     {
+      "name": "Financial Services",
+      "count": 40
      },
      {
       "name": "Healthcare",
-      "count": 42
+      "count": 40
+     },
+     {
+      "name": "Technology",
+      "count": 39
      },
      {
       "name": "Transportation",
       "count": 39
      },
      {
-      "name": "Financial Services",
-      "count": 35
-     },
-     {
-      "name": "Technology",
-      "count": 35
-     },
-     {
       "name": "Manufacturing",
-      "count": 21
+      "count": 25
      }
     ]
    },
@@ -1050,19 +1050,19 @@
     },
     {
      "month": "2026-10",
-     "count": 103
+     "count": 96
     },
     {
      "month": "2026-11",
-     "count": 143
+     "count": 138
     },
     {
      "month": "2026-12",
-     "count": 114
+     "count": 150
     }
    ],
-   "history_size": 378,
-   "updated": "2026-12-04T22:58:27+00:00"
+   "history_size": 402,
+   "updated": "2026-12-12T08:31:43+00:00"
   },
   "play": {
    "name": "play",
@@ -4317,8 +4317,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-08-20",
-   "last_seen": "2026-11-27",
-   "victims_total": 18,
+   "last_seen": "2026-12-11",
+   "victims_total": 29,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -4327,45 +4327,49 @@
     "countries": [
      {
       "name": "US",
-      "count": 11
+      "count": 15
      },
      {
       "name": "GB",
+      "count": 2
+     },
+     {
+      "name": "CA",
+      "count": 1
+     },
+     {
+      "name": "IE",
       "count": 1
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 6
+      "count": 7
      },
      {
       "name": "Professional Services",
-      "count": 3
+      "count": 6
+     },
+     {
+      "name": "Technology",
+      "count": 4
      },
      {
       "name": "Agriculture and Food Production",
-      "count": 2
+      "count": 3
+     },
+     {
+      "name": "Other",
+      "count": 3
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 2
-     },
-     {
-      "name": "Financial Services",
-      "count": 1
-     },
-     {
-      "name": "Healthcare",
-      "count": 1
+      "count": 3
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -4408,11 +4412,15 @@
     },
     {
      "month": "2026-11",
-     "count": 2
+     "count": 7
+    },
+    {
+     "month": "2026-12",
+     "count": 6
     }
    ],
-   "history_size": 18,
-   "updated": "2026-11-27T14:06:02+00:00"
+   "history_size": 29,
+   "updated": "2026-12-12T08:31:43+00:00"
   },
   "spacebears": {
    "name": "spacebears",
