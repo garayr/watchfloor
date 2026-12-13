@@ -25,6 +25,22 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "EVE Online data breach exposes players' real-world identities",
+     "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-12T17:50:56+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+     "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted…",
+     "source": "The Hacker News",
+     "date": "2026-12-12T10:53:27+00:00",
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
      "source": "BleepingComputer",
@@ -73,14 +89,6 @@
      "group": "Breaches and ransomware"
     },
     {
-     "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-     "summary": "The information of White House personnel, federal judges and congressional staff was compromised. The post Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says appeared…",
-     "source": "SecurityWeek",
-     "date": "2026-12-11T08:15:39+00:00",
-     "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-     "group": "Breaches and ransomware"
-    },
-    {
      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
      "summary": "The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published…",
      "source": "The Hacker News",
@@ -109,6 +117,25 @@
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+     "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger…",
+     "source": "The Hacker News",
+     "date": "2026-12-12T11:48:35+00:00",
+     "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+     "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one…",
+     "source": "The Hacker News",
+     "date": "2026-12-12T10:10:06+00:00",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-142748"
+     ]
+    },
     {
      "title": "Unpatched critical orjson Python library flaws allow code execution",
      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute…",
@@ -199,25 +226,6 @@
      ]
     },
     {
-     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-     "summary": "Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T22:37:40+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-0342"
-     ]
-    },
-    {
-     "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-     "summary": "Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T20:18:19+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-     "group": "Exploited right now"
-    },
-    {
      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a…",
      "source": "The Hacker News",
@@ -227,33 +235,6 @@
      "alerts": [
       "CVE-2026-147577"
      ]
-    },
-    {
-     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-     "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been…",
-     "source": "The Hacker News",
-     "date": "2026-12-10T18:18:28+00:00",
-     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-0342"
-     ]
-    },
-    {
-     "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
-     "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today…",
-     "source": "The Hacker News",
-     "date": "2026-12-10T17:43:18+00:00",
-     "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace",
-     "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel…",
-     "source": "The Hacker News",
-     "date": "2026-12-10T16:23:21+00:00",
-     "url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-     "group": "Exploited right now"
     }
    ]
   },
@@ -261,19 +242,11 @@
    "group": "Malware and campaigns",
    "items": [
     {
-     "title": "New TurnTag ICS malware changed settings in attacks on water utilities",
-     "summary": "A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S. water sector, where it manipulates values in Rockwell Automation CompactLogix and ControlLogix controllers. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T21:38:10+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
-     "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up…",
+     "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+     "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft…",
      "source": "The Hacker News",
-     "date": "2026-12-10T18:07:02+00:00",
-     "url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+     "date": "2026-12-12T09:44:28+00:00",
+     "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
      "group": "Malware and campaigns"
     }
    ]
@@ -281,6 +254,30 @@
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+     "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow…",
+     "source": "BleepingComputer",
+     "date": "2026-12-12T15:16:54+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+     "group": "Other news"
+    },
+    {
+     "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+     "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why…",
+     "source": "BleepingComputer",
+     "date": "2026-12-12T14:10:19+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+     "group": "Other news"
+    },
+    {
+     "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+     "summary": "The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year. The post AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million appeared first on SecurityWeek.",
+     "source": "SecurityWeek",
+     "date": "2026-12-12T10:06:50+00:00",
+     "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+     "group": "Other news"
+    },
     {
      "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
      "summary": "Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices. [...]",

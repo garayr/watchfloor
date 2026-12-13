@@ -17,7 +17,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
    "kev": true,
-   "epss": 0.0233,
+   "epss": 0.0462,
    "cvss": 9.1,
    "sev": "critical",
    "news": [
@@ -80,6 +80,35 @@
    ]
   },
   {
+   "id": "CVE-2026-105519",
+   "date": "2026-12-10",
+   "src": "CISA",
+   "vendor": "Microsoft Windows",
+   "vendor_name": "Microsoft",
+   "product": "Windows",
+   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "detail": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-13",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
+   "kev": true,
+   "epss": 0.5547,
+   "cvss": 8.1,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+     "source": "The Hacker News",
+     "date": "2026-12-11T05:03:54+00:00"
+    }
+   ]
+  },
+  {
    "id": "CVE-2026-0342",
    "date": "2026-12-10",
    "src": "CISA",
@@ -105,47 +134,6 @@
      "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
      "source": "SecurityWeek",
      "date": "2026-12-11T10:42:05+00:00"
-    },
-    {
-     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-10T22:37:40+00:00"
-    },
-    {
-     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-     "source": "The Hacker News",
-     "date": "2026-12-10T18:18:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "CVE-2026-105519",
-   "date": "2026-12-10",
-   "src": "CISA",
-   "vendor": "Microsoft Windows",
-   "vendor_name": "Microsoft",
-   "product": "Windows",
-   "title": "Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
-   "detail": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-12-13",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-105519"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
-   "kev": true,
-   "epss": 0.0948,
-   "cvss": 8.1,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-     "source": "The Hacker News",
-     "date": "2026-12-11T05:03:54+00:00"
     }
    ]
   },
@@ -168,7 +156,15 @@
    "kev": true,
    "epss": 0.9999,
    "cvss": 9.8,
-   "sev": "critical"
+   "sev": "critical",
+   "news": [
+    {
+     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+     "source": "The Hacker News",
+     "date": "2026-12-12T10:10:06+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2026-145717",
@@ -229,7 +225,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52910",
    "kev": true,
-   "epss": 0.0036,
+   "epss": 0.0066,
    "cvss": 7.8,
    "sev": "high"
   },
@@ -864,7 +860,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123890",
    "kev": true,
-   "epss": 0.0493,
+   "epss": 0.1379,
    "cvss": 9.8,
    "sev": "critical"
   },

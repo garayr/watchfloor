@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2018,
-  "c2_servers": 1240,
+  "total_iocs": 1828,
+  "c2_servers": 886,
   "families": [
    {
-    "name": "Cobalt Strike",
-    "iocs": 169,
-    "c2": 169,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
-    "name": "Unknown Loader",
-    "iocs": 153,
-    "c2": 3,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
     "name": "AMOS",
-    "iocs": 109,
-    "c2": 4,
+    "iocs": 141,
+    "c2": 7,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
-    "name": "VShell",
-    "iocs": 72,
-    "c2": 70,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+    "name": "Mirai",
+    "iocs": 50,
+    "c2": 11,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 40,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "Potassium",
-    "iocs": 50,
-    "c2": 50,
+    "iocs": 33,
+    "c2": 33,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.potassium"
    },
    {
-    "name": "ClearFake",
-    "iocs": 47,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
-   },
-   {
     "name": "Sliver",
-    "iocs": 41,
-    "c2": 32,
+    "iocs": 33,
+    "c2": 25,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver"
    },
    {
+    "name": "StrelaStealer",
+    "iocs": 32,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
+   },
+   {
+    "name": "VShell",
+    "iocs": 30,
+    "c2": 29,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+   },
+   {
+    "name": "Unknown Loader",
+    "iocs": 29,
+    "c2": 1,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
     "name": "Remcos",
-    "iocs": 33,
-    "c2": 33,
+    "iocs": 28,
+    "c2": 28,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    },
    {
-    "name": "Unknown RAT",
-    "iocs": 28,
-    "c2": 12,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
-   },
-   {
-    "name": "Vidar",
+    "name": "ClearFake",
     "iocs": 27,
-    "c2": 27,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 850,
+  "online": 757,
   "top_tags": [
    {
     "name": "github",
-    "count": 501
+    "count": 426
    },
    {
     "name": "js",
-    "count": 500
+    "count": 426
    },
    {
     "name": "VSCode",
-    "count": 496
+    "count": 421
    },
    {
     "name": "DEVBOX",
-    "count": 290
+    "count": 241
    },
    {
     "name": "Mozi",
-    "count": 223
+    "count": 216
    },
    {
     "name": "DEVPOPPER",
-    "count": 206
+    "count": 180
    },
    {
     "name": "TxDataHiding",
-    "count": 206
+    "count": 180
    },
    {
     "name": "elf",
-    "count": 88
+    "count": 127
    }
   ]
  },
@@ -345,55 +345,6 @@
    "url": "https://otx.alienvault.com/pulse/6b1bf0bb08a1402b362762eb"
   },
   {
-   "name": "NemesIIS: How the campaign evolved",
-   "summary": "Following Microsoft's December 8, 2026 disclosure and patch for CVE-2026-142748, exploitation of NemesIIS rapidly progressed from automated execution checks to comprehensive server compromise attempts. Threat actors…",
-   "date": "2026-12-11T08:21:57+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "TDGate",
-    "XMRig",
-    "Cobalt Strike - S0154",
-    "NukeRAT",
-    "Mallox"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "nukerat",
-    "mallox",
-    "persistence mechanisms",
-    "web shells",
-    "nemesiis",
-    "credential harvesting"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1bb2a52a3d7fae21123ac5"
-  },
-  {
-   "name": "NemesIIS, 48 hours in: Who is exploiting CVE-2026-142748 and what do they want?",
-   "summary": "CVE-2026-142748, known as NemesIIS, allows unauthenticated code execution on Windows servers hosting classic ASP.NET applications under IIS. Within 48 hours of Microsoft's December 8, 2026 security update, at least…",
-   "date": "2026-12-11T03:38:17+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Cobalt Strike - S0154",
-    "XMRig",
-    "GodPotato",
-    "FinalNimAgent"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "godpotato",
-    "cryptomining",
-    "asp.net",
-    "nemesiis",
-    "machine key theft",
-    "winwatchdog"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1b7029747917a3405e1fd7"
-  },
-  {
    "name": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
    "summary": "Between July 2025 and July 2026, investigators analyzed intrusions by PLUME CASTLE, a suspected PRC-nexus cyber espionage cluster targeting telecommunications, aerospace, and organizations in North America and Europe…",
    "date": "2026-12-11T03:38:16+00:00",
@@ -475,32 +426,6 @@
    "url": "https://otx.alienvault.com/pulse/6b1b6803e908beb5a2743f25"
   },
   {
-   "name": "Walletlink: a malicious browser extension adapted for Fraud Operations",
-   "summary": "A sophisticated fraud kit named WalletLink has been identified targeting banking institutions across Europe, specifically in Italy and Germany. The kit operates through a malicious Chrome browser extension that employs…",
-   "date": "2026-12-10T22:39:45+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "WalletLink"
-   ],
-   "countries": [
-    "Germany",
-    "Italy"
-   ],
-   "industries": [
-    "Finance"
-   ],
-   "tags": [
-    "ats engine",
-    "chrome extension",
-    "clickfix",
-    "web-inject",
-    "walletlink",
-    "banking fraud"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1b2a31345ff8838ff16817"
-  },
-  {
    "name": "Malicious Customer Complaints Deliver a New RMM Tool and PureHVNC RAT",
    "summary": "An opportunistic phishing campaign active in October and November 2026 targeted organizations across 46 countries and multiple sectors through fraudulent customer complaint emails. The campaign distributes PDF…",
    "date": "2026-12-10T18:30:43+00:00",
@@ -527,13 +452,82 @@
     "donut"
    ],
    "url": "https://otx.alienvault.com/pulse/6b1aefd3df17af99b797e6b9"
+  },
+  {
+   "name": "Trusted Until the Last Click: The Live Proxy Behind a Fake AI Invite",
+   "summary": "Beginning in mid-October 2024, a sophisticated phishing campaign leveraged DNS-over-HTTPS to identify targets' email providers and route them to adversary-in-the-middle proxies. The operation used fake Anthropic AI…",
+   "date": "2026-12-10T18:30:43+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Finance",
+    "Semiconductor",
+    "Telecommunications",
+    "Technology",
+    "Biotechnology",
+    "Retail"
+   ],
+   "tags": [
+    "session-hijacking",
+    "credential-theft",
+    "dns-over-https",
+    "adversary-in-the-middle",
+    "phishing",
+    "mfa-bypass"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1aefd3bb6e33564614978e"
+  },
+  {
+   "name": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
+   "summary": "PHANTOMPULSE operators have updated their malware following public disclosure of weaknesses. The revised implant uses an enhanced blockchain-based command-and-control resolver that derives decryption keys from both an…",
+   "date": "2026-12-10T18:23:46+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "PHANTOMPULSE",
+    "PSBridge"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "powershell persistence",
+    "cryptocurrency wallet",
+    "ethereum",
+    "loader",
+    "phantompulse",
+    "blockchain c2"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1aee327fa642f44081581b"
+  },
+  {
+   "name": "Overview of the Microsoft IIS ASP.NET vulnerability (CVE-2026-142748)",
+   "summary": "A critical remote code execution vulnerability dubbed NemesIIS affects Microsoft IIS versions 8.0, 8.5, and 10.0 with ASP.NET enabled on Windows Server systems. The flaw allows unauthenticated attackers to execute…",
+   "date": "2026-12-10T18:23:45+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "XMRig"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "server exploitation",
+    "cve-2026-142748",
+    "cryptocurrency mining",
+    "nemesiis",
+    "xmrig",
+    "windows server"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1aee31e12cde4809f4909d"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-12T08:31:43+00:00",
-  "sans": "2026-12-12T08:31:43+00:00",
-  "otx": "2026-12-12T08:31:43+00:00",
-  "urlhaus": "2026-12-12T08:31:43+00:00"
+  "threatfox": "2026-12-13T00:32:11+00:00",
+  "sans": "2026-12-13T00:32:11+00:00",
+  "otx": "2026-12-13T00:32:11+00:00",
+  "urlhaus": "2026-12-13T00:32:11+00:00"
  },
- "generated_at": "2026-12-12T08:31:43+00:00"
+ "generated_at": "2026-12-13T00:32:11+00:00"
 }

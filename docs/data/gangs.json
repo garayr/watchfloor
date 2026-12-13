@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T08:31:43+00:00",
+ "generated_at": "2026-12-13T00:32:11+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -3953,8 +3953,8 @@
    "description": "Dark Project is a newly emerged ransomware leak operation active as of August 2026. The group utilizes a double extortion model (stealing sensitive data before encrypting local systems and threatening to leak it on their dark web portal).",
    "aliases": [],
    "first_seen": "2026-06-08",
-   "last_seen": "2026-11-20",
-   "victims_total": 44,
+   "last_seen": "2026-12-11",
+   "victims_total": 53,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -3963,7 +3963,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 33
+      "count": 40
      },
      {
       "name": "CA",
@@ -3971,7 +3971,7 @@
      },
      {
       "name": "GB",
-      "count": 2
+      "count": 3
      },
      {
       "name": "AE",
@@ -3989,11 +3989,11 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 14
+      "count": 15
      },
      {
       "name": "Healthcare",
-      "count": 8
+      "count": 10
      },
      {
       "name": "Professional Services",
@@ -4001,23 +4001,19 @@
      },
      {
       "name": "Retail & E-Commerce",
+      "count": 4
+     },
+     {
+      "name": "Education",
       "count": 3
      },
      {
-      "name": "Transportation",
+      "name": "Other",
       "count": 3
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "count": 2
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -4060,11 +4056,15 @@
     },
     {
      "month": "2026-11",
-     "count": 8
+     "count": 12
+    },
+    {
+     "month": "2026-12",
+     "count": 5
     }
    ],
-   "history_size": 44,
-   "updated": "2026-11-21T01:45:10+00:00"
+   "history_size": 53,
+   "updated": "2026-12-13T00:32:11+00:00"
   },
   "Orova": {
    "name": "Orova",
@@ -8398,6 +8398,226 @@
    ],
    "history_size": 10,
    "updated": "2026-12-11T01:19:23+00:00"
+  },
+  "Shard": {
+   "name": "Shard",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-12",
+   "victims_total": 10,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "US",
+      "count": 8
+     },
+     {
+      "name": "CA",
+      "count": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Government & Defense",
+      "count": 2
+     },
+     {
+      "name": "Manufacturing",
+      "count": 2
+     },
+     {
+      "name": "Professional Services",
+      "count": 2
+     },
+     {
+      "name": "Education",
+      "count": 1
+     },
+     {
+      "name": "Healthcare",
+      "count": 1
+     },
+     {
+      "name": "Technology",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 10
+    }
+   ],
+   "history_size": 10,
+   "updated": "2026-12-13T00:32:11+00:00"
+  },
+  "bravox": {
+   "name": "bravox",
+   "description": "BravoX is a selective ransomware-as-a-service operation that surfaced publicly in January 2026 after advertising on the RAMP underground forum, targeting primarily US-based organizations in healthcare and retail while applying strict affiliate vetting requirements including proof of access or a financial deposit.",
+   "aliases": [],
+   "first_seen": "2025-05-15",
+   "last_seen": "2026-12-12",
+   "victims_total": 42,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "US",
+      "count": 13
+     },
+     {
+      "name": "CH",
+      "count": 7
+     },
+     {
+      "name": "FR",
+      "count": 5
+     },
+     {
+      "name": "DE",
+      "count": 4
+     },
+     {
+      "name": "CA",
+      "count": 3
+     },
+     {
+      "name": "BR",
+      "count": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "count": 5
+     },
+     {
+      "name": "Manufacturing",
+      "count": 5
+     },
+     {
+      "name": "Other",
+      "count": 5
+     },
+     {
+      "name": "Technology",
+      "count": 5
+     },
+     {
+      "name": "Financial Services",
+      "count": 4
+     },
+     {
+      "name": "Professional Services",
+      "count": 4
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 7
+    },
+    {
+     "month": "2026-03",
+     "count": 2
+    },
+    {
+     "month": "2026-04",
+     "count": 2
+    },
+    {
+     "month": "2026-05",
+     "count": 6
+    },
+    {
+     "month": "2026-06",
+     "count": 3
+    },
+    {
+     "month": "2026-07",
+     "count": 2
+    },
+    {
+     "month": "2026-08",
+     "count": 5
+    },
+    {
+     "month": "2026-09",
+     "count": 2
+    },
+    {
+     "month": "2026-10",
+     "count": 5
+    },
+    {
+     "month": "2026-11",
+     "count": 4
+    },
+    {
+     "month": "2026-12",
+     "count": 4
+    }
+   ],
+   "history_size": 42,
+   "updated": "2026-12-13T00:32:11+00:00"
   }
  }
 }
