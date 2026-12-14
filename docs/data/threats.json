@@ -2,183 +2,188 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2145,
-  "c2_servers": 843,
+  "total_iocs": 2608,
+  "c2_servers": 1213,
   "families": [
    {
-    "name": "AMOS",
-    "iocs": 95,
-    "c2": 1,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+    "name": "ZStealer",
+    "iocs": 228,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 127,
+    "c2": 121,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "Mirai",
-    "iocs": 67,
-    "c2": 10,
+    "iocs": 72,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "Mozi",
-    "iocs": 48,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
-    "name": "StrelaStealer",
-    "iocs": 44,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
-   },
-   {
-    "name": "VShell",
-    "iocs": 31,
-    "c2": 31,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+    "name": "AMOS",
+    "iocs": 59,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
     "name": "ClearFake",
-    "iocs": 30,
+    "iocs": 35,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Sliver",
-    "iocs": 27,
-    "c2": 19,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver"
-   },
-   {
-    "name": "Vidar",
-    "iocs": 26,
-    "c2": 26,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+    "name": "Mozi",
+    "iocs": 31,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "Cobalt Strike",
-    "iocs": 25,
-    "c2": 25,
+    "iocs": 24,
+    "c2": 21,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
-    "name": "Unknown Loader",
-    "iocs": 25,
-    "c2": 12,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+    "name": "StrelaStealer",
+    "iocs": 22,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
+   },
+   {
+    "name": "Remcos",
+    "iocs": 21,
+    "c2": 21,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+   },
+   {
+    "name": "PureRAT",
+    "iocs": 20,
+    "c2": 8,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 998,
+  "online": 977,
   "top_tags": [
    {
     "name": "github",
-    "count": 942
-   },
-   {
-    "name": "DEVPOPPER",
     "count": 920
    },
    {
-    "name": "TxDataHiding",
-    "count": 906
+    "name": "DEVPOPPER",
+    "count": 916
    },
    {
     "name": "js",
-    "count": 651
+    "count": 682
    },
    {
-    "name": "py",
-    "count": 269
-   },
-   {
-    "name": "Mozi",
-    "count": 51
+    "name": "TxDataHiding",
+    "count": 671
    },
    {
     "name": "VSCode",
-    "count": 14
+    "count": 245
    },
    {
-    "name": "zip",
-    "count": 14
+    "name": "py",
+    "count": 234
+   },
+   {
+    "name": "Mozi",
+    "count": 53
+   },
+   {
+    "name": "elf",
+    "count": 18
    }
   ]
  },
  "ports": [
   {
-   "port": 22,
-   "service": "SSH",
-   "records": 281542,
-   "targets": 284,
-   "sources": 8915
-  },
-  {
    "port": 23,
    "service": "Telnet",
-   "records": 213219,
-   "targets": 271,
-   "sources": 6479
+   "records": 695463,
+   "targets": 281,
+   "sources": 8522
   },
   {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 168628,
-   "targets": 272,
-   "sources": 4099
+   "port": 22,
+   "service": "SSH",
+   "records": 335876,
+   "targets": 295,
+   "sources": 10893
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 164164,
-   "targets": 268,
-   "sources": 7675
+   "records": 256458,
+   "targets": 265,
+   "sources": 10114
   },
   {
-   "port": 443,
-   "service": "Web (HTTPS)",
-   "records": 144873,
-   "targets": 269,
-   "sources": 5835
-  },
-  {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 143300,
-   "targets": 272,
-   "sources": 2669
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 233721,
+   "targets": 276,
+   "sources": 4702
   },
   {
    "port": 2222,
    "service": null,
-   "records": 142937,
-   "targets": 267,
-   "sources": 3340
+   "records": 178635,
+   "targets": 275,
+   "sources": 6359
+  },
+  {
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 172109,
+   "targets": 281,
+   "sources": 3301
   },
   {
    "port": 9000,
    "service": null,
-   "records": 129670,
-   "targets": 260,
-   "sources": 2136
+   "records": 162104,
+   "targets": 261,
+   "sources": 2639
+  },
+  {
+   "port": 443,
+   "service": "Web (HTTPS)",
+   "records": 159955,
+   "targets": 341,
+   "sources": 5725
   },
   {
    "port": 7547,
    "service": "Router management (TR-069)",
-   "records": 97889,
-   "targets": 225,
-   "sources": 1573
+   "records": 116767,
+   "targets": 236,
+   "sources": 1904
   },
   {
-   "port": 51413,
-   "service": null,
-   "records": 83591,
-   "targets": 40,
-   "sources": 1596
+   "port": 5555,
+   "service": "Android debug (ADB)",
+   "records": 97278,
+   "targets": 261,
+   "sources": 1739
   }
  ],
- "ports_date": "2026-12-13",
+ "ports_date": "2026-12-14",
  "diary": [
+  {
+   "title": "Multiple Stages Phishing with Lure Stored in an HTML, (Mon, Dec 14th)",
+   "url": "https://isc.sans.edu/diary/rss/33622",
+   "date": "2026-12-14T06:30:32+00:00"
+  },
   {
    "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
    "url": "https://isc.sans.edu/diary/rss/33620",
@@ -203,186 +208,244 @@
    "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
    "url": "https://isc.sans.edu/diary/rss/33608",
    "date": "2026-12-11T12:00:14+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
-   "url": "https://isc.sans.edu/diary/rss/33606",
-   "date": "2026-12-11T02:00:03+00:00"
   }
  ],
  "pulses": [
   {
-   "name": "TURNTAG by the Numbers: Internet Scan Data Versus Attacker Logs",
-   "summary": "In July 2026, coordinated cyberattacks compromised multiple water and wastewater facilities across at least 12 U.S. states using TURNTAG, the tenth known ICS-specific malware. The campaign occurred in two waves…",
-   "date": "2026-12-11T21:18:09+00:00",
+   "name": "Gunra Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+   "summary": "Gunra is a financially-motivated ransomware group that emerged in June 2025, targeting organizations across multiple sectors globally. The group employs double extortion tactics by encrypting victim data and threatening…",
+   "date": "2026-12-14T08:20:14+00:00",
    "author": "AlienVault",
-   "adversary": "The American Reckoning",
+   "adversary": "gunra",
    "malware": [
-    "TURNTAG"
+    "Gunra"
    ],
    "countries": [
     "United States of America",
-    "Australia",
-    "Canada",
+    "Bahamas",
+    "Brazil",
     "France",
-    "Germany",
-    "Italy"
+    "Honduras",
+    "Hong Kong"
    ],
    "industries": [
+    "Healthcare",
+    "Hospitality",
+    "Manufacturing",
+    "Finance",
     "Energy",
-    "Government",
-    "Water",
-    "Manufacturing"
+    "Transportation"
    ],
    "tags": [
-    "rockwell automation",
-    "ai-assisted attack",
-    "industrial control",
-    "plc",
-    "turntag",
-    "water systems"
+    "encryption",
+    "persistence techniques",
+    "financial extortion",
+    "double extortion",
+    "gunra",
+    "ransomware"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1c6891e5e310d01fb84fa3"
+   "url": "https://otx.alienvault.com/pulse/6b1fa6beb959ea0b3f7ce168"
   },
   {
-   "name": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard's.NET arsenal",
-   "summary": "Russian state actor Secret Blizzard employs sophisticated custom.NET-based espionage frameworks featuring modular architectures, layered communications, and custom obfuscation for persistent intelligence collection…",
-   "date": "2026-12-11T21:18:08+00:00",
-   "author": "AlienVault",
-   "adversary": "Turla",
-   "malware": [
-    "ShadowWraith",
-    "FrostyStash",
-    "FrostyMorph",
-    "Kazuar - S0265"
-   ],
-   "countries": [
-    "Ukraine"
-   ],
-   "industries": [
-    "Government",
-    "Defense"
-   ],
-   "tags": [
-    "storm-2453",
-    "secret blizzard",
-    "frostystash",
-    "espionage",
-    "ukraine targeting",
-    "shadowwraith"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1c68907e87a6dea9872816"
-  },
-  {
-   "name": "NemesIIS Exploitation (CVE-2026-142748)",
-   "summary": "In early December 2026, multiple threat actors exploited CVE-2026-142748, a critical remote code execution vulnerability in Microsoft IIS and ASP.NET Framework. Since December 9, hundreds of successful exploits occurred…",
-   "date": "2026-12-11T14:12:51+00:00",
+   "name": "ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers",
+   "summary": "A Chinese-speaking threat actor utilized ARTEX, an AI-based Agentic Offensive Framework, to compromise 81 U.S. government servers in under 13 hours by exploiting the NemesIIS vulnerability. The campaign targeted seven…",
+   "date": "2026-12-14T05:05:40+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "Cobalt Strike - S0154",
-    "XMRig",
-    "AntSword",
-    "WolF",
-    "FleetAgent V8",
-    "EtherSnake"
+    "EfsPotato",
+    "PrintSpoofer"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "industries": [
+    "Government",
+    "Healthcare"
+   ],
+   "tags": [
+    "asp.net exploitation",
+    "printspoofer",
+    "cve-2026-142748",
+    "ai-driven attack",
+    "nemesiis",
+    "artex"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1f79247874227e6b57fae1"
+  },
+  {
+   "name": "Global NemesIIS Pandemic Infects 532 Servers in 56 Countries",
+   "summary": "A sophisticated cyber operation exploiting the NemesIIS vulnerability (CVE-2026-142748) has compromised 532 internet-facing IIS servers across 56 countries. The operator deployed fileless in-memory loaders and conducted…",
+   "date": "2026-12-13T08:07:59+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "ARTEX",
+    "chisel",
+    "gost"
+   ],
+   "countries": [
+    "United States of America",
+    "China",
+    "Iran, Islamic Republic of",
+    "Italy",
+    "Netherlands",
+    "United Kingdom of Great Britain and Northern Ireland"
+   ],
+   "industries": [
+    "Government",
+    "Defense",
+    "Healthcare",
+    "Finance",
+    "Technology",
+    "Pharmaceutical"
+   ],
+   "tags": [
+    "deepseek",
+    "fileless loader",
+    "artex",
+    "nemesiis",
+    "iis servers",
+    "artex ai framework"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1e525f39f24c5e197bb7e2"
+  },
+  {
+   "name": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
+   "summary": "Between July 2025 and July 2026, a suspected PRC-nexus cyber espionage cluster named PLUME CASTLE conducted technically disciplined intrusions targeting telecommunications, aerospace, and other organizations in North…",
+   "date": "2026-12-12T14:04:05+00:00",
+   "author": "AlienVault",
+   "adversary": "PLUME CASTLE",
+   "malware": [
+    "FLASHHILL",
+    "SMOKEHILL",
+    "COLDSTART",
+    "WINDHILL",
+    "PEATWIRE",
+    "FLOATWIRE"
    ],
    "countries": [],
    "industries": [
-    "Manufacturing",
-    "Government",
-    "Healthcare",
+    "Telecommunications",
+    "Aerospace"
+   ],
+   "tags": [
+    "prc-nexus",
+    "plume castle",
+    "aerospace",
+    "phasewire",
+    "windhill",
+    "bootkit"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1d5455ae880c6a15af58e1"
+  },
+  {
+   "name": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
+   "summary": "Version 0.18.1 of the zotero-mcp-server package on PyPI was compromised through developer account credential theft, delivering platform-specific malware to Windows and macOS users. The package, which connects AI…",
+   "date": "2026-12-12T08:16:23+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "rich-cf-2.exe",
+    "MyApp"
+   ],
+   "countries": [],
+   "industries": [
+    "Education",
     "Technology"
    ],
    "tags": [
-    "ethersnake",
-    "cobalt strike",
-    "nemesiis",
-    "iis exploitation",
-    "xmrig",
-    "fleetagent v8"
+    "dll-stomping",
+    "supply-chain-attack",
+    "browser-data-theft",
+    "rich-cf-2.exe",
+    "mcp-server",
+    "github-actions"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1c04e30ea591c981b0bd5b"
+   "url": "https://otx.alienvault.com/pulse/6b1d02d789bdf44fac5277fd"
   },
   {
-   "name": "GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loader",
-   "summary": "Threat actors exploited hype around GTA VI by distributing malware through GitHub repositories disguised as game emulators. The campaign used a fake PlayStation 5 emulator setup that employed DLL sideloading with a…",
-   "date": "2026-12-11T12:46:52+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "infostealer",
-    "gaming lure",
-    "credential theft",
-    "blockchain c2",
-    "dll sideloading",
-    "scheduled tasks"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1bf0bc5a758f18f7be71fe"
-  },
-  {
-   "name": "GTA VI Malware: Two Lures, One Backdoor",
-   "summary": "Threat actors are exploiting hype around GTA VI by distributing malware through fake GitHub repositories. Two repositories advertised fraudulent downloads: a KytyPS5 emulator and a password-protected PC installer. Both…",
-   "date": "2026-12-11T12:46:51+00:00",
+   "name": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
+   "summary": "CVE-2026-142748 is a critical unauthenticated remote code execution vulnerability affecting systems running IIS and ASP.NET. The attack exploits a cookieless session URL rewriting bug combined with VB.NET line pragma…",
+   "date": "2026-12-12T08:16:22+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "RedHive Stealer"
+    "EtherHiding",
+    "XMRig",
+    "Metasploit",
+    "Meterpreter",
+    "SweetPotato",
+    "WinRing0x64.sys"
    ],
    "countries": [],
    "industries": [],
    "tags": [
-    "gta vi lure",
-    "modular backdoor",
-    "github distribution",
-    "defender evasion",
-    "uac bypass",
-    "rust crypter"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1bf0bb08a1402b362762eb"
-  },
-  {
-   "name": "Overview of the Microsoft IIS ASP.NET vulnerability (CVE-2026-142748)",
-   "summary": "A critical remote code execution vulnerability dubbed NemesIIS affects Microsoft IIS versions 8.0, 8.5, and 10.0 with ASP.NET enabled on Windows Server systems. The flaw allows unauthenticated attackers to execute…",
-   "date": "2026-12-10T18:23:45+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "XMRig"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "server exploitation",
+    "asp.net",
     "cve-2026-142748",
-    "cryptocurrency mining",
-    "nemesiis",
-    "xmrig",
-    "windows server"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1aee31e12cde4809f4909d"
-  },
-  {
-   "name": "NemesIIS (CVE-2026-142748): Active RCE Exploitation of Microsoft IIS",
-   "summary": "A critical remote code execution vulnerability affecting ASP.NET applications on Microsoft IIS has been actively exploited following Microsoft's security update release on December 8, 2026. The vulnerability, with a…",
-   "date": "2026-12-10T14:32:12+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "windows server",
-    ".net framework",
-    "remote code execution",
-    "cve-2026-142748",
+    "minermonitor",
     "iis",
-    "asp.net"
+    "vulnerable driver abuse",
+    "meterpreter"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1ab7ec7167c3191063ae3b"
+   "url": "https://otx.alienvault.com/pulse/6b1d02d62496477476455f40"
+  },
+  {
+   "name": "NemesIIS: widespread exploitation within 24 hours of disclosure",
+   "summary": "Since 9 December 2026, widespread and opportunistic exploitation of CVE-2026-142748 (NemesIIS), a critical remote code execution vulnerability affecting ASP.NET applications, has been observed. Telemetry shows hands-on…",
+   "date": "2026-12-12T06:18:35+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "GodPotato",
+    "IISniper",
+    "XMRig",
+    "TdAgent",
+    "nmdl",
+    "hcons-agent"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "xmrig",
+    "tdagent",
+    "asp.net",
+    "iis",
+    "nmdl",
+    "nemesiis"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1ce73bc37091e156a33caf"
+  },
+  {
+   "name": "Threat Overview of ARTEX Autonomous Penetration Testing Framework",
+   "summary": "ARTEX is an open-source, large language model-driven autonomous penetration testing framework that threat actors have weaponized to automate cyber intrusions from reconnaissance through data exfiltration. Since August…",
+   "date": "2026-11-14T12:50:27+00:00",
+   "author": "AlienVault",
+   "adversary": "Storm-3358",
+   "malware": [
+    "BLOODALCHEMY",
+    "WISP",
+    "vshell",
+    "AdaptixC2"
+   ],
+   "countries": [],
+   "industries": [
+    "Finance",
+    "Government",
+    "Technology",
+    "Defense",
+    "Semiconductor",
+    "Energy"
+   ],
+   "tags": [
+    "artex",
+    "autonomous penetration testing",
+    "wisp",
+    "agentic framework",
+    "vshell",
+    "bloodalchemy"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6af85913b204d5d844397582"
   },
   {
    "name": "Attackers use Crypto Exchange Names to Disguise Unauthorized Sessions on 100+ ScreenConnect Servers",
@@ -473,39 +536,13 @@
     "aws"
    ],
    "url": "https://otx.alienvault.com/pulse/6af718eb6d8fdb6cdc927201"
-  },
-  {
-   "name": "ESXi ransomware: why it is dangerous and how to defend against it",
-   "summary": "A recent investigation revealed how adversaries systematically destroyed an organization's virtualization estate over ten days by compromising four ESXi hosts, all virtual machines, both vCenter Server Appliances, and…",
-   "date": "2026-11-13T09:50:06+00:00",
-   "author": "AlienVault",
-   "adversary": "Trial Recovery",
-   "malware": [
-    "Babuk - S0638",
-    "Babyk",
-    "Vasa Locker",
-    "LockBit",
-    "GwisinLocker",
-    "Conti - S0575"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "babuk-derived",
-    "hypervisor",
-    "cve-2021-22005",
-    "cve-2023-34048",
-    "backup destruction",
-    "trigona"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6af6dd4e596db4bd8d7a709b"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-14T04:44:58+00:00",
-  "sans": "2026-12-14T04:44:58+00:00",
-  "otx": "2026-12-14T04:44:58+00:00",
-  "urlhaus": "2026-12-14T04:44:58+00:00"
+  "threatfox": "2026-12-14T21:42:55+00:00",
+  "sans": "2026-12-14T21:42:55+00:00",
+  "otx": "2026-12-14T21:42:55+00:00",
+  "urlhaus": "2026-12-14T21:42:55+00:00"
  },
- "generated_at": "2026-12-14T04:44:58+00:00"
+ "generated_at": "2026-12-14T21:42:55+00:00"
 }

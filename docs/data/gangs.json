@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T04:44:58+00:00",
+ "generated_at": "2026-12-14T21:42:55+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -5265,8 +5265,8 @@
    "description": "Osiris is a ransomware-as-a-service operation first observed in November 2025 that uses a Bring Your Own Vulnerable Driver (BYOVD) technique to disable endpoint detection tools before deploying hybrid ECC + AES-128-CTR encryption; Symantec researchers linked its operators to former INC ransomware affiliates.",
    "aliases": [],
    "first_seen": "2025-12-10",
-   "last_seen": "2026-11-21",
-   "victims_total": 11,
+   "last_seen": "2026-12-14",
+   "victims_total": 16,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -5275,22 +5275,26 @@
     "countries": [
      {
       "name": "US",
-      "count": 6
+      "count": 8
      },
      {
       "name": "DE",
       "count": 2
      },
      {
+      "name": "CA",
+      "count": 1
+     },
+     {
       "name": "GB",
       "count": 1
      },
      {
-      "name": "PH",
+      "name": "IN",
       "count": 1
      },
      {
-      "name": "TW",
+      "name": "PH",
       "count": 1
      }
     ],
@@ -5304,28 +5308,24 @@
       "count": 3
      },
      {
+      "name": "Technology",
+      "count": 3
+     },
+     {
       "name": "Education",
+      "count": 1
+     },
+     {
+      "name": "Energy & Utilities",
       "count": 1
      },
      {
       "name": "Hospitality",
       "count": 1
-     },
-     {
-      "name": "Professional Services",
-      "count": 1
-     },
-     {
-      "name": "Technology",
-      "count": 1
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 1
-    },
     {
      "month": "2026-01",
      "count": 1
@@ -5368,11 +5368,15 @@
     },
     {
      "month": "2026-11",
-     "count": 9
+     "count": 10
+    },
+    {
+     "month": "2026-12",
+     "count": 4
     }
    ],
-   "history_size": 11,
-   "updated": "2026-11-21T21:55:00+00:00"
+   "history_size": 16,
+   "updated": "2026-12-14T21:42:55+00:00"
   },
   "Curious Worm": {
    "name": "Curious Worm",
@@ -5483,124 +5487,6 @@
    ],
    "history_size": 18,
    "updated": "2026-11-19T00:08:19+00:00"
-  },
-  "netrunner": {
-   "name": "netrunner",
-   "description": "NetRunner is a ransomware group active from at least 2025 targeting diverse sectors including healthcare, telecommunications, manufacturing, and agriculture across Japan, Italy, the US, and Jordan, notably demanding a $100M ransom from Nippon Medical School Musashi Kosugi Hospital.",
-   "aliases": [],
-   "first_seen": "2026-04-03",
-   "last_seen": "2026-11-14",
-   "victims_total": 11,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 3
-     },
-     {
-      "name": "JP",
-      "count": 2
-     },
-     {
-      "name": "IN",
-      "count": 1
-     },
-     {
-      "name": "IT",
-      "count": 1
-     },
-     {
-      "name": "JO",
-      "count": 1
-     },
-     {
-      "name": "KW",
-      "count": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "count": 3
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "count": 2
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "count": 1
-     },
-     {
-      "name": "Manufacturing",
-      "count": 1
-     },
-     {
-      "name": "Technology",
-      "count": 1
-     },
-     {
-      "name": "Transportation",
-      "count": 1
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 6
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 0
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 0
-    },
-    {
-     "month": "2026-09",
-     "count": 0
-    },
-    {
-     "month": "2026-10",
-     "count": 4
-    },
-    {
-     "month": "2026-11",
-     "count": 1
-    }
-   ],
-   "history_size": 11,
-   "updated": "2026-11-14T07:00:45+00:00"
   },
   "EndZone": {
    "name": "EndZone",
@@ -7369,8 +7255,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-12-06",
-   "last_seen": "2026-12-06",
-   "victims_total": 8,
+   "last_seen": "2026-12-14",
+   "victims_total": 43,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -7378,29 +7264,49 @@
    "targets": {
     "countries": [
      {
-      "name": "GB",
-      "count": 4
+      "name": "AU",
+      "count": 12
      },
      {
-      "name": "AU",
+      "name": "US",
+      "count": 9
+     },
+     {
+      "name": "GB",
+      "count": 5
+     },
+     {
+      "name": "DE",
       "count": 3
      },
      {
       "name": "CA",
+      "count": 1
+     },
+     {
+      "name": "CH",
       "count": 1
      }
     ],
     "sectors": [
      {
       "name": "Professional Services",
-      "count": 5
-     },
-     {
-      "name": "Financial Services",
-      "count": 1
+      "count": 18
      },
      {
       "name": "Healthcare",
+      "count": 16
+     },
+     {
+      "name": "Financial Services",
+      "count": 4
+     },
+     {
+      "name": "Other",
+      "count": 1
+     },
+     {
+      "name": "Retail & E-Commerce",
       "count": 1
      },
      {
@@ -7456,11 +7362,11 @@
     },
     {
      "month": "2026-12",
-     "count": 8
+     "count": 43
     }
    ],
-   "history_size": 8,
-   "updated": "2026-12-06T18:59:04+00:00"
+   "history_size": 43,
+   "updated": "2026-12-14T21:42:55+00:00"
   },
   "OBSOFT": {
    "name": "OBSOFT",
@@ -8374,6 +8280,222 @@
    ],
    "history_size": 8,
    "updated": "2026-12-14T04:44:58+00:00"
+  },
+  "akira": {
+   "name": "akira",
+   "description": "The Akira ransomware group is said to have emerged in March 2023, and there's much speculation about its ties to the former CONTI ransomware group. It's worth noting that with the end of CONTI's operation, several affiliates migrated to independent campaigns such as Royal, BlackBasta, and others. According to some reports, Akira affiliates also work with other ransomware operations, such as Snatch and BlackByte, as an open directory of tools used by an Akira operator was identified, which also had connections to the Snatch ransomware. The first version of the Akira ransomware was written in C++ and appended files with the '.akira' extension, creating a ransom note named 'akira_readme.txt,' partially based on the Conti V2 source code. However, on June 29, 2023, a decryptor for this version was reportedly released by Avast. Subsequently, a version was released that fixed the decryption flaw on July 2, 2023. Since then, the new version is said to be written in Rust, this time called 'megazord.exe,' and it changes the extension to '.powerranges' for encrypted files. Most of Akira's initial access vectors use brute-force attempts on Cisco VPN devices (which use single-factor…",
+   "aliases": [],
+   "first_seen": "2023-04-12",
+   "last_seen": "2026-12-14",
+   "victims_total": 1709,
+   "cves": [
+    {
+     "id": "CVE-2022-40684",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2023-48788",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2024-40766",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2024-40711",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2021-21972",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2020-3259",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2023-27532",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2024-37085",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2019-6693",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2023-20269",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2023-20263",
+     "cvss": null,
+     "label": null
+    }
+   ],
+   "tools": [
+    "DonPAPI",
+    "LaZagne",
+    "Mimikatz",
+    "PowerTool",
+    "ThrottleStop driver",
+    "Zemana Anti-Rootkit driver",
+    "churchill_driver.sys / fidget.sys",
+    "consent.exe (msimg32.dll / wmsgapi.dll)",
+    "icardagt.exe (version.dll DLL sideload)",
+    "mfpmp.exe (rtworkq.dll DLL sideload)",
+    "Advanced IP Scanner",
+    "Advanced Port Scanner",
+    "Bloodhound",
+    "Masscan",
+    "ReconFTW",
+    "ShareFinder",
+    "SharpHound",
+    "SharpShares",
+    "SoftPerfect NetScan",
+    "ldapdomaindump"
+   ],
+   "techniques": [
+    "Valid Accounts",
+    "Valid Accounts: Domain Accounts",
+    "Replication Through Removable Media",
+    "External Remote Services",
+    "Exploit Public-Facing Application",
+    "Windows Management Instrumentation",
+    "Command and Scripting Interpreter",
+    "Command and Scripting Interpreter: PowerShell",
+    "System Services: Service Execution",
+    "Command and Scripting Interpreter: Windows Command Shell",
+    "Create Account: Local Account",
+    "Create Account: Domain Account",
+    "Create or Modify System Process",
+    "Create or Modify System Process: Windows Service",
+    "Obfuscated Files or Information: Binary Padding",
+    "Masquerading: Match Legitimate Resource Name or Location",
+    "OS Credential Dumping: LSASS Memory",
+    "Unsecured Credentials",
+    "Unsecured Credentials: Credentials In Files",
+    "Credentials from Password Stores"
+   ],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "US",
+      "count": 900
+     },
+     {
+      "name": "CA",
+      "count": 85
+     },
+     {
+      "name": "DE",
+      "count": 75
+     },
+     {
+      "name": "GB",
+      "count": 46
+     },
+     {
+      "name": "IT",
+      "count": 40
+     },
+     {
+      "name": "CH",
+      "count": 28
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "count": 472
+     },
+     {
+      "name": "Professional Services",
+      "count": 387
+     },
+     {
+      "name": "Technology",
+      "count": 164
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "count": 125
+     },
+     {
+      "name": "Financial Services",
+      "count": 108
+     },
+     {
+      "name": "Agriculture and Food Production",
+      "count": 96
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 58
+    },
+    {
+     "month": "2026-02",
+     "count": 47
+    },
+    {
+     "month": "2026-03",
+     "count": 75
+    },
+    {
+     "month": "2026-04",
+     "count": 49
+    },
+    {
+     "month": "2026-05",
+     "count": 43
+    },
+    {
+     "month": "2026-06",
+     "count": 32
+    },
+    {
+     "month": "2026-07",
+     "count": 22
+    },
+    {
+     "month": "2026-08",
+     "count": 31
+    },
+    {
+     "month": "2026-09",
+     "count": 36
+    },
+    {
+     "month": "2026-10",
+     "count": 35
+    },
+    {
+     "month": "2026-11",
+     "count": 32
+    },
+    {
+     "month": "2026-12",
+     "count": 19
+    }
+   ],
+   "history_size": 1709,
+   "updated": "2026-12-14T21:42:55+00:00"
   }
  }
 }
