@@ -17,7 +17,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
    "kev": true,
-   "epss": 0.0462,
+   "epss": 0.0426,
    "cvss": 9.1,
    "sev": "critical",
    "news": [
@@ -1002,48 +1002,6 @@
    "epss": 0.1258,
    "cvss": 9.4,
    "sev": "critical"
-  },
-  {
-   "id": "CVE-2026-114713",
-   "date": "2026-11-13",
-   "src": "CISA",
-   "vendor": "UnrealIRCd UnrealIRCd",
-   "vendor_name": "UnrealIRCd",
-   "product": "UnrealIRCd",
-   "title": "UnrealIRCd Improper Neutralization of Delimiters Vulnerability",
-   "detail": "UnrealIRCd UnrealIRCd contains an improper neutralization of delimiters vulnerability that allows any user on a network with two or more linked servers to inject server-to-server commands that are executed with server authority.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-16",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-114713"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-114713",
-   "kev": true,
-   "epss": 0.102,
-   "cvss": 8.6,
-   "sev": "high"
-  },
-  {
-   "id": "CVE-2026-123039",
-   "date": "2026-11-13",
-   "src": "CISA",
-   "vendor": "Check Point Multiple Products",
-   "vendor_name": "Check Point",
-   "product": "Multiple Products",
-   "title": "Check Point Multiple Products Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "detail": "Check Point Firewall, Multi-Domain Security Management Server, Scalable Platforms, Security Gateway, and Security Management Server contain an incorrect permissions assignment for critical resources vulnerability when the Gaia OS DynamicCLI daemon runs as root and listens on a world-writable local socket without authenticating connecting processes. An authenticated local user can send a command…",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-11-16",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-123039"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123039",
-   "kev": true,
-   "epss": 0.0327,
-   "cvss": 7.8,
-   "sev": "high"
   }
  ]
 }

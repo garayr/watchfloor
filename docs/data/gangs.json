@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T13:52:44+00:00",
+ "generated_at": "2026-12-14T04:44:58+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -1069,8 +1069,8 @@
    "description": "Initially observed in June 2022, the Play ransomware (a.k.a PlayCrypt) operates through double extortion, targeting numerous organizations in Latin America. Its Initial Access method is quite similar to other ransomwares, involving attacks such as Phishing, Exposed Services to the Internet, and Valid Account compromises. On April 19, 2023, the security company Symantec published two new tools developed by the Play group. These tools allow the malicious actor to enumerate and exfiltrate data from the internal network. The post mentions the following: 'Play threat actors use the.NET infostealer to enumerate software and services via WMI, WinRM, Remote Registry, and Remote Service. The malware checks for the existence of security and backup software, as well as remote administration tools and other programs, saving the information in.CSV files that are compressed into a.ZIP file for later manual exfiltration by threat actors.'Source: https://github.com/crocodyli/ThreatActors-TTPs",
    "aliases": [],
    "first_seen": "2022-11-26",
-   "last_seen": "2026-12-01",
-   "victims_total": 1364,
+   "last_seen": "2026-12-13",
+   "victims_total": 1372,
    "cves": [],
    "tools": [
     "HandleKatz",
@@ -1117,19 +1117,19 @@
     "countries": [
      {
       "name": "US",
-      "count": 966
+      "count": 969
      },
      {
       "name": "CA",
-      "count": 102
+      "count": 103
      },
      {
       "name": "GB",
-      "count": 43
+      "count": 44
      },
      {
       "name": "DE",
-      "count": 40
+      "count": 42
      },
      {
       "name": "NL",
@@ -1143,7 +1143,7 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 358
+      "count": 360
      },
      {
       "name": "Professional Services",
@@ -1151,11 +1151,11 @@
      },
      {
       "name": "Technology",
-      "count": 175
+      "count": 176
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 103
+      "count": 104
      },
      {
       "name": "Transportation",
@@ -1214,11 +1214,11 @@
     },
     {
      "month": "2026-12",
-     "count": 7
+     "count": 15
     }
    ],
-   "history_size": 1364,
-   "updated": "2026-12-02T08:23:41+00:00"
+   "history_size": 1372,
+   "updated": "2026-12-14T04:44:58+00:00"
   },
   "interlock": {
    "name": "interlock",
@@ -1715,8 +1715,8 @@
    "description": "Qilin ransomware was first observed in July of 2022. Qilin Ransomware is written in Golang and supports multiple encryption modes; all of which are controlled by the operator. Qilin actors practice double extortion – demanding payment for a decryptor, as well as for the non-release of stolen data.",
    "aliases": [],
    "first_seen": "2022-10-08",
-   "last_seen": "2026-12-06",
-   "victims_total": 2658,
+   "last_seen": "2026-12-13",
+   "victims_total": 2680,
    "cves": [
     {
      "id": "CVE-2025-31324",
@@ -1843,19 +1843,19 @@
     "countries": [
      {
       "name": "US",
-      "count": 1112
+      "count": 1117
      },
      {
       "name": "GB",
-      "count": 132
+      "count": 133
      },
      {
       "name": "CA",
-      "count": 118
+      "count": 119
      },
      {
       "name": "DE",
-      "count": 113
+      "count": 116
      },
      {
       "name": "FR",
@@ -1869,15 +1869,15 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 547
+      "count": 552
      },
      {
       "name": "Professional Services",
-      "count": 438
+      "count": 440
      },
      {
       "name": "Technology",
-      "count": 287
+      "count": 289
      },
      {
       "name": "Healthcare",
@@ -1885,11 +1885,11 @@
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 193
+      "count": 194
      },
      {
       "name": "Financial Services",
-      "count": 172
+      "count": 174
      }
     ]
    },
@@ -1940,11 +1940,11 @@
     },
     {
      "month": "2026-12",
-     "count": 34
+     "count": 56
     }
    ],
-   "history_size": 2658,
-   "updated": "2026-12-06T18:59:04+00:00"
+   "history_size": 2680,
+   "updated": "2026-12-14T04:44:58+00:00"
   },
   "incransom": {
    "name": "incransom",
@@ -2111,222 +2111,6 @@
    ],
    "history_size": 1089,
    "updated": "2026-12-08T20:43:53+00:00"
-  },
-  "akira": {
-   "name": "akira",
-   "description": "The Akira ransomware group is said to have emerged in March 2023, and there's much speculation about its ties to the former CONTI ransomware group. It's worth noting that with the end of CONTI's operation, several affiliates migrated to independent campaigns such as Royal, BlackBasta, and others. According to some reports, Akira affiliates also work with other ransomware operations, such as Snatch and BlackByte, as an open directory of tools used by an Akira operator was identified, which also had connections to the Snatch ransomware. The first version of the Akira ransomware was written in C++ and appended files with the '.akira' extension, creating a ransom note named 'akira_readme.txt,' partially based on the Conti V2 source code. However, on June 29, 2023, a decryptor for this version was reportedly released by Avast. Subsequently, a version was released that fixed the decryption flaw on July 2, 2023. Since then, the new version is said to be written in Rust, this time called 'megazord.exe,' and it changes the extension to '.powerranges' for encrypted files. Most of Akira's initial access vectors use brute-force attempts on Cisco VPN devices (which use single-factor…",
-   "aliases": [],
-   "first_seen": "2023-04-12",
-   "last_seen": "2026-11-13",
-   "victims_total": 1681,
-   "cves": [
-    {
-     "id": "CVE-2022-40684",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2023-48788",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2024-40766",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2024-40711",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2021-21972",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2020-3259",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2023-27532",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2024-37085",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2019-6693",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2023-20269",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2023-20263",
-     "cvss": null,
-     "label": null
-    }
-   ],
-   "tools": [
-    "DonPAPI",
-    "LaZagne",
-    "Mimikatz",
-    "PowerTool",
-    "ThrottleStop driver",
-    "Zemana Anti-Rootkit driver",
-    "churchill_driver.sys / fidget.sys",
-    "consent.exe (msimg32.dll / wmsgapi.dll)",
-    "icardagt.exe (version.dll DLL sideload)",
-    "mfpmp.exe (rtworkq.dll DLL sideload)",
-    "Advanced IP Scanner",
-    "Advanced Port Scanner",
-    "Bloodhound",
-    "Masscan",
-    "ReconFTW",
-    "ShareFinder",
-    "SharpHound",
-    "SharpShares",
-    "SoftPerfect NetScan",
-    "ldapdomaindump"
-   ],
-   "techniques": [
-    "Valid Accounts",
-    "Valid Accounts: Domain Accounts",
-    "Replication Through Removable Media",
-    "External Remote Services",
-    "Exploit Public-Facing Application",
-    "Windows Management Instrumentation",
-    "Command and Scripting Interpreter",
-    "Command and Scripting Interpreter: PowerShell",
-    "System Services: Service Execution",
-    "Command and Scripting Interpreter: Windows Command Shell",
-    "Create Account: Local Account",
-    "Create Account: Domain Account",
-    "Create or Modify System Process",
-    "Create or Modify System Process: Windows Service",
-    "Obfuscated Files or Information: Binary Padding",
-    "Masquerading: Match Legitimate Resource Name or Location",
-    "OS Credential Dumping: LSASS Memory",
-    "Unsecured Credentials",
-    "Unsecured Credentials: Credentials In Files",
-    "Credentials from Password Stores"
-   ],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 891
-     },
-     {
-      "name": "CA",
-      "count": 85
-     },
-     {
-      "name": "DE",
-      "count": 75
-     },
-     {
-      "name": "GB",
-      "count": 45
-     },
-     {
-      "name": "IT",
-      "count": 35
-     },
-     {
-      "name": "CH",
-      "count": 28
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Manufacturing",
-      "count": 465
-     },
-     {
-      "name": "Professional Services",
-      "count": 384
-     },
-     {
-      "name": "Technology",
-      "count": 161
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "count": 123
-     },
-     {
-      "name": "Financial Services",
-      "count": 106
-     },
-     {
-      "name": "Agriculture and Food Production",
-      "count": 95
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 71
-    },
-    {
-     "month": "2026-01",
-     "count": 58
-    },
-    {
-     "month": "2026-02",
-     "count": 47
-    },
-    {
-     "month": "2026-03",
-     "count": 75
-    },
-    {
-     "month": "2026-04",
-     "count": 49
-    },
-    {
-     "month": "2026-05",
-     "count": 43
-    },
-    {
-     "month": "2026-06",
-     "count": 32
-    },
-    {
-     "month": "2026-07",
-     "count": 22
-    },
-    {
-     "month": "2026-08",
-     "count": 31
-    },
-    {
-     "month": "2026-09",
-     "count": 36
-    },
-    {
-     "month": "2026-10",
-     "count": 35
-    },
-    {
-     "month": "2026-11",
-     "count": 23
-    }
-   ],
-   "history_size": 1681,
-   "updated": "2026-11-14T00:39:34+00:00"
   },
   "krybit": {
    "name": "krybit",
@@ -2681,124 +2465,6 @@
    ],
    "history_size": 25,
    "updated": "2026-12-11T16:45:26+00:00"
-  },
-  "Wallstreet": {
-   "name": "Wallstreet",
-   "description": null,
-   "aliases": [],
-   "first_seen": "2026-06-16",
-   "last_seen": "2026-11-13",
-   "victims_total": 48,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 28
-     },
-     {
-      "name": "SE",
-      "count": 10
-     },
-     {
-      "name": "GB",
-      "count": 3
-     },
-     {
-      "name": "DE",
-      "count": 1
-     },
-     {
-      "name": "DK",
-      "count": 1
-     },
-     {
-      "name": "EC",
-      "count": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Healthcare",
-      "count": 11
-     },
-     {
-      "name": "Manufacturing",
-      "count": 9
-     },
-     {
-      "name": "Professional Services",
-      "count": 6
-     },
-     {
-      "name": "Education",
-      "count": 5
-     },
-     {
-      "name": "Other",
-      "count": 4
-     },
-     {
-      "name": "Energy & Utilities",
-      "count": 2
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 1
-    },
-    {
-     "month": "2026-07",
-     "count": 4
-    },
-    {
-     "month": "2026-08",
-     "count": 4
-    },
-    {
-     "month": "2026-09",
-     "count": 16
-    },
-    {
-     "month": "2026-10",
-     "count": 22
-    },
-    {
-     "month": "2026-11",
-     "count": 1
-    }
-   ],
-   "history_size": 48,
-   "updated": "2026-11-14T00:39:34+00:00"
   },
   "Panzer": {
    "name": "Panzer",
@@ -8618,6 +8284,96 @@
    ],
    "history_size": 42,
    "updated": "2026-12-13T00:32:11+00:00"
+  },
+  "Gorgona": {
+   "name": "Gorgona",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "victims_total": 8,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "RU",
+      "count": 7
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Technology",
+      "count": 2
+     },
+     {
+      "name": "Transportation",
+      "count": 2
+     },
+     {
+      "name": "Agriculture and Food Production",
+      "count": 1
+     },
+     {
+      "name": "Other",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 8
+    }
+   ],
+   "history_size": 8,
+   "updated": "2026-12-14T04:44:58+00:00"
   }
  }
 }
