@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T21:42:55+00:00",
+ "generated_at": "2026-12-15T15:44:29+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -508,8 +508,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-08-10",
-   "last_seen": "2026-12-03",
-   "victims_total": 63,
+   "last_seen": "2026-12-15",
+   "victims_total": 77,
    "cves": [
     {
      "id": "CVE-2026-50751",
@@ -543,19 +543,19 @@
    "targets": {
     "countries": [
      {
+      "name": "US",
+      "count": 14
+     },
+     {
+      "name": "IT",
+      "count": 9
+     },
+     {
       "name": "BR",
       "count": 8
      },
      {
-      "name": "US",
-      "count": 6
-     },
-     {
       "name": "DE",
-      "count": 4
-     },
-     {
-      "name": "IT",
       "count": 4
      },
      {
@@ -563,7 +563,7 @@
       "count": 2
      },
      {
-      "name": "IN",
+      "name": "CH",
       "count": 2
      }
     ],
@@ -574,23 +574,23 @@
      },
      {
       "name": "Transportation",
-      "count": 9
+      "count": 12
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "count": 11
      },
      {
       "name": "Government & Defense",
       "count": 7
      },
      {
+      "name": "Technology",
+      "count": 7
+     },
+     {
       "name": "Professional Services",
       "count": 5
-     },
-     {
-      "name": "Technology",
-      "count": 5
-     },
-     {
-      "name": "Energy & Utilities",
-      "count": 4
      }
     ]
    },
@@ -641,11 +641,11 @@
     },
     {
      "month": "2026-12",
-     "count": 1
+     "count": 15
     }
    ],
-   "history_size": 63,
-   "updated": "2026-12-03T10:26:54+00:00"
+   "history_size": 77,
+   "updated": "2026-12-15T15:44:29+00:00"
   },
   "rhysida": {
    "name": "rhysida",
@@ -3501,8 +3501,8 @@
    "description": "MetaEncryptor is a ransomware group first observed in mid-2023, targeting medium-to-large enterprises in legal, technology, logistics, manufacturing, and finance sectors primarily in the UK, Europe, and Southeast Asia, using AES-256/RSA-2048 encryption and double extortion.",
    "aliases": [],
    "first_seen": "2023-08-16",
-   "last_seen": "2026-11-26",
-   "victims_total": 72,
+   "last_seen": "2026-12-14",
+   "victims_total": 82,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -3511,15 +3511,15 @@
     "countries": [
      {
       "name": "US",
-      "count": 31
+      "count": 34
+     },
+     {
+      "name": "KR",
+      "count": 14
      },
      {
       "name": "DE",
       "count": 10
-     },
-     {
-      "name": "KR",
-      "count": 7
      },
      {
       "name": "CA",
@@ -3537,15 +3537,15 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 19
+      "count": 23
      },
      {
       "name": "Technology",
-      "count": 12
+      "count": 16
      },
      {
       "name": "Professional Services",
-      "count": 11
+      "count": 12
      },
      {
       "name": "Healthcare",
@@ -3557,15 +3557,11 @@
      },
      {
       "name": "Energy & Utilities",
-      "count": 3
+      "count": 4
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -3609,10 +3605,14 @@
     {
      "month": "2026-11",
      "count": 15
+    },
+    {
+     "month": "2026-12",
+     "count": 10
     }
    ],
-   "history_size": 72,
-   "updated": "2026-11-26T22:17:55+00:00"
+   "history_size": 82,
+   "updated": "2026-12-15T15:44:29+00:00"
   },
   "Dark Project": {
    "name": "Dark Project",
@@ -6161,8 +6161,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-11-19",
-   "last_seen": "2026-11-19",
-   "victims_total": 3,
+   "last_seen": "2026-12-15",
+   "victims_total": 8,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -6171,10 +6171,34 @@
     "countries": [
      {
       "name": "US",
-      "count": 3
+      "count": 5
+     },
+     {
+      "name": "BR",
+      "count": 1
+     },
+     {
+      "name": "CH",
+      "count": 1
      }
     ],
     "sectors": [
+     {
+      "name": "Other",
+      "count": 2
+     },
+     {
+      "name": "Technology",
+      "count": 2
+     },
+     {
+      "name": "Financial Services",
+      "count": 1
+     },
+     {
+      "name": "Government & Defense",
+      "count": 1
+     },
      {
       "name": "Healthcare",
       "count": 1
@@ -6182,18 +6206,10 @@
      {
       "name": "Manufacturing",
       "count": 1
-     },
-     {
-      "name": "Technology",
-      "count": 1
      }
     ]
    },
    "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
     {
      "month": "2026-01",
      "count": 0
@@ -6236,11 +6252,15 @@
     },
     {
      "month": "2026-11",
-     "count": 3
+     "count": 4
+    },
+    {
+     "month": "2026-12",
+     "count": 4
     }
    ],
-   "history_size": 3,
-   "updated": "2026-11-19T23:13:55+00:00"
+   "history_size": 8,
+   "updated": "2026-12-15T15:44:29+00:00"
   },
   "blackout": {
    "name": "blackout",

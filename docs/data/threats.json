@@ -2,8 +2,8 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2608,
-  "c2_servers": 1213,
+  "total_iocs": 2224,
+  "c2_servers": 1119,
   "families": [
    {
     "name": "ZStealer",
@@ -12,28 +12,40 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
    },
    {
-    "name": "Vidar",
-    "iocs": 127,
-    "c2": 121,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
     "name": "Mirai",
-    "iocs": 72,
-    "c2": 9,
+    "iocs": 121,
+    "c2": 67,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
+    "name": "ClearFake",
+    "iocs": 84,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 67,
+    "c2": 52,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
     "name": "AMOS",
-    "iocs": 59,
-    "c2": 3,
+    "iocs": 52,
+    "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
-    "name": "ClearFake",
-    "iocs": 35,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+    "name": "Bashlite",
+    "iocs": 34,
+    "c2": 34,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.bashlite"
+   },
+   {
+    "name": "DanaBot",
+    "iocs": 31,
+    "c2": 1,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.danabot"
    },
    {
     "name": "Mozi",
@@ -43,142 +55,140 @@
    },
    {
     "name": "Cobalt Strike",
-    "iocs": 24,
-    "c2": 21,
+    "iocs": 28,
+    "c2": 25,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
-    "name": "StrelaStealer",
-    "iocs": 22,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.strelastealer"
-   },
-   {
-    "name": "Remcos",
-    "iocs": 21,
-    "c2": 21,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
-   },
-   {
-    "name": "PureRAT",
-    "iocs": 20,
-    "c2": 8,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat"
+    "name": "AsyncRAT",
+    "iocs": 27,
+    "c2": 6,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 977,
+  "online": 998,
   "top_tags": [
    {
     "name": "github",
-    "count": 920
+    "count": 970
    },
    {
     "name": "DEVPOPPER",
-    "count": 916
-   },
-   {
-    "name": "js",
-    "count": 682
+    "count": 917
    },
    {
     "name": "TxDataHiding",
-    "count": 671
+    "count": 756
    },
    {
-    "name": "VSCode",
-    "count": 245
+    "name": "js",
+    "count": 641
    },
    {
     "name": "py",
-    "count": 234
+    "count": 326
+   },
+   {
+    "name": "VSCode",
+    "count": 211
+   },
+   {
+    "name": "DEVBOX",
+    "count": 50
    },
    {
     "name": "Mozi",
-    "count": 53
-   },
-   {
-    "name": "elf",
-    "count": 18
+    "count": 22
    }
   ]
  },
  "ports": [
   {
-   "port": 23,
-   "service": "Telnet",
-   "records": 695463,
-   "targets": 281,
-   "sources": 8522
-  },
-  {
    "port": 22,
    "service": "SSH",
-   "records": 335876,
-   "targets": 295,
-   "sources": 10893
+   "records": 254088,
+   "targets": 281,
+   "sources": 7562
   },
   {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 256458,
-   "targets": 265,
-   "sources": 10114
+   "port": 23,
+   "service": "Telnet",
+   "records": 252539,
+   "targets": 274,
+   "sources": 5636
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 233721,
-   "targets": 276,
-   "sources": 4702
+   "records": 131017,
+   "targets": 265,
+   "sources": 3743
   },
   {
    "port": 2222,
    "service": null,
-   "records": 178635,
-   "targets": 275,
-   "sources": 6359
+   "records": 122460,
+   "targets": 265,
+   "sources": 5102
   },
   {
    "port": 8000,
    "service": "Web (alt)",
-   "records": 172109,
-   "targets": 281,
-   "sources": 3301
+   "records": 117161,
+   "targets": 264,
+   "sources": 2451
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 114442,
+   "targets": 242,
+   "sources": 5891
   },
   {
    "port": 9000,
    "service": null,
-   "records": 162104,
-   "targets": 261,
-   "sources": 2639
-  },
-  {
-   "port": 443,
-   "service": "Web (HTTPS)",
-   "records": 159955,
-   "targets": 341,
-   "sources": 5725
+   "records": 104741,
+   "targets": 244,
+   "sources": 1681
   },
   {
    "port": 7547,
    "service": "Router management (TR-069)",
-   "records": 116767,
-   "targets": 236,
-   "sources": 1904
+   "records": 80589,
+   "targets": 231,
+   "sources": 1295
+  },
+  {
+   "port": 443,
+   "service": "Web (HTTPS)",
+   "records": 71186,
+   "targets": 262,
+   "sources": 4131
   },
   {
    "port": 5555,
    "service": "Android debug (ADB)",
-   "records": 97278,
-   "targets": 261,
-   "sources": 1739
+   "records": 60248,
+   "targets": 246,
+   "sources": 1174
   }
  ],
- "ports_date": "2026-12-14",
+ "ports_date": "2026-12-15",
  "diary": [
+  {
+   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
+   "url": "https://isc.sans.edu/diary/rss/33626",
+   "date": "2026-12-15T13:33:19+00:00"
+  },
+  {
+   "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
+   "url": "https://isc.sans.edu/diary/rss/33624",
+   "date": "2026-12-15T02:00:03+00:00"
+  },
   {
    "title": "Multiple Stages Phishing with Lure Stored in an HTML, (Mon, Dec 14th)",
    "url": "https://isc.sans.edu/diary/rss/33622",
@@ -198,351 +208,300 @@
    "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
    "url": "https://isc.sans.edu/diary/rss/33616",
    "date": "2026-12-11T18:57:58+00:00"
-  },
-  {
-   "title": "The Best Gift You Can Give This Holiday Season: A Secure Network, (Thu, Dec 10th)",
-   "url": "https://isc.sans.edu/diary/rss/33604",
-   "date": "2026-12-11T12:37:07+00:00"
-  },
-  {
-   "title": "A Hat Tip to Dr. Johannes Ullrich, (Fri, Dec 11th)",
-   "url": "https://isc.sans.edu/diary/rss/33608",
-   "date": "2026-12-11T12:00:14+00:00"
   }
  ],
  "pulses": [
   {
-   "name": "Gunra Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "summary": "Gunra is a financially-motivated ransomware group that emerged in June 2025, targeting organizations across multiple sectors globally. The group employs double extortion tactics by encrypting victim data and threatening…",
-   "date": "2026-12-14T08:20:14+00:00",
-   "author": "AlienVault",
-   "adversary": "gunra",
-   "malware": [
-    "Gunra"
-   ],
-   "countries": [
-    "United States of America",
-    "Bahamas",
-    "Brazil",
-    "France",
-    "Honduras",
-    "Hong Kong"
-   ],
-   "industries": [
-    "Healthcare",
-    "Hospitality",
-    "Manufacturing",
-    "Finance",
-    "Energy",
-    "Transportation"
-   ],
-   "tags": [
-    "encryption",
-    "persistence techniques",
-    "financial extortion",
-    "double extortion",
-    "gunra",
-    "ransomware"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1fa6beb959ea0b3f7ce168"
-  },
-  {
-   "name": "ARTEX NemesIIS Campaign Compromised 81 U.S. Government Servers",
-   "summary": "A Chinese-speaking threat actor utilized ARTEX, an AI-based Agentic Offensive Framework, to compromise 81 U.S. government servers in under 13 hours by exploiting the NemesIIS vulnerability. The campaign targeted seven…",
-   "date": "2026-12-14T05:05:40+00:00",
+   "name": "Threat Bulletin: Additional NemesIIS Detection Signals",
+   "summary": "This analysis provides detection markers for active exploitation of CVE-2026-142748 affecting internet-facing Microsoft IIS servers. Exploitation involves Python scripts that send HTTP requests with specific…",
+   "date": "2026-12-15T14:15:41+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "EfsPotato",
-    "PrintSpoofer"
+    "Cobalt Strike - S0154",
+    "NemesIIS"
    ],
-   "countries": [
-    "United States of America"
-   ],
-   "industries": [
-    "Government",
-    "Healthcare"
-   ],
+   "countries": [],
+   "industries": [],
    "tags": [
-    "asp.net exploitation",
-    "printspoofer",
+    "asp.net",
+    "cobalt strike",
+    "iis exploitation",
+    "nemesiis",
     "cve-2026-142748",
-    "ai-driven attack",
-    "nemesiis",
-    "artex"
+    "powershell stager"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1f79247874227e6b57fae1"
+   "url": "https://otx.alienvault.com/pulse/6b214b8da19e29bfbca691e7"
   },
   {
-   "name": "Global NemesIIS Pandemic Infects 532 Servers in 56 Countries",
-   "summary": "A sophisticated cyber operation exploiting the NemesIIS vulnerability (CVE-2026-142748) has compromised 532 internet-facing IIS servers across 56 countries. The operator deployed fileless in-memory loaders and conducted…",
-   "date": "2026-12-13T08:07:59+00:00",
+   "name": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs",
+   "summary": "Socket's Threat Research team discovered a sophisticated supply chain attack targeting the Bex AI-native deployment platform. Seven malicious commits were pushed directly to the main branch of the public bex-co/bex…",
+   "date": "2026-12-15T14:15:22+00:00",
    "author": "AlienVault",
    "adversary": null,
-   "malware": [
-    "ARTEX",
-    "chisel",
-    "gost"
-   ],
-   "countries": [
-    "United States of America",
-    "China",
-    "Iran, Islamic Republic of",
-    "Italy",
-    "Netherlands",
-    "United Kingdom of Great Britain and Northern Ireland"
-   ],
-   "industries": [
-    "Government",
-    "Defense",
-    "Healthcare",
-    "Finance",
-    "Technology",
-    "Pharmaceutical"
-   ],
-   "tags": [
-    "deepseek",
-    "fileless loader",
-    "artex",
-    "nemesiis",
-    "iis servers",
-    "artex ai framework"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1e525f39f24c5e197bb7e2"
-  },
-  {
-   "name": "From Edge Appliances to Fileless Windows Residency: PLUME CASTLE Deploys FLASHHILL Bootkit and COLDSTART Memory-Only Framework",
-   "summary": "Between July 2025 and July 2026, a suspected PRC-nexus cyber espionage cluster named PLUME CASTLE conducted technically disciplined intrusions targeting telecommunications, aerospace, and other organizations in North…",
-   "date": "2026-12-12T14:04:05+00:00",
-   "author": "AlienVault",
-   "adversary": "PLUME CASTLE",
-   "malware": [
-    "FLASHHILL",
-    "SMOKEHILL",
-    "COLDSTART",
-    "WINDHILL",
-    "PEATWIRE",
-    "FLOATWIRE"
-   ],
+   "malware": [],
    "countries": [],
    "industries": [
-    "Telecommunications",
-    "Aerospace"
-   ],
-   "tags": [
-    "prc-nexus",
-    "plume castle",
-    "aerospace",
-    "phasewire",
-    "windhill",
-    "bootkit"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1d5455ae880c6a15af58e1"
-  },
-  {
-   "name": "Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware",
-   "summary": "Version 0.18.1 of the zotero-mcp-server package on PyPI was compromised through developer account credential theft, delivering platform-specific malware to Windows and macOS users. The package, which connects AI…",
-   "date": "2026-12-12T08:16:23+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "rich-cf-2.exe",
-    "MyApp"
-   ],
-   "countries": [],
-   "industries": [
-    "Education",
     "Technology"
    ],
    "tags": [
-    "dll-stomping",
-    "supply-chain-attack",
-    "browser-data-theft",
-    "rich-cf-2.exe",
-    "mcp-server",
-    "github-actions"
+    "bex platform",
+    "cloud infrastructure",
+    "log redaction bypass",
+    "credential exfiltration",
+    "kubernetes secrets",
+    "github actions"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b1d02d789bdf44fac5277fd"
+   "url": "https://otx.alienvault.com/pulse/6b214b7acb962e585ea0db44"
   },
   {
-   "name": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
-   "summary": "CVE-2026-142748 is a critical unauthenticated remote code execution vulnerability affecting systems running IIS and ASP.NET. The attack exploits a cookieless session URL rewriting bug combined with VB.NET line pragma…",
-   "date": "2026-12-12T08:16:22+00:00",
+   "name": "Machine Speed: AI-Assisted Attacks in the Wild - How attackers are using AI to run intrusions, build malware, and go after AI tools and credentials",
+   "summary": "During 2026, attackers rapidly transitioned from experimental AI usage to routine deployment across ransomware, payment card theft, espionage, and financially motivated operations. State-sponsored groups linked to China…",
+   "date": "2026-12-15T12:33:50+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "EtherHiding",
-    "XMRig",
-    "Metasploit",
-    "Meterpreter",
-    "SweetPotato",
-    "WinRing0x64.sys"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "asp.net",
-    "cve-2026-142748",
-    "minermonitor",
-    "iis",
-    "vulnerable driver abuse",
-    "meterpreter"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1d02d62496477476455f40"
-  },
-  {
-   "name": "NemesIIS: widespread exploitation within 24 hours of disclosure",
-   "summary": "Since 9 December 2026, widespread and opportunistic exploitation of CVE-2026-142748 (NemesIIS), a critical remote code execution vulnerability affecting ASP.NET applications, has been observed. Telemetry shows hands-on…",
-   "date": "2026-12-12T06:18:35+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "GodPotato",
-    "IISniper",
-    "XMRig",
-    "TdAgent",
-    "nmdl",
-    "hcons-agent"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "xmrig",
-    "tdagent",
-    "asp.net",
-    "iis",
-    "nmdl",
-    "nemesiis"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b1ce73bc37091e156a33caf"
-  },
-  {
-   "name": "Threat Overview of ARTEX Autonomous Penetration Testing Framework",
-   "summary": "ARTEX is an open-source, large language model-driven autonomous penetration testing framework that threat actors have weaponized to automate cyber intrusions from reconnaissance through data exfiltration. Since August…",
-   "date": "2026-11-14T12:50:27+00:00",
-   "author": "AlienVault",
-   "adversary": "Storm-3358",
-   "malware": [
-    "BLOODALCHEMY",
-    "WISP",
-    "vshell",
-    "AdaptixC2"
+    "WallStreet",
+    "ShadowPad - S0596",
+    "POISONPLUG.SHADOW",
+    "Sacdaiku",
+    "Spectral",
+    "Venty"
    ],
    "countries": [],
    "industries": [
     "Finance",
+    "Retail",
     "Government",
-    "Technology",
     "Defense",
-    "Semiconductor",
+    "Technology",
     "Energy"
    ],
    "tags": [
-    "artex",
-    "autonomous penetration testing",
-    "wisp",
-    "agentic framework",
-    "vshell",
-    "bloodalchemy"
+    "cve-2026-109618",
+    "closedquorum",
+    "llm abuse",
+    "cve-2026-109619",
+    "autonomous agents",
+    "agetha"
    ],
-   "url": "https://otx.alienvault.com/pulse/6af85913b204d5d844397582"
+   "url": "https://otx.alienvault.com/pulse/6b2133ae70aa780b3c3998fa"
   },
   {
-   "name": "Attackers use Crypto Exchange Names to Disguise Unauthorized Sessions on 100+ ScreenConnect Servers",
-   "summary": "Between November 3 and November 13, 2026, threat actors enrolled over 2,200 fake guest sessions across 118 ScreenConnect servers belonging to 109 MSPs and organizations. The unauthorized sessions masquerade as…",
-   "date": "2026-11-14T03:45:48+00:00",
+   "name": "A Look Inside an Offensive Agentic Platform",
+   "summary": "Analysis of approximately 2 GB of artifacts from an exploit_agent node reveals an industrial offensive platform combining AI automation with human oversight. Across more than 67,000 runs targeting predominantly French…",
+   "date": "2026-12-15T12:33:49+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [],
-   "countries": [],
+   "countries": [
+    "Austria",
+    "France",
+    "Germany",
+    "Ireland",
+    "Slovakia",
+    "United Kingdom of Great Britain and Northern Ireland"
+   ],
    "industries": [
+    "Media",
+    "Education",
+    "Hospitality",
     "Technology"
    ],
    "tags": [
-    "ionos infrastructure",
-    "msp targeting",
-    "crypto exchange lure",
-    "cve-2026-84869",
-    "session hijacking",
-    "remote access trojan"
+    "cve-2026-32475",
+    "agentic offensive framework",
+    "artex",
+    "joomla compromise",
+    "exploit_agent",
+    "llmjacking"
    ],
-   "url": "https://otx.alienvault.com/pulse/6af7d96cec6d5f884d3b30bc"
+   "url": "https://otx.alienvault.com/pulse/6b2133ad7b32c9d18067dfa6"
   },
   {
-   "name": "GeoVision Camera Software Abused to Deploy XMRig Cryptominer",
-   "summary": "Widespread malicious activity was observed targeting GeoVision webcam software between November 8 and November 10, affecting ten accounts and 13 organizations across various industries. Attackers exploited publicly…",
-   "date": "2026-11-13T18:27:59+00:00",
+   "name": "ShadowWraith:.NET Backdoor",
+   "summary": "Microsoft has revealed technical details of ShadowWraith, a sophisticated.NET backdoor attributed to Secret Blizzard, a Russian state actor linked to FSB's Center 16. The analysis covers three components: ShadowWraith…",
+   "date": "2026-12-15T08:36:21+00:00",
    "author": "AlienVault",
-   "adversary": null,
+   "adversary": "Turla",
    "malware": [
-    "XMRig"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "xmrig",
-    "golang loader",
-    "camera exploitation",
-    "cryptominer",
-    "byovd",
-    "geovision"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6af756af3fb9352962a1bd8f"
-  },
-  {
-   "name": "TypoPrompting: From AI Typos to Malware",
-   "summary": "Attackers leveraged 186 typosquatting domains across 27 AI brands including Claude, ChatGPT, DeepSeek, Perplexity, Midjourney, and ElevenLabs to distribute malicious payloads. Simple typing mistakes lead users to…",
-   "date": "2026-11-13T18:20:09+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Net Guard",
-    "Aurora stealer",
-    "Invalid Printer",
-    "OctoV2"
+    "ShadowWraith",
+    "FrostyStash",
+    "FrostyMorph",
+    "Kazuar - S0265",
+    "STOCKSTAY",
+    "K1MORPHER"
    ],
    "countries": [],
    "industries": [
-    "Finance",
-    "Technology",
-    "Healthcare",
-    "Telecommunications"
+    "Government",
+    "Defense"
    ],
    "tags": [
-    "aurora stealer",
-    "typoprompting",
-    "browser hijacking",
-    "chrome extensions",
-    "net guard",
-    "octov2"
+    "ukraine",
+    "frostymorph",
+    "k1morpher",
+    "cve-2025-8088",
+    "shadowwraith",
+    "secret blizzard"
    ],
-   "url": "https://otx.alienvault.com/pulse/6af754d99146a92e2897881f"
+   "url": "https://otx.alienvault.com/pulse/6b20fc057e158c464f0594f3"
   },
   {
-   "name": "56 AWS API calls in 141 milliseconds: Inside an AI-run intrusion",
-   "summary": "Between September 30 and October 16, 2026, a CyberStrikeAI server executed a sophisticated AWS intrusion spanning four accounts using eight compromised identities. The attack featured machine-speed credential…",
-   "date": "2026-11-13T14:04:27+00:00",
+   "name": "AI Hackers Hijack Software Updates to Spread Password-Stealing Malware Across 1,000+ Devices",
+   "summary": "Attackers compromised the software update channel for DEUTZ SerDia, an engine diagnostic tool, to distribute password-stealing malware to over 1,000 Windows devices across hundreds of enterprises. The campaign began on…",
+   "date": "2026-12-15T08:36:07+00:00",
    "author": "AlienVault",
-   "adversary": "CyberStrikeAI",
+   "adversary": null,
    "malware": [],
    "countries": [],
    "industries": [],
    "tags": [
-    "cloud security",
-    "ssm",
-    "credential theft",
-    "api abuse",
-    "automation",
-    "aws"
+    "ai-driven automation",
+    "vbscript payloads",
+    "software update compromise",
+    "browser data exfiltration",
+    "deutz serdia",
+    "credential theft"
    ],
-   "url": "https://otx.alienvault.com/pulse/6af718eb6d8fdb6cdc927201"
+   "url": "https://otx.alienvault.com/pulse/6b20fbf7ae0545c066118cd8"
+  },
+  {
+   "name": "Windows Security Warning as Fake GitHub Downloads Spread Password-Stealing Malware",
+   "summary": "Attackers are distributing Windows malware through fake GitHub repositories advertising game cheats, Roblox tools, cracked software, and AI applications. The 171 flagged repositories redirect users to compromised…",
+   "date": "2026-12-15T08:31:50+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Mops Stealer"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "powershell loader",
+    "fake repositories",
+    "mops stealer",
+    "infostealer",
+    "compromised websites",
+    "credential theft"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b20faf6af745604986d6059"
+  },
+  {
+   "name": "Massive RMM Malware Infrastructure With 30,000 Registered Agents Exposed",
+   "summary": "A custom remote monitoring and management malware ecosystem operating from studiogalaktika[.]com has been exposed, with over 30,000 registered agents and approximately 200 confirmed real Windows hosts across multiple…",
+   "date": "2026-12-15T08:29:53+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "WindowsServiceHost.exe",
+    "RMM.Agent.Console.exe",
+    "PhoneLinkSyncNotice.exe"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "rmm malware",
+    "windowsservicehost.exe",
+    "credential harvesting",
+    "hvnc",
+    "phonelinksyncnotice.exe",
+    "mfa bypass"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b20fa81270ba8cda99444ab"
+  },
+  {
+   "name": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+   "summary": "Official Windows installers and in-app updates for Mailbird Next email client version 4.38.2 were compromised with malware that provided unauthorized access to affected systems. The tampering affected only 64-bit…",
+   "date": "2026-12-15T08:29:38+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "broad access malware",
+    "software distribution",
+    "in-app update",
+    "windows installer tampering",
+    "mailbird next",
+    "credential theft"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b20fa72199094c94e44c8a7"
+  },
+  {
+   "name": "19 Malicious Firefox Add-ons Steal Banking Credentials From Banco do Brasil Corporate Customers",
+   "summary": "Nineteen malicious Firefox add-ons were discovered on Mozilla's official add-ons site targeting corporate customers of Banco do Brasil. The add-ons masquerade as diagnostic tools that fraudulent support personnel…",
+   "date": "2026-12-15T03:46:47+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [
+    "Brazil"
+   ],
+   "industries": [
+    "Finance"
+   ],
+   "tags": [
+    "banco do brasil",
+    "credential theft",
+    "corporate targeting",
+    "banking trojan",
+    "firefox extensions",
+    "man-in-the-browser"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b20b82780620157ee8f55a9"
+  },
+  {
+   "name": "ChatPanel RAT: From a Discord Lure to Modular JavaScript Execution",
+   "summary": "A modular JavaScript remote access trojan named ChatPanel was discovered deployed through a malicious script downloaded via Discord disguised as adult content. The malware comprises less than 1% of the overall script…",
+   "date": "2026-12-15T03:46:46+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "ChatPanel"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "modular framework",
+    "https polling",
+    "discord lure",
+    "javascript rat",
+    "code-signing certificate",
+    "windows script host"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b20b8269268f7b5f0745d67"
+  },
+  {
+   "name": "CrushFTP Exploit Leads to Data Exfiltration and INC Ransomware",
+   "summary": "In September 2025, threat actors exploited CVE-2025-54309 on a public-facing CrushFTP server through a race condition vulnerability, creating an administrative account named crushicrush. Two days later, they deployed…",
+   "date": "2026-12-15T03:46:46+00:00",
+   "author": "AlienVault",
+   "adversary": "INC Ransom",
+   "malware": [
+    "INC Ransomware",
+    "Mimikatz",
+    "DonPAPI"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "mimikatz",
+    "restic",
+    "cve-2020-1472",
+    "inc ransomware",
+    "cve-2025-54309",
+    "crushftp"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b20b826ab08ef8a13268880"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-14T21:42:55+00:00",
-  "sans": "2026-12-14T21:42:55+00:00",
-  "otx": "2026-12-14T21:42:55+00:00",
-  "urlhaus": "2026-12-14T21:42:55+00:00"
+  "threatfox": "2026-12-15T15:44:29+00:00",
+  "sans": "2026-12-15T15:44:29+00:00",
+  "otx": "2026-12-15T15:44:29+00:00",
+  "urlhaus": "2026-12-15T15:44:29+00:00"
  },
- "generated_at": "2026-12-14T21:42:55+00:00"
+ "generated_at": "2026-12-15T15:44:29+00:00"
 }
