@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2224,
-  "c2_servers": 1119,
+  "total_iocs": 2114,
+  "c2_servers": 1168,
   "families": [
    {
-    "name": "ZStealer",
-    "iocs": 228,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 121,
-    "c2": 67,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 84,
+    "iocs": 82,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Vidar",
-    "iocs": 67,
-    "c2": 52,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "AMOS",
-    "iocs": 52,
-    "c2": 1,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
-   },
-   {
     "name": "Bashlite",
-    "iocs": 34,
-    "c2": 34,
+    "iocs": 64,
+    "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.bashlite"
    },
    {
-    "name": "DanaBot",
-    "iocs": 31,
-    "c2": 1,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.danabot"
+    "name": "Vidar",
+    "iocs": 63,
+    "c2": 54,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
-    "name": "Mozi",
-    "iocs": 31,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+    "name": "Unknown Loader",
+    "iocs": 47,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "Cobalt Strike",
-    "iocs": 28,
-    "c2": 25,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+    "name": "Unknown Stealer",
+    "iocs": 44,
+    "c2": 18,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
+   {
+    "name": "Mirai",
+    "iocs": 43,
+    "c2": 7,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "AsyncRAT",
-    "iocs": 27,
-    "c2": 6,
+    "iocs": 39,
+    "c2": 20,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
+   },
+   {
+    "name": "DanaBot",
+    "iocs": 32,
+    "c2": 2,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.danabot"
+   },
+   {
+    "name": "WARDENStealer",
+    "iocs": 30,
+    "c2": 30,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 24,
+    "c2": 24,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 998,
+  "online": 933,
   "top_tags": [
    {
     "name": "github",
-    "count": 970
-   },
-   {
-    "name": "DEVPOPPER",
-    "count": 917
-   },
-   {
-    "name": "TxDataHiding",
-    "count": 756
+    "count": 823
    },
    {
     "name": "js",
-    "count": 641
+    "count": 722
    },
    {
-    "name": "py",
-    "count": 326
+    "name": "DEVPOPPER",
+    "count": 665
+   },
+   {
+    "name": "TxDataHiding",
+    "count": 562
    },
    {
     "name": "VSCode",
-    "count": 211
+    "count": 253
    },
    {
     "name": "DEVBOX",
-    "count": 50
+    "count": 132
    },
    {
-    "name": "Mozi",
-    "count": 22
+    "name": "py",
+    "count": 75
+   },
+   {
+    "name": "elf",
+    "count": 60
    }
   ]
  },
@@ -109,76 +109,86 @@
   {
    "port": 22,
    "service": "SSH",
-   "records": 254088,
-   "targets": 281,
-   "sources": 7562
+   "records": 7556,
+   "targets": 188,
+   "sources": 655
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 252539,
-   "targets": 274,
-   "sources": 5636
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 131017,
-   "targets": 265,
-   "sources": 3743
+   "records": 4706,
+   "targets": 168,
+   "sources": 527
   },
   {
    "port": 2222,
    "service": null,
-   "records": 122460,
-   "targets": 265,
-   "sources": 5102
-  },
-  {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 117161,
-   "targets": 264,
-   "sources": 2451
-  },
-  {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 114442,
-   "targets": 242,
-   "sources": 5891
-  },
-  {
-   "port": 9000,
-   "service": null,
-   "records": 104741,
-   "targets": 244,
-   "sources": 1681
-  },
-  {
-   "port": 7547,
-   "service": "Router management (TR-069)",
-   "records": 80589,
-   "targets": 231,
-   "sources": 1295
+   "records": 3997,
+   "targets": 103,
+   "sources": 586
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 71186,
-   "targets": 262,
-   "sources": 4131
+   "records": 3766,
+   "targets": 170,
+   "sources": 343
   },
   {
-   "port": 5555,
-   "service": "Android debug (ADB)",
-   "records": 60248,
-   "targets": 246,
-   "sources": 1174
+   "port": 51413,
+   "service": null,
+   "records": 3346,
+   "targets": 3,
+   "sources": 411
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 2968,
+   "targets": 146,
+   "sources": 337
+  },
+  {
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 2827,
+   "targets": 140,
+   "sources": 232
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 2816,
+   "targets": 171,
+   "sources": 459
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 2770,
+   "targets": 85,
+   "sources": 138
+  },
+  {
+   "port": 2323,
+   "service": "Telnet (alt)",
+   "records": 2718,
+   "targets": 39,
+   "sources": 50
   }
  ],
- "ports_date": "2026-12-15",
+ "ports_date": "2026-12-16",
  "diary": [
+  {
+   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
+   "url": "https://isc.sans.edu/diary/rss/33630",
+   "date": "2026-12-16T04:25:11+00:00"
+  },
+  {
+   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
+   "url": "https://isc.sans.edu/diary/rss/33628",
+   "date": "2026-12-16T00:11:40+00:00"
+  },
   {
    "title": "Apple Patches December 2026, (Tue, Dec 15th)",
    "url": "https://isc.sans.edu/diary/rss/33626",
@@ -198,16 +208,6 @@
    "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
    "url": "https://isc.sans.edu/diary/rss/33620",
    "date": "2026-12-14T02:00:02+00:00"
-  },
-  {
-   "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-   "url": "https://isc.sans.edu/diary/rss/33618",
-   "date": "2026-12-13T15:02:32+00:00"
-  },
-  {
-   "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-   "url": "https://isc.sans.edu/diary/rss/33616",
-   "date": "2026-12-11T18:57:58+00:00"
   }
  ],
  "pulses": [
@@ -498,10 +498,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-15T15:44:29+00:00",
-  "sans": "2026-12-15T15:44:29+00:00",
-  "otx": "2026-12-15T15:44:29+00:00",
-  "urlhaus": "2026-12-15T15:44:29+00:00"
+  "threatfox": "2026-12-16T07:29:33+00:00",
+  "sans": "2026-12-16T07:29:33+00:00",
+  "otx": "2026-12-16T07:29:33+00:00",
+  "urlhaus": "2026-12-16T07:29:33+00:00"
  },
- "generated_at": "2026-12-15T15:44:29+00:00"
+ "generated_at": "2026-12-16T07:29:33+00:00"
 }
