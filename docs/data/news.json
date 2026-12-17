@@ -4,6 +4,22 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+     "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-16T22:32:21+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Hostelworld data breach exposes guest bookings, contact details",
+     "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-16T21:37:40+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
      "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed…",
      "source": "The Hacker News",
@@ -44,22 +60,6 @@
      "group": "Breaches and ransomware"
     },
     {
-     "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-     "summary": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-15T20:00:03+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Trend Micro discloses data breach after NemesIIS attacks",
-     "summary": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal…",
-     "source": "BleepingComputer",
-     "date": "2026-12-15T16:00:30+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-     "group": "Breaches and ransomware"
-    },
-    {
      "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
      "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped…",
      "source": "The Hacker News",
@@ -72,6 +72,57 @@
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+     "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-16T20:42:34+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-142383"
+     ]
+    },
+    {
+     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+     "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host…",
+     "source": "The Hacker News",
+     "date": "2026-12-16T19:26:51+00:00",
+     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
+     "source": "BleepingComputer",
+     "date": "2026-12-16T19:04:36+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-131524",
+      "CVE-2026-131530"
+     ]
+    },
+    {
+     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+     "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login…",
+     "source": "The Hacker News",
+     "date": "2026-12-16T18:49:03+00:00",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-131524",
+      "CVE-2026-131530"
+     ]
+    },
+    {
+     "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+     "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-16T18:15:05+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+     "group": "Exploited right now"
+    },
     {
      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and…",
@@ -97,7 +148,10 @@
      "source": "SecurityWeek",
      "date": "2026-12-16T14:22:28+00:00",
      "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-     "group": "Exploited right now"
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-142383"
+     ]
     },
     {
      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU",
@@ -123,6 +177,7 @@
      "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
      "group": "Exploited right now",
      "alerts": [
+      "CVE-2026-120017",
       "CVE-2025-42884"
      ]
     },
@@ -134,6 +189,7 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
      "group": "Exploited right now",
      "alerts": [
+      "CVE-2026-120017",
       "CVE-2025-42884"
      ]
     },
@@ -180,14 +236,6 @@
      "date": "2026-12-15T16:10:25+00:00",
      "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-     "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS…",
-     "source": "The Hacker News",
-     "date": "2026-12-15T12:35:00+00:00",
-     "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-     "group": "Exploited right now"
     }
    ]
   },
@@ -219,14 +267,6 @@
      "group": "Malware and campaigns"
     },
     {
-     "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-     "summary": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-15T16:18:25+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
-     "group": "Malware and campaigns"
-    },
-    {
      "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
      "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important…",
      "source": "The Hacker News",
@@ -239,6 +279,14 @@
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "Resy dining reservation service taken offline after security incident",
+     "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-16T20:46:03+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
+     "group": "Other news"
+    },
     {
      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
      "summary": "A Rust-based UEFI wiper named 'RandReaper' was deployed in a destructive attack against an Israeli company, designed to erase data on fixed and removable drives while disguising the activity as a legitimate Windows…",
@@ -257,7 +305,7 @@
     },
     {
      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-     "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of…",
+     "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of…",
      "source": "The Hacker News",
      "date": "2026-12-16T12:54:08+00:00",
      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
@@ -317,38 +365,6 @@
      "source": "The Hacker News",
      "date": "2026-12-15T16:22:43+00:00",
      "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Cloud security: Credentials can be rotated, but trust can't",
-     "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how…",
-     "source": "BleepingComputer",
-     "date": "2026-12-15T15:01:11+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-     "group": "Other news"
-    },
-    {
-     "title": "Woolworths reports $180 million sales loss after cyberattacks",
-     "summary": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-15T11:14:19+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-     "group": "Other news"
-    },
-    {
-     "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-     "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your…",
-     "source": "The Hacker News",
-     "date": "2026-12-15T11:00:00+00:00",
-     "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
-     "summary": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-15T09:54:27+00:00",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
      "group": "Other news"
     }
    ]
