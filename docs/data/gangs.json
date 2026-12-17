@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T12:10:52+00:00",
+ "generated_at": "2026-12-17T17:54:12+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -4792,8 +4792,8 @@
    "description": "Medusa is a DDoS bot written in.NET 2.0. In its current incarnation its C&C protocol is based on HTTP, while its predecessor made use of IRC.",
    "aliases": [],
    "first_seen": "2021-11-03",
-   "last_seen": "2026-12-06",
-   "victims_total": 136,
+   "last_seen": "2026-12-17",
+   "victims_total": 219,
    "cves": [],
    "tools": [
     "Invoke-TheHash",
@@ -4815,12 +4815,12 @@
    "targets": {
     "countries": [
      {
-      "name": "US",
+      "name": "BR",
       "count": 16
      },
      {
-      "name": "BR",
-      "count": 6
+      "name": "US",
+      "count": 16
      },
      {
       "name": "CA",
@@ -4831,38 +4831,38 @@
       "count": 5
      },
      {
-      "name": "GB",
+      "name": "FR",
       "count": 5
      },
      {
-      "name": "FR",
-      "count": 4
+      "name": "GB",
+      "count": 5
      }
     ],
     "sectors": [
      {
-      "name": "Technology",
-      "count": 22
+      "name": "Manufacturing",
+      "count": 28
      },
      {
-      "name": "Manufacturing",
-      "count": 21
+      "name": "Technology",
+      "count": 28
+     },
+     {
+      "name": "Other",
+      "count": 18
      },
      {
       "name": "Professional Services",
       "count": 16
      },
      {
-      "name": "Other",
-      "count": 8
-     },
-     {
-      "name": "Education",
-      "count": 7
+      "name": "Agriculture and Food Production",
+      "count": 12
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 7
+      "count": 8
      }
     ]
    },
@@ -4913,11 +4913,11 @@
     },
     {
      "month": "2026-12",
-     "count": 2
+     "count": 85
     }
    ],
-   "history_size": 136,
-   "updated": "2026-12-07T09:46:53+00:00"
+   "history_size": 219,
+   "updated": "2026-12-17T17:54:12+00:00"
   },
   "PixelLeaks": {
    "name": "PixelLeaks",
@@ -6436,26 +6436,34 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "victims_total": 4,
+   "last_seen": "2026-12-17",
+   "victims_total": 9,
    "cves": [],
    "tools": [],
-   "techniques": [],
+   "techniques": [
+    "Trusted Relationship",
+    "Financial Theft",
+    "Email Accounts"
+   ],
    "links": [],
    "targets": {
     "countries": [
      {
       "name": "US",
-      "count": 4
+      "count": 9
      }
     ],
     "sectors": [
      {
       "name": "Healthcare",
-      "count": 3
+      "count": 7
      },
      {
       "name": "Financial Services",
+      "count": 1
+     },
+     {
+      "name": "Manufacturing",
       "count": 1
      }
     ]
@@ -6507,11 +6515,11 @@
     },
     {
      "month": "2026-12",
-     "count": 4
+     "count": 9
     }
    ],
-   "history_size": 4,
-   "updated": "2026-12-03T10:26:54+00:00"
+   "history_size": 9,
+   "updated": "2026-12-17T17:54:12+00:00"
   },
   "m3rx": {
    "name": "m3rx",
@@ -7545,8 +7553,8 @@
    "description": "AiLock is a ransomware operation that emerged in early 2025, marketing itself as AI-assisted ransomware using a hybrid ChaCha20/NTRUEncrypt encryption scheme and double-extortion tactics, actively recruiting affiliates and threatening regulatory reporting if ransoms are unpaid.",
    "aliases": [],
    "first_seen": "2015-04-29",
-   "last_seen": "2026-12-08",
-   "victims_total": 52,
+   "last_seen": "2026-12-17",
+   "victims_total": 54,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -7589,7 +7597,7 @@
      },
      {
       "name": "Technology",
-      "count": 10
+      "count": 11
      },
      {
       "name": "Retail & E-Commerce",
@@ -7652,11 +7660,11 @@
     },
     {
      "month": "2026-12",
-     "count": 1
+     "count": 3
     }
    ],
-   "history_size": 52,
-   "updated": "2026-12-08T20:43:53+00:00"
+   "history_size": 54,
+   "updated": "2026-12-17T17:54:12+00:00"
   },
   "ven0m": {
    "name": "ven0m",

@@ -1,6 +1,54 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-151754",
+   "date": "2026-12-17",
+   "src": "CISA",
+   "vendor": "Barracuda Networks Email Security Gateway (ESG)",
+   "vendor_name": "Barracuda Networks",
+   "product": "Email Security Gateway (ESG)",
+   "title": "Barracuda Email Security Gateway OS Command Injection Vulnerability",
+   "detail": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation may result in root-level access to the appliance.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-151754"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
+   "kev": true,
+   "epss": 0.0115,
+   "cvss": 9.2,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-154269",
+   "date": "2026-12-17",
+   "src": "CISA",
+   "vendor": "Drupal Core",
+   "vendor_name": "Drupal",
+   "product": "Core",
+   "title": "Drupal Core Missing Authorization Vulnerability",
+   "detail": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to access and disclose information that should otherwise be restricted.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-154269"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-154269",
+   "kev": true,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "source": "The Hacker News",
+     "date": "2026-12-17T07:14:15+00:00"
+    }
+   ]
+  },
+  {
    "id": "CVE-2024-3157",
    "date": "2026-12-16",
    "src": "CISA",
@@ -17,7 +65,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-3157",
    "kev": true,
-   "epss": 0.0086,
+   "epss": 0.0164,
    "cvss": 9.6,
    "sev": "critical"
   },
@@ -38,21 +86,15 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-120017",
    "kev": true,
-   "epss": 0.0044,
+   "epss": 0.0097,
    "cvss": 10.0,
    "sev": "critical",
    "news": [
     {
-     "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-     "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-12-16T11:18:31+00:00"
-    },
-    {
-     "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-     "source": "The Hacker News",
-     "date": "2026-12-16T10:24:02+00:00"
+     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-17T14:27:54+00:00"
     }
    ]
   },
@@ -73,7 +115,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-29927",
    "kev": true,
-   "epss": 0.9922,
+   "epss": 0.9921,
    "cvss": 9.1,
    "sev": "critical"
   },
@@ -94,7 +136,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-86934",
    "kev": true,
-   "epss": 0.0032,
+   "epss": 0.0081,
    "cvss": 9.1,
    "sev": "critical"
   },
@@ -115,7 +157,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58072",
    "kev": true,
-   "epss": 0.0047,
+   "epss": 0.0129,
    "cvss": 9.0,
    "sev": "critical"
   },
@@ -136,7 +178,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-58073",
    "kev": true,
-   "epss": 0.0032,
+   "epss": 0.0153,
    "cvss": 9.5,
    "sev": "critical"
   },
@@ -157,7 +199,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4123",
    "kev": true,
-   "epss": 0.974,
+   "epss": 0.9881,
    "cvss": 7.6,
    "sev": "critical"
   },
@@ -178,7 +220,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
    "kev": true,
-   "epss": 0.0077,
+   "epss": 0.0137,
    "cvss": 10.0,
    "sev": "critical"
   },
@@ -199,7 +241,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
    "kev": true,
-   "epss": 0.0246,
+   "epss": 0.0411,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -220,7 +262,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
    "kev": true,
-   "epss": 0.9487,
+   "epss": 0.9993,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -241,7 +283,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
    "kev": true,
-   "epss": 0.0247,
+   "epss": 0.0479,
    "cvss": 9.8,
    "sev": "critical",
    "news": [
@@ -282,6 +324,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
    "kev": true,
+   "epss": 0.0944,
    "cvss": 10.0,
    "sev": "critical",
    "news": [
@@ -322,7 +365,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
    "kev": true,
-   "epss": 0.7691,
+   "epss": 0.7458,
    "cvss": 7.5,
    "sev": "critical",
    "news": [
@@ -351,7 +394,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-32793",
    "kev": true,
-   "epss": 0.0119,
+   "epss": 0.019,
    "cvss": 7.5,
    "sev": "high"
   },
@@ -372,7 +415,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-26771",
    "kev": true,
-   "epss": 0.011,
+   "epss": 0.0234,
    "cvss": 7.8,
    "sev": "high"
   },
@@ -393,7 +436,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
    "kev": true,
-   "epss": 0.0037,
+   "epss": 0.0079,
    "cvss": 8.6,
    "sev": "high"
   },
@@ -414,7 +457,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-54249",
    "kev": true,
-   "epss": 0.0225,
+   "epss": 0.2463,
    "cvss": 6.5,
    "sev": "high"
   },
@@ -435,7 +478,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4576",
    "kev": true,
-   "epss": 0.0065,
+   "epss": 0.0351,
    "cvss": 6.9,
    "sev": "high"
   },
@@ -456,7 +499,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
    "kev": true,
-   "epss": 0.0389,
+   "epss": 0.1656,
    "cvss": 6.9,
    "sev": "high"
   },
@@ -477,7 +520,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
    "kev": true,
-   "epss": 0.0097,
+   "epss": 0.0196,
    "cvss": 6.1,
    "sev": "high"
   },
@@ -498,7 +541,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
    "kev": true,
-   "epss": 0.0235,
+   "epss": 0.1862,
    "cvss": 5.3,
    "sev": "high"
   },
@@ -519,7 +562,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
    "kev": true,
-   "epss": 0.0588,
+   "epss": 0.2519,
    "cvss": 5.3,
    "sev": "high"
   },
@@ -540,17 +583,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142119",
    "kev": true,
-   "epss": 0.2646,
+   "epss": 0.2841,
    "cvss": 9.8,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T15:28:51+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-123903",
@@ -569,7 +604,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-123903",
    "kev": true,
-   "epss": 0.8524,
+   "epss": 0.8556,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -590,7 +625,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
    "kev": true,
-   "epss": 0.5638,
+   "epss": 0.5948,
    "cvss": 9.1,
    "sev": "critical"
   },
@@ -653,7 +688,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-105519",
    "kev": true,
-   "epss": 0.9576,
+   "epss": 0.9857,
    "cvss": 8.1,
    "sev": "critical"
   },
@@ -695,7 +730,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142748",
    "kev": true,
-   "epss": 0.9999,
+   "epss": 0.998,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -800,7 +835,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131530",
    "kev": true,
-   "epss": 0.0997,
+   "epss": 0.1018,
    "cvss": 6.5,
    "sev": "high",
    "news": [
@@ -933,7 +968,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-87887",
    "kev": true,
-   "epss": 0.0483,
+   "epss": 0.0485,
    "cvss": 7.5,
    "sev": "high"
   },
@@ -1310,7 +1345,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
    "kev": true,
-   "epss": 0.1685,
+   "epss": 0.773,
    "cvss": 9.8,
    "sev": "critical",
    "news": [
@@ -1470,16 +1505,10 @@
    "sev": "high",
    "news": [
     {
-     "title": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-     "url": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-12-16T11:18:31+00:00"
-    },
-    {
-     "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
-     "source": "The Hacker News",
-     "date": "2026-12-16T10:24:02+00:00"
+     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-17T14:27:54+00:00"
     }
    ]
   },

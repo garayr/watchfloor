@@ -2,179 +2,179 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1900,
-  "c2_servers": 1478,
+  "total_iocs": 3355,
+  "c2_servers": 2487,
   "families": [
    {
-    "name": "Remus",
-    "iocs": 139,
-    "c2": 139,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remus"
+    "name": "AsyncRAT",
+    "iocs": 668,
+    "c2": 641,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 516,
+    "c2": 516,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "DarkComet",
+    "iocs": 162,
+    "c2": 9,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.darkcomet"
    },
    {
     "name": "Mirai",
-    "iocs": 100,
-    "c2": 9,
+    "iocs": 85,
+    "c2": 7,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "ClearFake",
-    "iocs": 58,
+    "iocs": 67,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
+    "name": "Vidar",
+    "iocs": 44,
+    "c2": 42,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
+    "name": "GCleaner",
+    "iocs": 41,
+    "c2": 2,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.gcleaner"
+   },
+   {
     "name": "Mozi",
-    "iocs": 42,
+    "iocs": 35,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
-    "name": "Vidar",
-    "iocs": 40,
-    "c2": 38,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
     "name": "Agent Tesla",
-    "iocs": 35,
-    "c2": 35,
+    "iocs": 34,
+    "c2": 34,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.agent_tesla"
    },
    {
-    "name": "Sliver",
-    "iocs": 33,
-    "c2": 33,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver"
-   },
-   {
-    "name": "Cobalt Strike",
-    "iocs": 31,
-    "c2": 31,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
     "name": "Remcos",
-    "iocs": 31,
-    "c2": 31,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
-   },
-   {
-    "name": "IClickFix",
     "iocs": 27,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
+    "c2": 27,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 989,
+  "online": 980,
   "top_tags": [
    {
-    "name": "github",
-    "count": 874
+    "name": "DEVPOPPER",
+    "count": 906
    },
    {
-    "name": "DEVPOPPER",
-    "count": 872
+    "name": "github",
+    "count": 774
    },
    {
     "name": "js",
-    "count": 743
+    "count": 769
    },
    {
     "name": "TxDataHiding",
-    "count": 602
-   },
-   {
-    "name": "VSCode",
-    "count": 270
+    "count": 642
    },
    {
     "name": "py",
-    "count": 129
+    "count": 137
+   },
+   {
+    "name": "VSCode",
+    "count": 132
    },
    {
     "name": "Mozi",
-    "count": 90
+    "count": 35
    },
    {
     "name": "elf",
-    "count": 10
+    "count": 29
    }
   ]
  },
  "ports": [
   {
-   "port": 22,
-   "service": "SSH",
-   "records": 19727,
-   "targets": 192,
-   "sources": 656
-  },
-  {
    "port": 23,
    "service": "Telnet",
-   "records": 6162,
-   "targets": 161,
-   "sources": 458
+   "records": 342155,
+   "targets": 269,
+   "sources": 6482
+  },
+  {
+   "port": 22,
+   "service": "SSH",
+   "records": 278232,
+   "targets": 284,
+   "sources": 6844
   },
   {
    "port": 2222,
    "service": null,
-   "records": 4190,
-   "targets": 126,
-   "sources": 634
-  },
-  {
-   "port": 2323,
-   "service": "Telnet (alt)",
-   "records": 3527,
-   "targets": 35,
-   "sources": 39
-  },
-  {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 3115,
-   "targets": 160,
-   "sources": 391
-  },
-  {
-   "port": 9000,
-   "service": null,
-   "records": 2696,
-   "targets": 164,
-   "sources": 270
+   "records": 137486,
+   "targets": 271,
+   "sources": 3981
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 2636,
-   "targets": 146,
-   "sources": 330
+   "records": 122150,
+   "targets": 269,
+   "sources": 3563
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 116980,
+   "targets": 246,
+   "sources": 5475
   },
   {
    "port": 8000,
    "service": "Web (alt)",
-   "records": 2381,
-   "targets": 128,
-   "sources": 216
+   "records": 104615,
+   "targets": 267,
+   "sources": 2361
   },
   {
-   "port": 51413,
+   "port": 2323,
+   "service": "Telnet (alt)",
+   "records": 103783,
+   "targets": 236,
+   "sources": 1009
+  },
+  {
+   "port": 443,
+   "service": "Web (HTTPS)",
+   "records": 89267,
+   "targets": 268,
+   "sources": 6209
+  },
+  {
+   "port": 9000,
    "service": null,
-   "records": 2203,
-   "targets": 10,
-   "sources": 399
+   "records": 87514,
+   "targets": 252,
+   "sources": 1840
   },
   {
-   "port": 7547,
-   "service": "Router management (TR-069)",
-   "records": 1819,
-   "targets": 81,
-   "sources": 125
+   "port": 7680,
+   "service": null,
+   "records": 73484,
+   "targets": 34,
+   "sources": 2927
   }
  ],
  "ports_date": "2026-12-17",
@@ -211,6 +211,162 @@
   }
  ],
  "pulses": [
+  {
+   "name": "From Cobalt Strike hunting for BeaconBeagle to Emperador ransomware",
+   "summary": "Emperador is a ransomware-as-a-service operation active since at least August 2026. A hunting methodology beginning with default Cobalt Strike 404 responses and forgotten certificate fields led to discovery of a Linux…",
+   "date": "2026-12-17T13:06:58+00:00",
+   "author": "AlienVault",
+   "adversary": "Emperador",
+   "malware": [
+    "Emperador",
+    "Cobalt Strike - S0154"
+   ],
+   "countries": [
+    "United States of America",
+    "Argentina",
+    "Belgium",
+    "Brazil",
+    "Italy",
+    "Philippines"
+   ],
+   "industries": [
+    "Energy",
+    "Technology",
+    "Government",
+    "Healthcare",
+    "Transportation",
+    "Manufacturing"
+   ],
+   "tags": [
+    "emperador",
+    "windows-encryptor",
+    "rust",
+    "ransomware-as-a-service",
+    "vm-evasion",
+    "leak-site"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b23de72989677189c228102"
+  },
+  {
+   "name": "Shellpanel: GitHub CI Hijacked to Exploit CVE-2026-41940",
+   "summary": "The Shellpanel campaign hijacks GitHub CI/CD infrastructure to conduct large-scale internet scanning operations. Attackers compromised 937 repositories across 772 GitHub accounts, deploying malicious workflows and…",
+   "date": "2026-12-17T13:06:57+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "TOOLKIT v2"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "shellpanel",
+    "credential harvesting",
+    "toolkit v2",
+    "cpanel exploitation",
+    "internet scanning",
+    "cve-2026-33725"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b23de7182f42fa4eb6982d9"
+  },
+  {
+   "name": "FortiWeb CVE-2026-142383 Exploited Days After Disclosure",
+   "summary": "Attackers are actively exploiting CVE-2026-142383, a critical authentication bypass vulnerability in Fortinet FortiWeb web UI with CVSS 9.8, disclosed and patched on December 9. Exploitation began on December 15, just…",
+   "date": "2026-12-17T13:06:57+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "authentication bypass",
+    "internal network access",
+    "cve-2026-142383",
+    "path traversal",
+    "waf compromise",
+    "credential theft"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b23de713779f9f8eddce395"
+  },
+  {
+   "name": "WA Extractor and WA Sync: Inside a large-scale WhatsApp account-theft operation in Asia Pacific",
+   "summary": "A large-scale WhatsApp account-theft operation targeting small and medium businesses across Asia-Pacific, particularly Southeast Asia, has been active since February 2026. Attackers distribute fake business documents…",
+   "date": "2026-12-17T13:00:55+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "WA Extractor",
+    "WA Sync",
+    "Winos 4.0",
+    "10FXRAT"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "session hijacking",
+    "business email compromise",
+    "10fxrat",
+    "winos 4.0",
+    "credential theft",
+    "whatsapp account theft"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b23dd077e484e522dd97f2f"
+  },
+  {
+   "name": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
+   "summary": "WhiteArmor emerged in October 2026 as a data extortion group targeting organizations across multiple sectors and continents, including high-profile victims like Maersk and Foxconn. Analysis of their affiliate panel…",
+   "date": "2026-12-17T13:00:54+00:00",
+   "author": "AlienVault",
+   "adversary": "Whitearmor",
+   "malware": [
+    "WhiteArmor"
+   ],
+   "countries": [
+    "Brazil",
+    "Colombia",
+    "Curaçao"
+   ],
+   "industries": [
+    "Transportation",
+    "Logistics",
+    "Manufacturing",
+    "Healthcare",
+    "Technology",
+    "Government"
+   ],
+   "tags": [
+    "rust encryptor",
+    "edr evasion",
+    "whitearmor",
+    "data extortion",
+    "cve-2025-60349",
+    "affiliate panel"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b23dd0641bfb1e4ca773bb6"
+  },
+  {
+   "name": "GhostWaves and GHOSTBLADE: How Coruna and DarkSword Evolved into Multi-Chain iOS Delivery Hubs",
+   "summary": "Between October 29 and December 14, 2026, threat actors consolidated Coruna and DarkSword iOS exploit infrastructure into unified multi-chain delivery hubs capable of simultaneously serving multiple exploit families…",
+   "date": "2026-12-17T09:19:13+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Coruna",
+    "DarkSword",
+    "GhostWave",
+    "GHOSTBLADE"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "exploit kit",
+    "ghostwave",
+    "ghostblade",
+    "webkit rce",
+    "coruna",
+    "darksword"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b23a911ca014c2d393fc0e8"
+  },
   {
    "name": "Iran-Linked Hackers Target Israeli Defense-Linked Firm With RandReaper UEFI Wiper",
    "summary": "Suspected Iran-aligned hackers deployed RandReaper, a novel data wiper, across multiple computers at an Israeli construction and device manufacturing company in late March 2026. The malware was designed to erase drives…",
@@ -359,166 +515,13 @@
     "supper"
    ],
    "url": "https://otx.alienvault.com/pulse/6b22aaf38bbf60831a3db97b"
-  },
-  {
-   "name": "Operation Fake Badge: From GitHub-Hosted Lures to Remote Access Infrastructure",
-   "summary": "This investigation uncovers a phishing campaign delivering SimpleHelp remote access clients through GitHub accounts using Hebrew-language lures and police-themed filenames. The activity, tracked as Operation Fake Badge…",
-   "date": "2026-12-16T15:14:58+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "SimpleHelp",
-    "AsyncRAT"
-   ],
-   "countries": [
-    "United States of America",
-    "Israel"
-   ],
-   "industries": [],
-   "tags": [
-    "police impersonation",
-    "invoice theme",
-    "github abuse",
-    "asyncrat",
-    "simplehelp",
-    "israel targeting"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b22aaf228bb32db648dd023"
-  },
-  {
-   "name": "Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing",
-   "summary": "Between November 2025 and September 2026, TA393 conducted highly targeted credential phishing operations against government, energy, and finance sectors in the United Arab Emirates and Saudi Arabia. The threat actor…",
-   "date": "2026-12-16T11:00:57+00:00",
-   "author": "AlienVault",
-   "adversary": "TA393",
-   "malware": [
-    "EvilGinx"
-   ],
-   "countries": [
-    "Saudi Arabia",
-    "United Arab Emirates"
-   ],
-   "industries": [
-    "Government",
-    "Energy",
-    "Finance"
-   ],
-   "tags": [
-    "saudi arabia",
-    "credential phishing",
-    "bahamut",
-    "evilginx",
-    "gulf region",
-    "espionage"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b226f697c16137b422956e5"
-  },
-  {
-   "name": "COBA autumn campaign against Ukraine",
-   "summary": "Between September and December 2026, Ukrainian organizations in defense and government sectors were targeted through a sophisticated multi-stage infection chain. Phishing emails delivered archives containing VBS scripts…",
-   "date": "2026-12-16T11:00:55+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Cobalt Strike - S0154",
-    "BSF RAT"
-   ],
-   "countries": [
-    "Ukraine"
-   ],
-   "industries": [
-    "Defense",
-    "Government"
-   ],
-   "tags": [
-    "powershell evolution",
-    "dll sideloading",
-    "ai-generated code",
-    "coba",
-    "bsf rat",
-    "websocket implant"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b226f675945930602e8bfe5"
-  },
-  {
-   "name": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-   "summary": "Microsoft is tracking active exploitation of two critical vulnerabilities affecting ASP.NET and Internet Information Services. CVE-2026-142748 (NemesIIS) is a remote code execution vulnerability in ASP.NET runtime…",
-   "date": "2026-12-16T10:19:40+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "ARTEX",
-    "NemesIIS"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "cve-2026-142748",
-    "iis",
-    "self-propagating worm",
-    "cve-2026-105519",
-    "asp.net",
-    "nemesiis"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2265bc8f621f89cfbb5f3d"
-  },
-  {
-   "name": "Beware of phishing emails being circulated to disguise themselves as requests to verify shipping documents related to maritime transport",
-   "summary": "A phishing campaign has been identified targeting recipients with emails posing as requests to verify maritime shipping documents. The emails contain malicious XLS attachments disguised as freight transport documents…",
-   "date": "2026-12-16T08:23:04+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Remcos"
-   ],
-   "countries": [],
-   "industries": [
-    "Transportation"
-   ],
-   "tags": [
-    "ole object",
-    "powershell",
-    "remcos rat",
-    "maritime transport",
-    "phishing",
-    "credential theft"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b224a688fa86fb7842735ae"
-  },
-  {
-   "name": "Tracing Contagious Interview's Git and ClickFix attacks to the same OtterCandy infrastructure",
-   "summary": "North Korean-linked attackers are distributing malicious repositories through fake job offers that execute code via Git clean filters when read-only commands like git status are run. The attack delivers OtterCandy, a…",
-   "date": "2026-12-15T16:47:44+00:00",
-   "author": "AlienVault",
-   "adversary": "Contagious Interview",
-   "malware": [
-    "OtterCandy",
-    "BeaverTail",
-    "OtterCookie",
-    "RATatouille",
-    "NetSupport Manager"
-   ],
-   "countries": [],
-   "industries": [
-    "Technology",
-    "Finance"
-   ],
-   "tags": [
-    "cryptocurrency theft",
-    "ratatouille",
-    "smart contract c2",
-    "etherhiding",
-    "ottercookie",
-    "developer targeting"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b216f30348311ba39a701fb"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-17T12:10:52+00:00",
-  "sans": "2026-12-17T12:10:52+00:00",
-  "otx": "2026-12-17T12:10:52+00:00",
-  "urlhaus": "2026-12-17T12:10:52+00:00"
+  "threatfox": "2026-12-17T17:54:12+00:00",
+  "sans": "2026-12-17T17:54:12+00:00",
+  "otx": "2026-12-17T17:54:12+00:00",
+  "urlhaus": "2026-12-17T17:54:12+00:00"
  },
- "generated_at": "2026-12-17T12:10:52+00:00"
+ "generated_at": "2026-12-17T17:54:12+00:00"
 }
