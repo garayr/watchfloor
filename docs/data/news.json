@@ -4,6 +4,22 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+     "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on…",
+     "source": "SecurityWeek",
+     "date": "2026-12-17T10:54:33+00:00",
+     "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+     "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases…",
+     "source": "The Hacker News",
+     "date": "2026-12-17T08:01:26+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
      "source": "BleepingComputer",
@@ -42,36 +58,81 @@
      "date": "2026-12-16T12:30:20+00:00",
      "url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-     "summary": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T08:29:14+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Insurance giant MetLife discloses breach of groups benefits portals",
-     "summary": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T07:19:18+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-     "summary": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped…",
-     "source": "The Hacker News",
-     "date": "2026-12-15T14:27:17+00:00",
-     "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+     "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability…",
+     "source": "SecurityWeek",
+     "date": "2026-12-17T11:53:15+00:00",
+     "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-145705"
+     ]
+    },
+    {
+     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+     "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-17T11:19:46+00:00",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+     "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek.",
+     "source": "SecurityWeek",
+     "date": "2026-12-17T10:37:49+00:00",
+     "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-131524"
+     ]
+    },
+    {
+     "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+     "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-17T10:00:00+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+     "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances…",
+     "source": "The Hacker News",
+     "date": "2026-12-17T08:36:28+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+     "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site…",
+     "source": "The Hacker News",
+     "date": "2026-12-17T07:14:15+00:00",
+     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-136716",
+      "CVE-2026-132165"
+     ]
+    },
+    {
+     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+     "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the…",
+     "source": "The Hacker News",
+     "date": "2026-12-17T05:16:22+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-142383"
+     ]
+    },
     {
      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
      "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
@@ -192,56 +253,20 @@
       "CVE-2026-120017",
       "CVE-2025-42884"
      ]
-    },
-    {
-     "title": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-     "summary": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-16T09:30:43+00:00",
-     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-     "summary": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on…",
-     "source": "SecurityWeek",
-     "date": "2026-12-16T08:18:44+00:00",
-     "url": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-     "summary": "A flaw in Oracle Database allows an attacker to run operating-system commands on the server that hosts it, with network access to the database but no account on the database. Oracle fixed the flaw yesterday in its…",
-     "source": "The Hacker News",
-     "date": "2026-12-16T06:26:32+00:00",
-     "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
-     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added two critical security flaws impacting VMware vCenter and ONLYOFFICE Workspace to its Known Exploited Vulnerabilities (KEV) catalog…",
-     "source": "The Hacker News",
-     "date": "2026-12-16T05:46:48+00:00",
-     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-142119",
-      "CVE-2026-123903"
-     ]
-    },
-    {
-     "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-     "summary": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about…",
-     "source": "The Hacker News",
-     "date": "2026-12-15T16:10:25+00:00",
-     "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
-     "group": "Exploited right now"
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+     "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi…",
+     "source": "The Hacker News",
+     "date": "2026-12-17T08:30:11+00:00",
+     "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
      "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled…",
@@ -257,20 +282,20 @@
      "date": "2026-12-16T15:16:11+00:00",
      "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
      "group": "Malware and campaigns"
-    },
-    {
-     "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-     "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important…",
-     "source": "The Hacker News",
-     "date": "2026-12-15T12:40:00+00:00",
-     "url": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-     "group": "Malware and campaigns"
     }
    ]
   },
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+     "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between…",
+     "source": "The Hacker News",
+     "date": "2026-12-17T08:47:35+00:00",
+     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
+     "group": "Other news"
+    },
     {
      "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
      "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
@@ -328,14 +353,6 @@
      "group": "Other news"
     },
     {
-     "title": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-     "summary": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on…",
-     "source": "SecurityWeek",
-     "date": "2026-12-16T11:08:31+00:00",
-     "url": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/",
-     "group": "Other news"
-    },
-    {
      "title": "Microsoft fixes Windows Hello issues caused by December updates",
      "summary": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
      "source": "BleepingComputer",
@@ -357,14 +374,6 @@
      "source": "The Hacker News",
      "date": "2026-12-16T07:14:09+00:00",
      "url": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-     "summary": "Cybersecurity researchers have identified a software supply chain attack targeting the \"bex-co/bex\" repository to exfiltrate secrets through GitHub Actions build logs. The malicious commits made to the repository \"plant…",
-     "source": "The Hacker News",
-     "date": "2026-12-15T16:22:43+00:00",
-     "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
      "group": "Other news"
     }
    ]

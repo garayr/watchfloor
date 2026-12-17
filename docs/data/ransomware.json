@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-17T05:45:07+00:00",
+ "generated_at": "2026-12-17T12:10:52+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
  "by_group": [
   {
    "name": "2027 Dataleaks",
-   "count": 57
+   "count": 52
   },
   {
    "name": "N0n",
@@ -25,16 +25,16 @@
    "count": 3
   },
   {
-   "name": "Whitearmor",
-   "count": 1
+   "name": "EndZone",
+   "count": 2
   },
   {
-   "name": "incransom",
-   "count": 1
+   "name": "Vortex",
+   "count": 2
   },
   {
-   "name": "play",
-   "count": 1
+   "name": "rhysida",
+   "count": 2
   }
  ],
  "by_sector": [
@@ -51,28 +51,28 @@
    "count": 8
   },
   {
-   "name": "Retail & E-Commerce",
-   "count": 6
-  },
-  {
    "name": "Financial Services",
    "count": 5
   },
   {
+   "name": "Retail & E-Commerce",
+   "count": 5
+  },
+  {
    "name": "Government & Defense",
-   "count": 3
+   "count": 4
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 51,
+   "count": 49,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "GB",
-   "count": 10,
+   "count": 9,
    "lat": 51.5,
    "lon": -0.1
   },
@@ -101,22 +101,10 @@
    "lon": 2.35
   },
   {
-   "code": "CH",
-   "count": 2,
-   "lat": 46.9,
-   "lon": 7.4
-  },
-  {
    "code": "DE",
    "count": 2,
    "lat": 50.1,
    "lon": 8.7
-  },
-  {
-   "code": "DK",
-   "count": 2,
-   "lat": 55.7,
-   "lon": 12.6
   },
   {
    "code": "FI",
@@ -137,10 +125,28 @@
    "lon": 54.4
   },
   {
+   "code": "CH",
+   "count": 1,
+   "lat": 46.9,
+   "lon": 7.4
+  },
+  {
    "code": "CO",
    "count": 1,
    "lat": 4.7,
    "lon": -74.1
+  },
+  {
+   "code": "DK",
+   "count": 1,
+   "lat": 55.7,
+   "lon": 12.6
+  },
+  {
+   "code": "ES",
+   "count": 1,
+   "lat": 40.4,
+   "lon": -3.7
   },
   {
    "code": "GR",
@@ -173,6 +179,12 @@
    "lon": -9.1
   },
   {
+   "code": "RU",
+   "count": 1,
+   "lat": 55.75,
+   "lon": 37.6
+  },
+  {
    "code": "SE",
    "count": 1,
    "lat": 59.3,
@@ -186,6 +198,60 @@
   }
  ],
  "victims": [
+  {
+   "victim": "rt-pitanie.ru",
+   "group": "Gorgona",
+   "date": "2026-12-17T06:22:56+00:00",
+   "attack_date": "2026-12-17",
+   "country": "RU",
+   "sector": "Agriculture and Food Production",
+   "url": "https://www.ransomware.live/id/cnQtcGl0YW5pZS5ydUBHb3Jnb25h"
+  },
+  {
+   "victim": "Measurement Inc",
+   "group": "EndZone",
+   "date": "2026-12-17T06:21:54+00:00",
+   "attack_date": "2026-12-17",
+   "country": null,
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/TWVhc3VyZW1lbnQgSW5jQEVuZFpvbmU="
+  },
+  {
+   "victim": "***law.com",
+   "group": "EndZone",
+   "date": "2026-12-17T06:21:34+00:00",
+   "attack_date": "2026-12-17",
+   "country": null,
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/KioqbGF3LmNvbUBFbmRab25l"
+  },
+  {
+   "victim": "Chesterfield Township",
+   "group": "rhysida",
+   "date": "2026-12-17T06:09:09+00:00",
+   "attack_date": "2026-12-17",
+   "country": null,
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwQHJoeXNpZGE="
+  },
+  {
+   "victim": "Catalyst MedTech",
+   "group": "Vortex",
+   "date": "2026-12-17T02:28:36+00:00",
+   "attack_date": "2026-12-17",
+   "country": null,
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2F0YWx5c3QgTWVkVGVjaEBWb3J0ZXg="
+  },
+  {
+   "victim": "Grifols",
+   "group": "Vortex",
+   "date": "2026-12-17T02:28:03+00:00",
+   "attack_date": "2026-12-17",
+   "country": "ES",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/R3JpZm9sc0BWb3J0ZXg="
+  },
   {
    "victim": "Philippine British Assurance",
    "group": "thegentlemen",
@@ -664,15 +730,6 @@
    "url": "https://www.ransomware.live/id/aW50ZXJzb2x1dGlvbnMuY29tQDIwMjcgRGF0YWxlYWtz"
   },
   {
-   "victim": "R&F Property Australia",
-   "group": "incransom",
-   "date": "2026-12-16T18:23:23+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/UiZGIFByb3BlcnR5IEF1c3RyYWxpYUBpbmNyYW5zb20="
-  },
-  {
    "victim": "Company #404",
    "group": "N0n",
    "date": "2026-12-16T18:08:12+00:00",
@@ -1040,51 +1097,6 @@
    "country": "US",
    "sector": "Technology",
    "url": "https://www.ransomware.live/id/Y2hhbm5lbHBhcnRuZXJzLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "cheservices.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T16:58:00+00:00",
-   "attack_date": "2026-12-16",
-   "country": "CH",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Y2hlc2VydmljZXMuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "clarionsolicitors.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T16:57:36+00:00",
-   "attack_date": "2026-12-16",
-   "country": "GB",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Y2xhcmlvbnNvbGljaXRvcnMuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "CNY Fertility",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T16:57:13+00:00",
-   "attack_date": "2026-12-16",
-   "country": null,
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/Q05ZIEZlcnRpbGl0eUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "complete-care.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T16:56:40+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/Y29tcGxldGUtY2FyZS5jb21AMjAyNyBEYXRhbGVha3M="
-  },
-  {
-   "victim": "cphcorp.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T16:56:03+00:00",
-   "attack_date": "2026-12-16",
-   "country": "DK",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/Y3BoY29ycC5jb21AMjAyNyBEYXRhbGVha3M="
   }
  ]
 }
