@@ -17,6 +17,22 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Booking.com warns of third-party breach exposing ID verification data",
+     "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-17T20:19:23+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Redis suffers security breach exposing customer database backups",
+     "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-17T19:24:00+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
      "summary": "NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service. ThreatLocker examines how organizations can investigate potential…",
      "source": "BleepingComputer",
@@ -79,20 +95,36 @@
      "date": "2026-12-16T21:37:40+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-     "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed…",
-     "source": "The Hacker News",
-     "date": "2026-12-16T16:56:17+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+     "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js…",
+     "source": "The Hacker News",
+     "date": "2026-12-17T19:48:21+00:00",
+     "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+     "summary": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather…",
+     "source": "The Hacker News",
+     "date": "2026-12-17T18:55:47+00:00",
+     "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
+     "summary": "The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws. The post PHP Security Updates Resolve Critical Code Execution Vulnerabilities appeared first on…",
+     "source": "SecurityWeek",
+     "date": "2026-12-17T18:35:51+00:00",
+     "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
+     "group": "Exploited right now"
+    },
     {
      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
      "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
@@ -208,35 +240,12 @@
      ]
     },
     {
-     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-     "summary": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T20:42:34+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-142383"
-     ]
-    },
-    {
      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host…",
      "source": "The Hacker News",
      "date": "2026-12-16T19:26:51+00:00",
      "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-     "summary": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected…",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T19:04:36+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-131524",
-      "CVE-2026-131530"
-     ]
     },
     {
      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
@@ -248,17 +257,6 @@
      "alerts": [
       "CVE-2026-131524",
       "CVE-2026-131530"
-     ]
-    },
-    {
-     "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-     "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on…",
-     "source": "SecurityWeek",
-     "date": "2026-12-16T14:22:28+00:00",
-     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-142383"
      ]
     }
    ]
@@ -296,14 +294,6 @@
      "source": "The Hacker News",
      "date": "2026-12-16T17:00:55+00:00",
      "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
-     "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two…",
-     "source": "The Hacker News",
-     "date": "2026-12-16T15:16:11+00:00",
-     "url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
      "group": "Malware and campaigns"
     }
    ]

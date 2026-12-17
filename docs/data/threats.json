@@ -2,20 +2,26 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 3355,
-  "c2_servers": 2487,
+  "total_iocs": 4012,
+  "c2_servers": 2577,
   "families": [
-   {
-    "name": "AsyncRAT",
-    "iocs": 668,
-    "c2": 641,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
-   },
    {
     "name": "Cobalt Strike",
     "iocs": 516,
     "c2": 516,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "AsyncRAT",
+    "iocs": 473,
+    "c2": 446,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
+   },
+   {
+    "name": "IClickFix",
+    "iocs": 471,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    },
    {
     "name": "DarkComet",
@@ -24,21 +30,21 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.darkcomet"
    },
    {
-    "name": "Mirai",
-    "iocs": 85,
-    "c2": 7,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 67,
+    "iocs": 70,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
+    "name": "Mirai",
+    "iocs": 70,
+    "c2": 6,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
     "name": "Vidar",
-    "iocs": 44,
-    "c2": 42,
+    "iocs": 54,
+    "c2": 47,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
@@ -48,60 +54,54 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.gcleaner"
    },
    {
-    "name": "Mozi",
-    "iocs": 35,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
     "name": "Agent Tesla",
     "iocs": 34,
     "c2": 34,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.agent_tesla"
    },
    {
-    "name": "Remcos",
-    "iocs": 27,
-    "c2": 27,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+    "name": "Unknown Stealer",
+    "iocs": 32,
+    "c2": 24,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 980,
+  "online": 988,
   "top_tags": [
    {
-    "name": "DEVPOPPER",
-    "count": 906
+    "name": "github",
+    "count": 837
    },
    {
-    "name": "github",
-    "count": 774
+    "name": "DEVPOPPER",
+    "count": 836
    },
    {
     "name": "js",
-    "count": 769
+    "count": 742
    },
    {
     "name": "TxDataHiding",
-    "count": 642
-   },
-   {
-    "name": "py",
-    "count": 137
+    "count": 680
    },
    {
     "name": "VSCode",
-    "count": 132
+    "count": 156
    },
    {
-    "name": "Mozi",
-    "count": 35
+    "name": "ua-wget",
+    "count": 100
+   },
+   {
+    "name": "py",
+    "count": 94
    },
    {
     "name": "elf",
-    "count": 29
+    "count": 88
    }
   ]
  },
@@ -518,10 +518,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-17T17:54:12+00:00",
-  "sans": "2026-12-17T17:54:12+00:00",
-  "otx": "2026-12-17T17:54:12+00:00",
-  "urlhaus": "2026-12-17T17:54:12+00:00"
+  "threatfox": "2026-12-17T21:40:05+00:00",
+  "sans": "2026-12-17T21:40:05+00:00",
+  "otx": "2026-12-17T21:40:05+00:00",
+  "urlhaus": "2026-12-17T21:40:05+00:00"
  },
- "generated_at": "2026-12-17T17:54:12+00:00"
+ "generated_at": "2026-12-17T21:40:05+00:00"
 }

@@ -22,6 +22,26 @@
    "sev": "critical"
   },
   {
+   "id": "CVE-2026-133146",
+   "date": "2026-12-17",
+   "src": "CISA",
+   "vendor": "Ping Identity PingAM",
+   "vendor_name": "Ping Identity",
+   "product": "PingAM",
+   "title": "Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
+   "detail": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-20",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-133146"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
+   "kev": true,
+   "cvss": 9.5,
+   "sev": "critical"
+  },
+  {
    "id": "CVE-2026-154269",
    "date": "2026-12-17",
    "src": "CISA",
@@ -292,18 +312,6 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
      "source": "The Hacker News",
      "date": "2026-12-17T05:16:22+00:00"
-    },
-    {
-     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T20:42:34+00:00"
-    },
-    {
-     "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-     "source": "SecurityWeek",
-     "date": "2026-12-16T14:22:28+00:00"
     }
    ]
   },
@@ -333,12 +341,6 @@
      "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
      "source": "SecurityWeek",
      "date": "2026-12-17T10:37:49+00:00"
-    },
-    {
-     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T19:04:36+00:00"
     },
     {
      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
@@ -839,12 +841,6 @@
    "cvss": 6.5,
    "sev": "high",
    "news": [
-    {
-     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T19:04:36+00:00"
-    },
     {
      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
