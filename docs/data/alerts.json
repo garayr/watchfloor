@@ -162,6 +162,48 @@
    "sev": "critical"
   },
   {
+   "id": "CVE-2025-46337",
+   "date": "2026-12-16",
+   "src": "CISA",
+   "vendor": "ADOdb ADOdb",
+   "vendor_name": "ADOdb",
+   "product": "ADOdb",
+   "title": "ADOdb SQL Injection Vulnerability",
+   "detail": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "cves": [
+    "CVE-2025-46337"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
+   "kev": true,
+   "epss": 0.0077,
+   "cvss": 10.0,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2024-38474",
+   "date": "2026-12-16",
+   "src": "CISA",
+   "vendor": "Apache HTTP Server",
+   "vendor_name": "Apache",
+   "product": "HTTP Server",
+   "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
+   "detail": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "cves": [
+    "CVE-2024-38474"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
+   "kev": true,
+   "epss": 0.0246,
+   "cvss": 9.8,
+   "sev": "critical"
+  },
+  {
    "id": "CVE-2022-0342",
    "date": "2026-12-16",
    "src": "CISA",
@@ -179,7 +221,77 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-0342",
    "kev": true,
    "epss": 0.9487,
+   "cvss": 9.8,
    "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-142383",
+   "date": "2026-12-16",
+   "src": "CISA",
+   "vendor": "Fortinet FortiWeb",
+   "vendor_name": "Fortinet",
+   "product": "FortiWeb",
+   "title": "Fortinet FortiWeb Path Traversal Vulnerability",
+   "detail": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-142383"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
+   "kev": true,
+   "epss": 0.0247,
+   "cvss": 9.8,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
+     "source": "BleepingComputer",
+     "date": "2026-12-16T20:42:34+00:00"
+    },
+    {
+     "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
+     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
+     "source": "SecurityWeek",
+     "date": "2026-12-16T14:22:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-131524",
+   "date": "2026-12-16",
+   "src": "CISA",
+   "vendor": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "vendor_name": "Cisco",
+   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
+   "detail": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-19",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-131524"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
+   "kev": true,
+   "cvss": 10.0,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-16T19:04:36+00:00"
+    },
+    {
+     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+     "source": "The Hacker News",
+     "date": "2026-12-16T18:49:03+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2026-145705",
@@ -199,6 +311,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145705",
    "kev": true,
    "epss": 0.7691,
+   "cvss": 7.5,
    "sev": "critical"
   },
   {
@@ -324,46 +437,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-4388",
    "kev": true,
    "epss": 0.0389,
-   "sev": "high"
-  },
-  {
-   "id": "CVE-2025-46337",
-   "date": "2026-12-16",
-   "src": "CISA",
-   "vendor": "ADOdb ADOdb",
-   "vendor_name": "ADOdb",
-   "product": "ADOdb",
-   "title": "ADOdb SQL Injection Vulnerability",
-   "detail": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "cves": [
-    "CVE-2025-46337"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2025-46337",
-   "kev": true,
-   "epss": 0.0077,
-   "sev": "high"
-  },
-  {
-   "id": "CVE-2024-38474",
-   "date": "2026-12-16",
-   "src": "CISA",
-   "vendor": "Apache HTTP Server",
-   "vendor_name": "Apache",
-   "product": "HTTP Server",
-   "title": "Apache HTTP Server Improper Encoding or Escaping of Output Vulnerability",
-   "detail": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "cves": [
-    "CVE-2024-38474"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-38474",
-   "kev": true,
-   "epss": 0.0246,
+   "cvss": 6.9,
    "sev": "high"
   },
   {
@@ -384,6 +458,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-25608",
    "kev": true,
    "epss": 0.0097,
+   "cvss": 6.1,
    "sev": "high"
   },
   {
@@ -404,6 +479,7 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2024-37152",
    "kev": true,
    "epss": 0.0235,
+   "cvss": 5.3,
    "sev": "high"
   },
   {
@@ -424,74 +500,8 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-45648",
    "kev": true,
    "epss": 0.0588,
+   "cvss": 5.3,
    "sev": "high"
-  },
-  {
-   "id": "CVE-2026-142383",
-   "date": "2026-12-16",
-   "src": "CISA",
-   "vendor": "Fortinet FortiWeb",
-   "vendor_name": "Fortinet",
-   "product": "FortiWeb",
-   "title": "Fortinet FortiWeb Path Traversal Vulnerability",
-   "detail": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-142383"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-142383",
-   "kev": true,
-   "epss": 0.0247,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T20:42:34+00:00"
-    },
-    {
-     "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack",
-     "url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-     "source": "SecurityWeek",
-     "date": "2026-12-16T14:22:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "CVE-2026-131524",
-   "date": "2026-12-16",
-   "src": "CISA",
-   "vendor": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "vendor_name": "Cisco",
-   "product": "Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-   "title": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software Heap-based Buffer Overflow Vulnerability",
-   "detail": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-12-19",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-131524"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-131524",
-   "kev": true,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T19:04:36+00:00"
-    },
-    {
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-     "source": "The Hacker News",
-     "date": "2026-12-16T18:49:03+00:00"
-    }
-   ]
   },
   {
    "id": "CVE-2026-142119",
