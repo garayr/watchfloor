@@ -102,6 +102,34 @@
    "group": "Exploited right now",
    "items": [
     {
+     "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+     "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T05:21:43+00:00",
+     "url": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+     "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T05:21:26+00:00",
+     "url": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+     "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T05:18:19+00:00",
+     "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-123903",
+      "CVE-2026-123890"
+     ]
+    },
+    {
      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
      "summary": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js…",
      "source": "The Hacker News",
@@ -238,26 +266,6 @@
      "alerts": [
       "CVE-2026-142383"
      ]
-    },
-    {
-     "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-     "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host…",
-     "source": "The Hacker News",
-     "date": "2026-12-16T19:26:51+00:00",
-     "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login…",
-     "source": "The Hacker News",
-     "date": "2026-12-16T18:49:03+00:00",
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-131524",
-      "CVE-2026-131530"
-     ]
     }
    ]
   },
@@ -286,14 +294,6 @@
      "source": "The Hacker News",
      "date": "2026-12-17T08:30:11+00:00",
      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-     "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled…",
-     "source": "The Hacker News",
-     "date": "2026-12-16T17:00:55+00:00",
-     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
      "group": "Malware and campaigns"
     }
    ]

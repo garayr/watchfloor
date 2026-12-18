@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T00:59:13+00:00",
+ "generated_at": "2026-12-18T06:21:26+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -9,8 +9,12 @@
    "count": 42
   },
   {
+   "name": "medusalocker",
+   "count": 7
+  },
+  {
    "name": "N0n",
-   "count": 16
+   "count": 5
   },
   {
    "name": "play",
@@ -21,26 +25,22 @@
    "count": 5
   },
   {
+   "name": "emperador",
+   "count": 4
+  },
+  {
    "name": "qilin",
    "count": 4
   },
   {
    "name": "anubis",
    "count": 3
-  },
-  {
-   "name": "lockbit5",
-   "count": 3
-  },
-  {
-   "name": "AiLock",
-   "count": 2
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 26
+   "count": 27
   },
   {
    "name": "Healthcare",
@@ -48,25 +48,25 @@
   },
   {
    "name": "Technology",
-   "count": 10
+   "count": 11
+  },
+  {
+   "name": "Financial Services",
+   "count": 8
+  },
+  {
+   "name": "Government & Defense",
+   "count": 6
   },
   {
    "name": "Retail & E-Commerce",
    "count": 6
-  },
-  {
-   "name": "Financial Services",
-   "count": 5
-  },
-  {
-   "name": "Government & Defense",
-   "count": 5
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 47,
+   "count": 41,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -83,10 +83,10 @@
    "lon": 151.2
   },
   {
-   "code": "CA",
-   "count": 4,
-   "lat": 43.7,
-   "lon": -79.4
+   "code": "BR",
+   "count": 3,
+   "lat": -23.5,
+   "lon": -46.6
   },
   {
    "code": "DE",
@@ -107,6 +107,12 @@
    "lon": 54.4
   },
   {
+   "code": "CA",
+   "count": 2,
+   "lat": 43.7,
+   "lon": -79.4
+  },
+  {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
@@ -125,16 +131,22 @@
    "lon": -99.1
   },
   {
-   "code": "BR",
-   "count": 1,
-   "lat": -23.5,
-   "lon": -46.6
+   "code": "PH",
+   "count": 2,
+   "lat": 14.6,
+   "lon": 121.0
   },
   {
    "code": "CH",
    "count": 1,
    "lat": 46.9,
    "lon": 7.4
+  },
+  {
+   "code": "CY",
+   "count": 1,
+   "lat": 35.2,
+   "lon": 33.4
   },
   {
    "code": "DK",
@@ -173,18 +185,6 @@
    "lon": 174.8
   },
   {
-   "code": "PH",
-   "count": 1,
-   "lat": 14.6,
-   "lon": 121.0
-  },
-  {
-   "code": "PT",
-   "count": 1,
-   "lat": 38.7,
-   "lon": -9.1
-  },
-  {
    "code": "RU",
    "count": 1,
    "lat": 55.75,
@@ -195,9 +195,114 @@
    "count": 1,
    "lat": 59.3,
    "lon": 18.1
+  },
+  {
+   "code": "SG",
+   "count": 1,
+   "lat": 1.35,
+   "lon": 103.8
   }
  ],
  "victims": [
+  {
+   "victim": "Wi_____ Law Firm",
+   "group": "Sub-Rosa",
+   "date": "2026-12-18T01:27:22+00:00",
+   "attack_date": "2026-12-18",
+   "country": null,
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/V2lfX19fXyBMYXcgRmlybUBTdWItUm9zYQ=="
+  },
+  {
+   "victim": "Pepsi-Cola Products Philippines, Inc. (PCPPI)",
+   "group": "SoulGroup",
+   "date": "2026-12-18T01:26:59+00:00",
+   "attack_date": "2026-12-18",
+   "country": "PH",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/UGVwc2ktQ29sYSBQcm9kdWN0cyBQaGlsaXBwaW5lcywgSW5jLiAoUENQUEkpQFNvdWxHcm91cA=="
+  },
+  {
+   "victim": "Hom Master Equipamentos De Seguranca Ltda",
+   "group": "medusalocker",
+   "date": "2026-12-18T01:10:47+00:00",
+   "attack_date": "2026-12-18",
+   "country": "BR",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/SG9tIE1hc3RlciBFcXVpcGFtZW50b3MgRGUgU2VndXJhbmNhIEx0ZGFAbWVkdXNhbG9ja2Vy"
+  },
+  {
+   "victim": "Iti",
+   "group": "medusalocker",
+   "date": "2026-12-18T01:10:16+00:00",
+   "attack_date": "2026-12-18",
+   "country": null,
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/SXRpQG1lZHVzYWxvY2tlcg=="
+  },
+  {
+   "victim": "bacamak",
+   "group": "medusalocker",
+   "date": "2026-12-17T22:44:17+00:00",
+   "attack_date": "2026-12-17",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/YmFjYW1ha0BtZWR1c2Fsb2NrZXI="
+  },
+  {
+   "victim": "Blackstone",
+   "group": "emperador",
+   "date": "2026-12-17T22:24:00+00:00",
+   "attack_date": "2026-12-17",
+   "country": "US",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I="
+  },
+  {
+   "victim": "eToro",
+   "group": "emperador",
+   "date": "2026-12-17T22:23:24+00:00",
+   "attack_date": "2026-12-17",
+   "country": "CY",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y"
+  },
+  {
+   "victim": "Chainstack",
+   "group": "emperador",
+   "date": "2026-12-17T22:22:47+00:00",
+   "attack_date": "2026-12-17",
+   "country": "SG",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/Q2hhaW5zdGFja0BlbXBlcmFkb3I="
+  },
+  {
+   "victim": "Bain Capital",
+   "group": "emperador",
+   "date": "2026-12-17T22:22:09+00:00",
+   "attack_date": "2026-12-17",
+   "country": "US",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg=="
+  },
+  {
+   "victim": "bakazac",
+   "group": "medusalocker",
+   "date": "2026-12-17T22:14:08+00:00",
+   "attack_date": "2026-12-17",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/YmFrYXphY0BtZWR1c2Fsb2NrZXI="
+  },
+  {
+   "victim": "Brasbol Alto Da Gloria",
+   "group": "medusalocker",
+   "date": "2026-12-17T22:13:37+00:00",
+   "attack_date": "2026-12-17",
+   "country": "BR",
+   "sector": "Agriculture and Food Production",
+   "url": "https://www.ransomware.live/id/QnJhc2JvbCBBbHRvIERhIEdsb3JpYUBtZWR1c2Fsb2NrZXI="
+  },
   {
    "victim": "Paycheck Advance",
    "group": "qilin",
@@ -989,105 +1094,6 @@
    "country": "FR",
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDAxQE4wbg=="
-  },
-  {
-   "victim": "Company #400",
-   "group": "N0n",
-   "date": "2026-12-16T18:05:47+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDAwQE4wbg=="
-  },
-  {
-   "victim": "Company #399",
-   "group": "N0n",
-   "date": "2026-12-16T18:05:10+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk5QE4wbg=="
-  },
-  {
-   "victim": "Company #398",
-   "group": "N0n",
-   "date": "2026-12-16T18:04:20+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk4QE4wbg=="
-  },
-  {
-   "victim": "Company #397",
-   "group": "N0n",
-   "date": "2026-12-16T18:03:30+00:00",
-   "attack_date": "2026-12-16",
-   "country": "CA",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk3QE4wbg=="
-  },
-  {
-   "victim": "Company #396",
-   "group": "N0n",
-   "date": "2026-12-16T18:02:55+00:00",
-   "attack_date": "2026-12-16",
-   "country": "PT",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk2QE4wbg=="
-  },
-  {
-   "victim": "Company #395",
-   "group": "N0n",
-   "date": "2026-12-16T18:02:20+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk1QE4wbg=="
-  },
-  {
-   "victim": "Company #394",
-   "group": "N0n",
-   "date": "2026-12-16T18:01:45+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzk0QE4wbg=="
-  },
-  {
-   "victim": "Company #393",
-   "group": "N0n",
-   "date": "2026-12-16T18:01:09+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkzQE4wbg=="
-  },
-  {
-   "victim": "Company #392",
-   "group": "N0n",
-   "date": "2026-12-16T18:00:30+00:00",
-   "attack_date": "2026-12-16",
-   "country": "CA",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkyQE4wbg=="
-  },
-  {
-   "victim": "Company #391",
-   "group": "N0n",
-   "date": "2026-12-16T17:59:54+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkxQE4wbg=="
-  },
-  {
-   "victim": "Company #390",
-   "group": "N0n",
-   "date": "2026-12-16T17:59:18+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMzkwQE4wbg=="
   },
   {
    "victim": "State of Alberta (Canada)",

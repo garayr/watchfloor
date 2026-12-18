@@ -2,13 +2,19 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 4279,
-  "c2_servers": 2693,
+  "total_iocs": 4215,
+  "c2_servers": 2557,
   "families": [
    {
+    "name": "AsyncRAT",
+    "iocs": 506,
+    "c2": 479,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
+   },
+   {
     "name": "Cobalt Strike",
-    "iocs": 518,
-    "c2": 518,
+    "iocs": 505,
+    "c2": 505,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
@@ -18,12 +24,6 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    },
    {
-    "name": "AsyncRAT",
-    "iocs": 476,
-    "c2": 449,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
-   },
-   {
     "name": "DarkComet",
     "iocs": 162,
     "c2": 9,
@@ -31,20 +31,20 @@
    },
    {
     "name": "Mirai",
-    "iocs": 98,
-    "c2": 8,
+    "iocs": 102,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "ClearFake",
-    "iocs": 71,
+    "iocs": 66,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Vidar",
-    "iocs": 55,
-    "c2": 48,
+    "iocs": 65,
+    "c2": 58,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
@@ -55,53 +55,53 @@
    },
    {
     "name": "Unknown Loader",
-    "iocs": 48,
+    "iocs": 50,
     "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Unknown Stealer",
-    "iocs": 48,
-    "c2": 27,
+    "iocs": 49,
+    "c2": 28,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 996,
+  "online": 987,
   "top_tags": [
    {
-    "name": "github",
-    "count": 879
-   },
-   {
     "name": "DEVPOPPER",
-    "count": 877
+    "count": 799
    },
    {
     "name": "js",
-    "count": 772
+    "count": 747
+   },
+   {
+    "name": "github",
+    "count": 243
    },
    {
     "name": "TxDataHiding",
-    "count": 718
-   },
-   {
-    "name": "VSCode",
-    "count": 159
+    "count": 196
    },
    {
     "name": "py",
-    "count": 105
+    "count": 52
+   },
+   {
+    "name": "VSCode",
+    "count": 47
+   },
+   {
+    "name": "mirai",
+    "count": 19
    },
    {
     "name": "Mozi",
-    "count": 67
-   },
-   {
-    "name": "elf",
-    "count": 50
+    "count": 11
    }
   ]
  },
@@ -180,6 +180,16 @@
  "ports_date": "2026-12-17",
  "diary": [
   {
+   "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+   "url": "https://isc.sans.edu/diary/rss/33640",
+   "date": "2026-12-18T03:05:10+00:00"
+  },
+  {
+   "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+   "url": "https://isc.sans.edu/diary/rss/33636",
+   "date": "2026-12-18T01:04:20+00:00"
+  },
+  {
    "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins [Guest Diary], (Thu, Dec 17th)",
    "url": "https://isc.sans.edu/diary/rss/33596",
    "date": "2026-12-17T11:41:08+00:00"
@@ -198,16 +208,6 @@
    "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
    "url": "https://isc.sans.edu/diary/rss/33630",
    "date": "2026-12-16T04:25:11+00:00"
-  },
-  {
-   "title": "Who Can Pull the Plug on December 24?, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33628",
-   "date": "2026-12-16T00:11:40+00:00"
-  },
-  {
-   "title": "Apple Patches December 2026, (Tue, Dec 15th)",
-   "url": "https://isc.sans.edu/diary/rss/33626",
-   "date": "2026-12-15T13:33:19+00:00"
   }
  ],
  "pulses": [
@@ -518,10 +518,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-18T00:59:13+00:00",
-  "sans": "2026-12-18T00:59:13+00:00",
-  "otx": "2026-12-18T00:59:13+00:00",
-  "urlhaus": "2026-12-18T00:59:13+00:00"
+  "threatfox": "2026-12-18T06:21:26+00:00",
+  "sans": "2026-12-18T06:21:26+00:00",
+  "otx": "2026-12-18T06:21:26+00:00",
+  "urlhaus": "2026-12-18T06:21:26+00:00"
  },
- "generated_at": "2026-12-18T00:59:13+00:00"
+ "generated_at": "2026-12-18T06:21:26+00:00"
 }
