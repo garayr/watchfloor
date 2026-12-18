@@ -1591,27 +1591,6 @@
    "epss": 0.7186,
    "cvss": 9.8,
    "sev": "critical"
-  },
-  {
-   "id": "CVE-2026-115731",
-   "date": "2026-11-17",
-   "src": "CISA",
-   "vendor": "Perforce Puppet Enterprise",
-   "vendor_name": "Perforce",
-   "product": "Puppet Enterprise",
-   "title": "Perforce Puppet Enterprise Deserialization of Untrusted Data Vulnerability",
-   "detail": "Perforce Puppet Enterprise contains a deserialization of untrusted data vulnerability in Puppet’s report-processing code that allows a client with any CA-signed agent certificate to execute arbitrary code on the Puppet Server as the service user by submitting a report containing a crafted rich-data type through a PUT request. If the certificate authority automatically signs requests without…",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-12-01",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-115731"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-115731",
-   "kev": true,
-   "epss": 0.1227,
-   "cvss": 9.4,
-   "sev": "critical"
   }
  ]
 }
