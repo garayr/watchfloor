@@ -17,6 +17,22 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+     "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-18T20:12:09+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Side-channel attack could leak 1Password vault data to any site",
+     "summary": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-18T19:54:51+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is…",
      "source": "The Hacker News",
@@ -120,10 +136,10 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
      "group": "Exploited right now",
      "alerts": [
-      "CVE-2026-133303",
-      "CVE-2026-133323",
-      "CVE-2026-133324",
-      "CVE-2026-133275"
+      "CVE-2026-146888",
+      "CVE-2026-146868",
+      "CVE-2026-146879",
+      "CVE-2026-146859"
      ]
     },
     {
@@ -224,6 +240,8 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
      "group": "Exploited right now",
      "alerts": [
+      "CVE-2026-152070",
+      "CVE-2026-152079",
       "CVE-2026-87887"
      ]
     },
@@ -294,26 +312,6 @@
      "date": "2026-12-17T14:55:00+00:00",
      "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-     "summary": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-17T14:27:54+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-120017",
-      "CVE-2025-42884"
-     ]
-    },
-    {
-     "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-     "summary": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T13:51:19+00:00",
-     "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
-     "group": "Exploited right now"
     }
    ]
   },
@@ -341,6 +339,14 @@
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "FreshBooks takes accounting platform offline after security threat",
+     "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-18T21:11:31+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+     "group": "Other news"
+    },
     {
      "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
      "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following…",
@@ -371,14 +377,6 @@
      "source": "The Hacker News",
      "date": "2026-12-17T14:49:19+00:00",
      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
-     "group": "Other news"
-    },
-    {
-     "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-     "summary": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T14:24:20+00:00",
-     "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
      "group": "Other news"
     }
    ]

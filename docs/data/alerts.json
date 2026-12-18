@@ -1,6 +1,288 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-146888",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Mitel MiCollab",
+   "vendor_name": "Mitel",
+   "product": "MiCollab",
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "detail": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-146888"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888",
+   "kev": true,
+   "cvss": 9.0,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-146868",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Mitel MiCollab and MiVoice",
+   "vendor_name": "Mitel",
+   "product": "MiCollab and MiVoice",
+   "title": "Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+   "detail": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to upload a specially crafted file due to insufficient validation of uploaded content. Successful exploitation could allow arbitrary code execution in the context…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-146868"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868",
+   "kev": true,
+   "cvss": 9.9,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-152070",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Acronis Acronis Backup",
+   "vendor_name": "Acronis",
+   "product": "Acronis Backup",
+   "title": "Acronis Backup Improper Authorization Vulnerability",
+   "detail": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-152070"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152070",
+   "kev": true,
+   "epss": 0.0014,
+   "cvss": 8.8,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T06:00:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-152079",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Acronis Acronis Backup",
+   "vendor_name": "Acronis",
+   "product": "Acronis Backup",
+   "title": "Acronis Backup OS Command Injection Vulnerability",
+   "detail": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-01",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-152079"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152079",
+   "kev": true,
+   "epss": 0.0082,
+   "cvss": 8.8,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T06:00:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-146879",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Mitel MiCollab",
+   "vendor_name": "Mitel",
+   "product": "MiCollab",
+   "title": "Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+   "detail": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to embedded service account credentials. Successful exploitation could allow an attacker to create and schedule conferences, resulting in unauthorized use of…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-146879"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879",
+   "kev": true,
+   "cvss": 6.5,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-146859",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Mitel MiCollab",
+   "vendor_name": "Mitel",
+   "product": "MiCollab",
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "detail": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user-controlled input. Successful exploitation could allow remote code execution, potentially impacting the…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-146859"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859",
+   "kev": true,
+   "cvss": 7.2,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-146857",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Mitel MiCollab",
+   "vendor_name": "Mitel",
+   "product": "MiCollab",
+   "title": "Mitel MiCollab SQL Injection Vulnerability",
+   "detail": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. Successful exploitation could allow an attacker to execute arbitrary operating system commands, potentially impacting the…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-146857"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857",
+   "kev": true,
+   "cvss": 7.2,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-155117",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Mitel MiCollab",
+   "vendor_name": "Mitel",
+   "product": "MiCollab",
+   "title": "Mitel MiCollab Untrusted Search Path Vulnerability",
+   "detail": "Mitel MiCollab contains an untrusted search path vulnerability in the NuPoint Unified Messaging (NPM) component that could allow an authenticated local attacker to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-155117"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117",
+   "kev": true,
+   "cvss": 7.8,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-155111",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Mitel MiCollab",
+   "vendor_name": "Mitel",
+   "product": "MiCollab",
+   "title": "Mitel MiCollab Initialization of a Resource with an Insecure Default Vulnerability",
+   "detail": "Mitel MiCollab contains an initialization of a resource with an insecure default vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. Successful exploitation could allow arbitrary code execution in the context of the web server, potentially resulting…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-155111"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
+   "kev": true,
+   "cvss": 8.1,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-155112",
+   "date": "2026-12-18",
+   "src": "CISA",
+   "vendor": "Mitel MiCollab",
+   "vendor_name": "Mitel",
+   "product": "MiCollab",
+   "title": "Mitel MiCollab OS Command Injection Vulnerability",
+   "detail": "Mitel MiCollab contains an OS command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. Successful exploitation could allow the attacker to achieve remote code execution, impacting the confidentiality, integrity, and…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-21",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-155112"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112",
+   "kev": true,
+   "cvss": 8.8,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00"
+    }
+   ]
+  },
+  {
    "id": "CVE-2026-151754",
    "date": "2026-12-17",
    "src": "CISA",
@@ -145,15 +427,7 @@
    "kev": true,
    "epss": 0.0108,
    "cvss": 10.0,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-17T14:27:54+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2025-29927",
@@ -921,48 +1195,6 @@
    ]
   },
   {
-   "id": "CVE-2026-80325",
-   "date": "2026-12-04",
-   "src": "CISA",
-   "vendor": "Ping Identity PingIDM",
-   "vendor_name": "Ping Identity",
-   "product": "PingIDM",
-   "title": "Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability",
-   "detail": "Ping Identity PingIDM contains an incorrect permission assignment for critical resource vulnerability that allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-80325"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
-   "kev": true,
-   "epss": 0.3287,
-   "cvss": 9.3,
-   "sev": "critical"
-  },
-  {
-   "id": "CVE-2026-80326",
-   "date": "2026-12-04",
-   "src": "CISA",
-   "vendor": "Ping Identity PingIDM",
-   "vendor_name": "Ping Identity",
-   "product": "PingIDM",
-   "title": "Ping Identity PingIDM Improper Preservation of Permissions Vulnerability",
-   "detail": "Ping Identity PingIDM contains an improper preservation of permissions vulnerability that allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized control over the application.",
-   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
-   "due": "2026-12-07",
-   "ransomware": false,
-   "cves": [
-    "CVE-2026-80326"
-   ],
-   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
-   "kev": true,
-   "epss": 0.02,
-   "cvss": 9.3,
-   "sev": "critical"
-  },
-  {
    "id": "CVE-2026-87887",
    "date": "2026-12-03",
    "src": "CISA",
@@ -1569,15 +1801,7 @@
    "kev": true,
    "epss": 0.0118,
    "cvss": 6.5,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
-     "source": "BleepingComputer",
-     "date": "2026-12-17T14:27:54+00:00"
-    }
-   ]
+   "sev": "high"
   },
   {
    "id": "CVE-2024-10441",
