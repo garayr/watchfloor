@@ -2,182 +2,182 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 4215,
-  "c2_servers": 2557,
+  "total_iocs": 3945,
+  "c2_servers": 2317,
   "families": [
    {
-    "name": "AsyncRAT",
-    "iocs": 506,
-    "c2": 479,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.asyncrat"
-   },
-   {
-    "name": "Cobalt Strike",
-    "iocs": 505,
-    "c2": 505,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
     "name": "IClickFix",
-    "iocs": 505,
+    "iocs": 504,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    },
    {
+    "name": "Cobalt Strike",
+    "iocs": 500,
+    "c2": 500,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
     "name": "DarkComet",
-    "iocs": 162,
-    "c2": 9,
+    "iocs": 154,
+    "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.darkcomet"
    },
    {
     "name": "Mirai",
-    "iocs": 102,
-    "c2": 9,
+    "iocs": 103,
+    "c2": 8,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "ClearFake",
-    "iocs": 66,
+    "iocs": 71,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Vidar",
     "iocs": 65,
-    "c2": 58,
+    "c2": 60,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
-    "name": "Unknown RAT",
-    "iocs": 53,
-    "c2": 20,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
-   },
-   {
-    "name": "Unknown Loader",
-    "iocs": 50,
-    "c2": 1,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
-    "name": "Unknown Stealer",
-    "iocs": 49,
+    "name": "XMRIG",
+    "iocs": 52,
     "c2": 28,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
+   },
+   {
+    "name": "Ghost RAT",
+    "iocs": 51,
+    "c2": 17,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.ghost_rat"
+   },
+   {
+    "name": "Tofsee",
+    "iocs": 49,
+    "c2": 49,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.tofsee"
+   },
+   {
+    "name": "Quasar RAT",
+    "iocs": 42,
+    "c2": 42,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.quasar_rat"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 987,
+  "online": 998,
   "top_tags": [
    {
+    "name": "github",
+    "count": 963
+   },
+   {
     "name": "DEVPOPPER",
-    "count": 799
+    "count": 961
    },
    {
     "name": "js",
-    "count": 747
-   },
-   {
-    "name": "github",
-    "count": 243
-   },
-   {
-    "name": "TxDataHiding",
-    "count": 196
-   },
-   {
-    "name": "py",
-    "count": 52
+    "count": 926
    },
    {
     "name": "VSCode",
-    "count": 47
+    "count": 483
    },
    {
-    "name": "mirai",
-    "count": 19
+    "name": "TxDataHiding",
+    "count": 478
+   },
+   {
+    "name": "py",
+    "count": 35
    },
    {
     "name": "Mozi",
-    "count": 11
+    "count": 33
+   },
+   {
+    "name": "elf",
+    "count": 10
    }
   ]
  },
  "ports": [
   {
-   "port": 23,
-   "service": "Telnet",
-   "records": 342155,
-   "targets": 269,
-   "sources": 6482
-  },
-  {
    "port": 22,
    "service": "SSH",
-   "records": 278232,
-   "targets": 284,
-   "sources": 6844
-  },
-  {
-   "port": 2222,
-   "service": null,
-   "records": 137486,
-   "targets": 271,
-   "sources": 3981
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 122150,
-   "targets": 269,
-   "sources": 3563
-  },
-  {
-   "port": 80,
-   "service": "Web (HTTP)",
-   "records": 116980,
-   "targets": 246,
-   "sources": 5475
-  },
-  {
-   "port": 8000,
-   "service": "Web (alt)",
-   "records": 104615,
-   "targets": 267,
-   "sources": 2361
-  },
-  {
-   "port": 2323,
-   "service": "Telnet (alt)",
-   "records": 103783,
-   "targets": 236,
-   "sources": 1009
+   "records": 38218,
+   "targets": 232,
+   "sources": 1853
   },
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 89267,
-   "targets": 268,
-   "sources": 6209
+   "records": 29380,
+   "targets": 224,
+   "sources": 4877
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 26052,
+   "targets": 229,
+   "sources": 1260
+  },
+  {
+   "port": 2222,
+   "service": null,
+   "records": 18623,
+   "targets": 204,
+   "sources": 1200
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 17612,
+   "targets": 214,
+   "sources": 1218
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 17286,
+   "targets": 219,
+   "sources": 1478
+  },
+  {
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 13682,
+   "targets": 208,
+   "sources": 694
+  },
+  {
+   "port": 16767,
+   "service": null,
+   "records": 13652,
+   "targets": 5,
+   "sources": 1345
   },
   {
    "port": 9000,
    "service": null,
-   "records": 87514,
-   "targets": 252,
-   "sources": 1840
+   "records": 12186,
+   "targets": 170,
+   "sources": 493
   },
   {
-   "port": 7680,
-   "service": null,
-   "records": 73484,
-   "targets": 34,
-   "sources": 2927
+   "port": 7547,
+   "service": "Router management (TR-069)",
+   "records": 9981,
+   "targets": 139,
+   "sources": 299
   }
  ],
- "ports_date": "2026-12-17",
+ "ports_date": "2026-12-18",
  "diary": [
   {
    "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
@@ -211,6 +211,205 @@
   }
  ],
  "pulses": [
+  {
+   "name": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
+   "summary": "An operation exploiting CVE-2025-9387 and CVE-2023-30135 compromises DCN DCME-720 gateways and Tenda AC18 routers across Vietnam, Brazil, India, South Africa, and Indonesia. Attackers inject commands through vulnerable…",
+   "date": "2026-12-18T07:57:06+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "VShell",
+    "m12-agent"
+   ],
+   "countries": [
+    "Brazil",
+    "British Indian Ocean Territory",
+    "India",
+    "Indonesia",
+    "South Africa"
+   ],
+   "industries": [
+    "Technology",
+    "Manufacturing",
+    "Construction",
+    "Government",
+    "Healthcare",
+    "Transportation"
+   ],
+   "tags": [
+    "tenda ac18",
+    "cve-2025-9387",
+    "m12-agent",
+    "vshell",
+    "cve-2023-30135"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b24e752edee397a303e773d"
+  },
+  {
+   "name": "Automated C2 Extraction For The Warden Information Stealer",
+   "summary": "Warden is a Rust-based information stealer sold on Russian-speaking underground forums since July 2026, reportedly developed with assistance from Anthropic's Claude AI models. The malware employs multiple anti-analysis…",
+   "date": "2026-12-17T21:46:38+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Warden"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "infostealer",
+    "rust",
+    "miasm",
+    "warden"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b24583e8d285d57b8edff11"
+  },
+  {
+   "name": "Agentic AI Behavioural Residue",
+   "summary": "Agentic offensive frameworks automate selection, execution and revision of familiar intrusion techniques rather than introducing new vulnerabilities. Public incident reporting shows changes in operational tempo…",
+   "date": "2026-12-17T21:46:37+00:00",
+   "author": "AlienVault",
+   "adversary": "Storm-0940",
+   "malware": [
+    "ARTEX",
+    "CyberStrikeAI",
+    "PentAGI"
+   ],
+   "countries": [],
+   "industries": [
+    "Technology",
+    "Telecommunications",
+    "Finance",
+    "Healthcare",
+    "Government"
+   ],
+   "tags": [
+    "cyberstrikeai",
+    "artex",
+    "pentagi",
+    "cloud intrusion",
+    "ai automation",
+    "agentic offensive frameworks"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b24583d34bca85024e51381"
+  },
+  {
+   "name": "EtherSnake Backdoor Can Survive Microsoft's NemesIIS Patch",
+   "summary": "Attackers exploiting the NemesIIS vulnerability (CVE-2026-142748) in ASP.NET on Microsoft IIS servers are deploying EtherSnake, a Python backdoor that retrieves command-and-control addresses from Ethereum smart…",
+   "date": "2026-12-17T21:46:36+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "EtherSnake",
+    "EtherRAT"
+   ],
+   "countries": [],
+   "industries": [
+    "Technology",
+    "Education",
+    "Manufacturing",
+    "Telecommunications"
+   ],
+   "tags": [
+    "iis servers",
+    "blockchain infrastructure",
+    "asp.net exploitation",
+    "cve-2026-142748",
+    "ethersnake",
+    "etherrat"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b24583c6f54d89334359e60"
+  },
+  {
+   "name": "Exploited FortiWeb vulnerability enables persistent administrator access",
+   "summary": "On December 16, 2026, CISA added CVE-2026-142383 to its Known Exploited Vulnerabilities catalog after active exploitation was detected against Fortinet FortiWeb appliances. This path traversal vulnerability in the…",
+   "date": "2026-12-17T21:46:36+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "web application firewall",
+    "cve-2026-142383",
+    "cve-2025-64446",
+    "fortiweb"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b24583cca810357c8aa9b68"
+  },
+  {
+   "name": "Operation WhiteArmor",
+   "summary": "Between November 6-19, 2026, an operator using the WhiteArmor brand compromised five Colombian healthcare institutions sharing the UROSOFT electronic health record platform, exfiltrating approximately 896 GB of data…",
+   "date": "2026-12-17T17:35:26+00:00",
+   "author": "AlienVault",
+   "adversary": "Whitearmor",
+   "malware": [],
+   "countries": [
+    "Colombia"
+   ],
+   "industries": [
+    "Healthcare"
+   ],
+   "tags": [
+    "ransomware extortion",
+    "database destruction",
+    "urosoft",
+    "cve-2026-76954",
+    "sql injection",
+    "whitearmor"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b241d5ea29d0ed737cd419a"
+  },
+  {
+   "name": "Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform",
+   "summary": "Throughout 2026, Lazarus continued its DeceptiveDevelopment campaign targeting job-seeking and freelance developers worldwide through fake coding interviews and outsourcing tasks. The operation delivers trojanized…",
+   "date": "2026-12-17T17:35:26+00:00",
+   "author": "AlienVault",
+   "adversary": "Lazarus Group",
+   "malware": [],
+   "countries": [
+    "United States of America",
+    "Bangladesh",
+    "British Indian Ocean Territory",
+    "Canada",
+    "France",
+    "India"
+   ],
+   "industries": [
+    "Technology",
+    "Finance"
+   ],
+   "tags": [
+    "supply-chain",
+    "blockchain c2",
+    "fake interview",
+    "npm hijacking"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b241d5e917bb2efdfa38ca4"
+  },
+  {
+   "name": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "summary": "Attackers deployed 16 malicious Open VSX extensions that typosquatted popular Solidity extensions, targeting Ethereum developers. These extensions functioned as legitimate Solidity linters while establishing…",
+   "date": "2026-12-17T17:35:25+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Fiber.Program.dll"
+   ],
+   "countries": [],
+   "industries": [
+    "Technology"
+   ],
+   "tags": [
+    "solidity",
+    "typosquatting",
+    "steganography",
+    "developer targeting",
+    "supply chain attack",
+    "blockchain c2"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4"
+  },
   {
    "name": "From Cobalt Strike hunting for BeaconBeagle to Emperador ransomware",
    "summary": "Emperador is a ransomware-as-a-service operation active since at least August 2026. A hunting methodology beginning with default Cobalt Strike 404 responses and forgotten certificate fields led to discovery of a Linux…",
@@ -310,218 +509,13 @@
     "whatsapp account theft"
    ],
    "url": "https://otx.alienvault.com/pulse/6b23dd077e484e522dd97f2f"
-  },
-  {
-   "name": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
-   "summary": "WhiteArmor emerged in October 2026 as a data extortion group targeting organizations across multiple sectors and continents, including high-profile victims like Maersk and Foxconn. Analysis of their affiliate panel…",
-   "date": "2026-12-17T13:00:54+00:00",
-   "author": "AlienVault",
-   "adversary": "Whitearmor",
-   "malware": [
-    "WhiteArmor"
-   ],
-   "countries": [
-    "Brazil",
-    "Colombia",
-    "Curaçao"
-   ],
-   "industries": [
-    "Transportation",
-    "Logistics",
-    "Manufacturing",
-    "Healthcare",
-    "Technology",
-    "Government"
-   ],
-   "tags": [
-    "rust encryptor",
-    "edr evasion",
-    "whitearmor",
-    "data extortion",
-    "cve-2025-60349",
-    "affiliate panel"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b23dd0641bfb1e4ca773bb6"
-  },
-  {
-   "name": "GhostWaves and GHOSTBLADE: How Coruna and DarkSword Evolved into Multi-Chain iOS Delivery Hubs",
-   "summary": "Between October 29 and December 14, 2026, threat actors consolidated Coruna and DarkSword iOS exploit infrastructure into unified multi-chain delivery hubs capable of simultaneously serving multiple exploit families…",
-   "date": "2026-12-17T09:19:13+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Coruna",
-    "DarkSword",
-    "GhostWave",
-    "GHOSTBLADE"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "exploit kit",
-    "ghostwave",
-    "ghostblade",
-    "webkit rce",
-    "coruna",
-    "darksword"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b23a911ca014c2d393fc0e8"
-  },
-  {
-   "name": "Iran-Linked Hackers Target Israeli Defense-Linked Firm With RandReaper UEFI Wiper",
-   "summary": "Suspected Iran-aligned hackers deployed RandReaper, a novel data wiper, across multiple computers at an Israeli construction and device manufacturing company in late March 2026. The malware was designed to erase drives…",
-   "date": "2026-12-17T08:39:17+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "RandReaper"
-   ],
-   "countries": [
-    "Israel"
-   ],
-   "industries": [
-    "Construction",
-    "Manufacturing",
-    "Defense"
-   ],
-   "tags": [
-    "uefi wiper",
-    "rust",
-    "data destruction",
-    "randreaper",
-    "rusty boots",
-    "israel targeting"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b239fb59ebee574365827fc"
-  },
-  {
-   "name": "Oktos: An Agentic C2 Framework for Post-Exploitation",
-   "summary": "Oktos is a Chinese-developed post-exploitation framework that integrates AI capabilities to automate command-and-control operations and lateral movement. Released publicly in July 2026, the framework executes…",
-   "date": "2026-12-17T08:21:20+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Oktos",
-    "VShell",
-    "BOSSAI"
-   ],
-   "countries": [
-    "Indonesia",
-    "Taiwan"
-   ],
-   "industries": [
-    "Finance",
-    "Retail",
-    "Hospitality"
-   ],
-   "tags": [
-    "agentic-framework",
-    "vshell",
-    "oktos",
-    "ai-orchestration",
-    "red-team",
-    "c2-framework"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b239b808d4df231872e2e71"
-  },
-  {
-   "name": "New evasion method spotted in PyPI: the malicious pickle in asyn-scan",
-   "summary": "Malicious releases of the PyPI port scanner asyn-scan utilize pickle-based code execution to install a Linux backdoor. Versions 1.4.0 through 1.4.3 fetch a remote pickle file from a Forgejo repository that executes…",
-   "date": "2026-12-17T08:18:33+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "asyn-scan",
-    "atila"
-   ],
-   "countries": [],
-   "industries": [
-    "Technology"
-   ],
-   "tags": [
-    "telegram c2",
-    "linux backdoor",
-    "asyn-scan",
-    "persistence",
-    "atila",
-    "credential theft"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b239ad9cc748bf69680a695"
-  },
-  {
-   "name": "Traces Left by NemesIIS Attack on IIS Servers: 7,366 Webshells, Suspicious w3wp.exe Execution Increased Up to 31 Times",
-   "summary": "Analysis reveals widespread exploitation of CVE-2026-142748, a critical remote code execution vulnerability in IIS and ASP.NET environments with CVSS score 9.8. Following Microsoft's December 8, 2026 security update…",
-   "date": "2026-12-17T08:09:51+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "XMRig",
-    "AdaptixC2"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "adaptixc2",
-    "web shell",
-    "iis",
-    "remote code execution",
-    "credential theft",
-    "cve-2026-142748"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2398cfc9bad0542ba57b52"
-  },
-  {
-   "name": "HashWhisker: A New Windows RAT with 22 Commands",
-   "summary": "Insikt Group discovered a previously undocumented Windows remote access trojan named HashWhisker, found in an open directory alongside modified Ligolo-mp tunneling framework agents. The implant features 22 commands…",
-   "date": "2026-12-16T15:19:18+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "HashWhisker"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "rc4 encryption",
-    "keylogging",
-    "remote access trojan",
-    "rat",
-    "file exfiltration",
-    "api hashing"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b22abf6c1d7c82d7c37af4c"
-  },
-  {
-   "name": "Inside the Lorem Ipsum Loader",
-   "summary": "A sophisticated evasion campaign delivers malware through fake Cloudflare verification pages using ClickFix social engineering. The attack chain employs legitimately signed anti-spyware binaries with trojaned DLLs that…",
-   "date": "2026-12-16T15:14:59+00:00",
-   "author": "AlienVault",
-   "adversary": "Rapid Brigantine",
-   "malware": [
-    "Lorem Ipsum",
-    "Supper",
-    "Oyster",
-    "MeowBackConn",
-    "Rhysida"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "oyster",
-    "steganography",
-    "atbash cipher",
-    "codebook encoding",
-    "clickfix",
-    "supper"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b22aaf38bbf60831a3db97b"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-18T06:21:26+00:00",
-  "sans": "2026-12-18T06:21:26+00:00",
-  "otx": "2026-12-18T06:21:26+00:00",
-  "urlhaus": "2026-12-18T06:21:26+00:00"
+  "threatfox": "2026-12-18T13:08:30+00:00",
+  "sans": "2026-12-18T13:08:30+00:00",
+  "otx": "2026-12-18T13:08:30+00:00",
+  "urlhaus": "2026-12-18T13:08:30+00:00"
  },
- "generated_at": "2026-12-18T06:21:26+00:00"
+ "generated_at": "2026-12-18T13:08:30+00:00"
 }

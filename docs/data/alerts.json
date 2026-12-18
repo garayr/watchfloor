@@ -19,7 +19,21 @@
    "kev": true,
    "epss": 0.0115,
    "cvss": 9.2,
-   "sev": "critical"
+   "sev": "critical",
+   "news": [
+    {
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-18T11:24:48+00:00"
+    },
+    {
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T09:12:30+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2026-133146",
@@ -39,7 +53,21 @@
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
    "kev": true,
    "cvss": 9.5,
-   "sev": "critical"
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+     "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T11:41:57+00:00"
+    },
+    {
+     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T08:56:08+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2026-154269",
@@ -62,10 +90,16 @@
    "sev": "high",
    "news": [
     {
-     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T11:04:15+00:00"
+    },
+    {
+     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
      "source": "The Hacker News",
-     "date": "2026-12-17T07:14:15+00:00"
+     "date": "2026-12-18T08:56:08+00:00"
     }
    ]
   },
@@ -306,15 +340,7 @@
    "kev": true,
    "epss": 0.0479,
    "cvss": 9.8,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-     "source": "The Hacker News",
-     "date": "2026-12-17T05:16:22+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-131524",
@@ -335,15 +361,7 @@
    "kev": true,
    "epss": 0.0944,
    "cvss": 10.0,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-     "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-     "source": "SecurityWeek",
-     "date": "2026-12-17T10:37:49+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-145705",
@@ -364,15 +382,7 @@
    "kev": true,
    "epss": 0.7458,
    "cvss": 7.5,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-     "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-     "source": "SecurityWeek",
-     "date": "2026-12-17T11:53:15+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2022-32793",
@@ -606,7 +616,7 @@
    "sev": "critical",
    "news": [
     {
-     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+     "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
      "source": "The Hacker News",
      "date": "2026-12-18T05:18:19+00:00"
@@ -898,7 +908,15 @@
    "kev": true,
    "epss": 0.1168,
    "cvss": 9.8,
-   "sev": "critical"
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Microsoft Security Scan Triggered Major Azure Outage",
+     "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T12:53:57+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2026-80325",
@@ -961,7 +979,15 @@
    "kev": true,
    "epss": 0.0485,
    "cvss": 7.5,
-   "sev": "high"
+   "sev": "high",
+   "news": [
+    {
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "source": "The Hacker News",
+     "date": "2026-12-18T06:00:54+00:00"
+    }
+   ]
   },
   {
    "id": "https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography",
@@ -1039,10 +1065,10 @@
    "sev": "critical",
    "news": [
     {
-     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
      "source": "The Hacker News",
-     "date": "2026-12-17T07:14:15+00:00"
+     "date": "2026-12-18T08:56:08+00:00"
     }
    ]
   },
@@ -1341,10 +1367,10 @@
    "sev": "critical",
    "news": [
     {
-     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
+     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
      "source": "The Hacker News",
-     "date": "2026-12-17T07:14:15+00:00"
+     "date": "2026-12-18T08:56:08+00:00"
     }
    ]
   },
@@ -1454,7 +1480,7 @@
    "sev": "critical",
    "news": [
     {
-     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+     "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
      "source": "The Hacker News",
      "date": "2026-12-18T05:18:19+00:00"

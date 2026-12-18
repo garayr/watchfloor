@@ -17,6 +17,41 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Microsoft Security Scan Triggered Major Azure Outage",
+     "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T12:53:57+00:00",
+     "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/",
+     "group": "Breaches and ransomware",
+     "alerts": [
+      "CVE-2026-139934"
+     ]
+    },
+    {
+     "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+     "summary": "Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-18T10:20:40+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "1Password links November security breach to fake job interview",
+     "summary": "1Password says that attackers who stole customer data in a November breach first infected a 1Password developer's personal computer with malware in a fake job interview. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-18T08:13:51+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+     "summary": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T06:04:58+00:00",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "Booking.com warns of third-party breach exposing ID verification data",
      "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
      "source": "BleepingComputer",
@@ -55,52 +90,113 @@
      "date": "2026-12-17T12:34:51+00:00",
      "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
-     "summary": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on…",
-     "source": "SecurityWeek",
-     "date": "2026-12-17T10:54:33+00:00",
-     "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-     "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T08:01:26+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-     "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-17T01:34:34+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-     "summary": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T22:32:21+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Hostelworld data breach exposes guest bookings, contact details",
-     "summary": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T21:37:40+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+     "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T12:02:23+00:00",
+     "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Critical Ping Identity Vulnerability Exploited in Attacks",
+     "summary": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared…",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T11:41:57+00:00",
+     "url": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-133146"
+     ]
+    },
+    {
+     "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
+     "summary": "Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-18T11:24:48+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-151754"
+     ]
+    },
+    {
+     "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+     "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T11:13:35+00:00",
+     "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
+     "summary": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek.",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T11:04:15+00:00",
+     "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-154269"
+     ]
+    },
+    {
+     "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+     "summary": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-18T09:16:32+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
+     "summary": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first…",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T09:12:30+00:00",
+     "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-151754"
+     ]
+    },
+    {
+     "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
+     "summary": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared…",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T09:06:31+00:00",
+     "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T08:56:08+00:00",
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-133146",
+      "CVE-2026-154269",
+      "CVE-2026-136716",
+      "CVE-2026-132165"
+     ]
+    },
+    {
+     "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+     "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T06:00:54+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-87887"
+     ]
+    },
     {
      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
      "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442…",
@@ -118,8 +214,8 @@
      "group": "Exploited right now"
     },
     {
-     "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-     "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute…",
+     "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+     "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to…",
      "source": "The Hacker News",
      "date": "2026-12-18T05:18:19+00:00",
      "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
@@ -196,82 +292,20 @@
      "date": "2026-12-17T12:40:00+00:00",
      "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
-     "summary": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability…",
-     "source": "SecurityWeek",
-     "date": "2026-12-17T11:53:15+00:00",
-     "url": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-145705"
-     ]
-    },
-    {
-     "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-     "summary": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-17T11:19:46+00:00",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
-     "summary": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-17T10:37:49+00:00",
-     "url": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-131524"
-     ]
-    },
-    {
-     "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-     "summary": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-17T10:00:00+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-     "summary": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T08:36:28+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-     "summary": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T07:14:15+00:00",
-     "url": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-154269",
-      "CVE-2026-136716",
-      "CVE-2026-132165"
-     ]
-    },
-    {
-     "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-     "summary": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T05:16:22+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-142383"
-     ]
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+     "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T11:37:38+00:00",
+     "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Germany sends Android device alerts to Keenadu malware victims",
      "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
@@ -287,20 +321,28 @@
      "date": "2026-12-17T12:57:41+00:00",
      "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
      "group": "Malware and campaigns"
-    },
-    {
-     "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-     "summary": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T08:30:11+00:00",
-     "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
-     "group": "Malware and campaigns"
     }
    ]
   },
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
+     "summary": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following…",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T12:20:42+00:00",
+     "url": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/",
+     "group": "Other news"
+    },
+    {
+     "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+     "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T11:25:19+00:00",
+     "url": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+     "group": "Other news"
+    },
     {
      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
      "summary": "The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule (COPPA) and the FTC Act. [...]",
@@ -331,38 +373,6 @@
      "source": "BleepingComputer",
      "date": "2026-12-17T12:21:42+00:00",
      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-     "group": "Other news"
-    },
-    {
-     "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-     "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T11:30:39+00:00",
-     "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-     "group": "Other news"
-    },
-    {
-     "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-     "summary": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T08:47:35+00:00",
-     "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Irregular Bags $200 Million at $1.5 Billion Valuation",
-     "summary": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-17T05:31:30+00:00",
-     "url": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/",
-     "group": "Other news"
-    },
-    {
-     "title": "Resy dining reservation service taken offline after security incident",
-     "summary": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-16T20:46:03+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
      "group": "Other news"
     }
    ]
