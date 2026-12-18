@@ -4,11 +4,11 @@
    "group": "Arrests, courts and policy",
    "items": [
     {
-     "title": "TikTok fined $2 bilion in Europe over addictive design",
-     "summary": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+     "title": "Chatbots Are Your Frontline and Your Biggest Risk",
+     "summary": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security…",
      "source": "BleepingComputer",
-     "date": "2026-12-17T13:24:48+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+     "date": "2026-12-18T15:00:10+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
      "group": "Arrests, courts and policy"
     }
    ]
@@ -16,6 +16,30 @@
   {
    "group": "Breaches and ransomware",
    "items": [
+    {
+     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+     "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:45:31+00:00",
+     "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+     "summary": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini…",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T14:36:17+00:00",
+     "url": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Fake Job Interview Led to 1Password Data Breach",
+     "summary": "A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code. The post Fake Job Interview Led to 1Password Data Breach appeared first on…",
+     "source": "SecurityWeek",
+     "date": "2026-12-18T14:31:09+00:00",
+     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/",
+     "group": "Breaches and ransomware"
+    },
     {
      "title": "Microsoft Security Scan Triggered Major Azure Outage",
      "summary": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek.",
@@ -82,20 +106,26 @@
      "date": "2026-12-17T14:41:17+00:00",
      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-     "summary": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first…",
-     "source": "SecurityWeek",
-     "date": "2026-12-17T12:34:51+00:00",
-     "url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+     "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help…",
+     "source": "The Hacker News",
+     "date": "2026-12-18T17:44:35+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-133303",
+      "CVE-2026-133323",
+      "CVE-2026-133324",
+      "CVE-2026-133275"
+     ]
+    },
     {
      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers…",
@@ -284,14 +314,6 @@
      "date": "2026-12-17T13:51:19+00:00",
      "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-     "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T12:40:00+00:00",
-     "url": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-     "group": "Exploited right now"
     }
    ]
   },
@@ -312,14 +334,6 @@
      "source": "BleepingComputer",
      "date": "2026-12-17T17:32:37+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-     "summary": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN…",
-     "source": "The Hacker News",
-     "date": "2026-12-17T12:57:41+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
      "group": "Malware and campaigns"
     }
    ]
@@ -365,14 +379,6 @@
      "source": "The Hacker News",
      "date": "2026-12-17T14:24:20+00:00",
      "url": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-     "summary": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-17T12:21:42+00:00",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
      "group": "Other news"
     }
    ]

@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-18T13:08:30+00:00",
+ "generated_at": "2026-12-18T18:04:37+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
  "by_group": [
   {
    "name": "2027 Dataleaks",
-   "count": 35
+   "count": 34
   },
   {
    "name": "medusalocker",
-   "count": 15
+   "count": 14
   },
   {
    "name": "play",
@@ -29,18 +29,18 @@
    "count": 4
   },
   {
-   "name": "anubis",
-   "count": 3
+   "name": "rhysida",
+   "count": 4
   },
   {
-   "name": "lockbit5",
+   "name": "anubis",
    "count": 3
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 24
+   "count": 23
   },
   {
    "name": "Healthcare",
@@ -48,15 +48,15 @@
   },
   {
    "name": "Technology",
-   "count": 11
+   "count": 12
   },
   {
    "name": "Financial Services",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Government & Defense",
-   "count": 8
+   "count": 9
   },
   {
    "name": "Retail & E-Commerce",
@@ -66,13 +66,13 @@
  "by_country": [
   {
    "code": "US",
-   "count": 35,
+   "count": 37,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "GB",
-   "count": 8,
+   "count": 7,
    "lat": 51.5,
    "lon": -0.1
   },
@@ -101,16 +101,10 @@
    "lon": -3.7
   },
   {
-   "code": "CA",
+   "code": "IL",
    "count": 2,
-   "lat": 43.7,
-   "lon": -79.4
-  },
-  {
-   "code": "FR",
-   "count": 2,
-   "lat": 48.9,
-   "lon": 2.35
+   "lat": 32.1,
+   "lon": 34.8
   },
   {
    "code": "IN",
@@ -143,6 +137,12 @@
    "lon": 4.4
   },
   {
+   "code": "CA",
+   "count": 1,
+   "lat": 43.7,
+   "lon": -79.4
+  },
+  {
    "code": "CH",
    "count": 1,
    "lat": 46.9,
@@ -167,16 +167,16 @@
    "lon": 24.9
   },
   {
+   "code": "FR",
+   "count": 1,
+   "lat": 48.9,
+   "lon": 2.35
+  },
+  {
    "code": "GR",
    "count": 1,
    "lat": 38.0,
    "lon": 23.7
-  },
-  {
-   "code": "IL",
-   "count": 1,
-   "lat": 32.1,
-   "lon": 34.8
   },
   {
    "code": "NZ",
@@ -211,13 +211,40 @@
  ],
  "victims": [
   {
-   "victim": "Théâtre français de Toronto",
-   "group": "Wallstreet",
-   "date": "2026-12-18T08:33:24+00:00",
+   "victim": "VAST Data",
+   "group": "Handsome Boy Hacking Club",
+   "date": "2026-12-18T13:23:16+00:00",
    "attack_date": "2026-12-18",
-   "country": "CA",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/VGjDqcOidHJlIGZyYW7Dp2FpcyBkZSBUb3JvbnRvQFdhbGxzdHJlZXQ="
+   "country": "IL",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/VkFTVCBEYXRhQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI="
+  },
+  {
+   "victim": "knightsplc.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-18T13:20:26+00:00",
+   "attack_date": "2026-12-18",
+   "country": "GB",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/a25pZ2h0c3BsYy5jb21AMjAyNyBEYXRhbGVha3M="
+  },
+  {
+   "victim": "Wilshire Law Firm",
+   "group": "Sub-Rosa",
+   "date": "2026-12-18T11:25:18+00:00",
+   "attack_date": "2026-12-18",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/V2lsc2hpcmUgTGF3IEZpcm1AU3ViLVJvc2E="
+  },
+  {
+   "victim": "Shelby County, Indiana",
+   "group": "rhysida",
+   "date": "2026-12-18T09:10:27+00:00",
+   "attack_date": "2026-12-18",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/U2hlbGJ5IENvdW50eSwgSW5kaWFuYUByaHlzaWRh"
   },
   {
    "victim": "Nanc Contabilidade",
@@ -236,15 +263,6 @@
    "country": "BE",
    "sector": "Education",
    "url": "https://www.ransomware.live/id/aXNzZXAuYmVAaW5jcmFuc29t"
-  },
-  {
-   "victim": "Lpo Jean Moulin Beziers",
-   "group": "medusalocker",
-   "date": "2026-12-18T07:44:50+00:00",
-   "attack_date": "2026-12-18",
-   "country": "FR",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/THBvIEplYW4gTW91bGluIEJlemllcnNAbWVkdXNhbG9ja2Vy"
   },
   {
    "victim": "Hawaii Real Estate Loan Document Archive",
@@ -1082,24 +1100,6 @@
    "country": "US",
    "sector": "Professional Services",
    "url": "https://www.ransomware.live/id/d3Jrc29sdXRpb25zLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "geldards.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:23:38+00:00",
-   "attack_date": "2026-12-16",
-   "country": "GB",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Z2VsZGFyZHMuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "hcrlaw.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:23:15+00:00",
-   "attack_date": "2026-12-16",
-   "country": "GB",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/aGNybGF3LmNvbUAyMDI3IERhdGFsZWFrcw=="
   },
   {
    "victim": "State of Alberta (Canada)",
