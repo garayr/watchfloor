@@ -2,26 +2,26 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2339,
-  "c2_servers": 1527,
+  "total_iocs": 1959,
+  "c2_servers": 1258,
   "families": [
    {
-    "name": "Mirai",
-    "iocs": 131,
-    "c2": 8,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 85,
-    "c2": 4,
+    "iocs": 65,
+    "c2": 3,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "ClearFake",
-    "iocs": 67,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+    "name": "Mirai",
+    "iocs": 64,
+    "c2": 5,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
+    "name": "Unknown Stealer",
+    "iocs": 64,
+    "c2": 2,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
     "name": "Coruna",
@@ -30,78 +30,78 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/ios.coruna"
    },
    {
-    "name": "XMRIG",
-    "iocs": 52,
-    "c2": 28,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
+    "name": "ClearFake",
+    "iocs": 57,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Ghost RAT",
-    "iocs": 51,
-    "c2": 17,
+    "iocs": 49,
+    "c2": 15,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.ghost_rat"
    },
    {
-    "name": "Tofsee",
-    "iocs": 49,
-    "c2": 49,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.tofsee"
-   },
-   {
-    "name": "Vidar",
-    "iocs": 49,
-    "c2": 44,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
     "name": "Mozi",
-    "iocs": 43,
+    "iocs": 36,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
-    "name": "VShell",
-    "iocs": 40,
-    "c2": 37,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+    "name": "Vidar",
+    "iocs": 36,
+    "c2": 36,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
+    "name": "magecart",
+    "iocs": 34,
+    "c2": 7,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.magecart"
+   },
+   {
+    "name": "XMRIG",
+    "iocs": 32,
+    "c2": 27,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 997,
+  "online": 961,
   "top_tags": [
    {
     "name": "github",
-    "count": 942
+    "count": 798
    },
    {
     "name": "DEVPOPPER",
-    "count": 920
+    "count": 663
    },
    {
     "name": "PolinRider",
-    "count": 920
+    "count": 661
    },
    {
     "name": "js",
-    "count": 904
+    "count": 647
    },
    {
     "name": "TxDataHiding",
-    "count": 733
+    "count": 484
    },
    {
     "name": "VSCode",
-    "count": 187
+    "count": 181
+   },
+   {
+    "name": "SmartLoader",
+    "count": 133
    },
    {
     "name": "Mozi",
-    "count": 38
-   },
-   {
-    "name": "elf",
-    "count": 20
+    "count": 72
    }
   ]
  },
@@ -433,51 +433,6 @@
    "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4"
   },
   {
-   "name": "Shellpanel: GitHub CI Hijacked to Exploit CVE-2026-41940",
-   "summary": "The Shellpanel campaign hijacks GitHub CI/CD infrastructure to conduct large-scale internet scanning operations. Attackers compromised 937 repositories across 772 GitHub accounts, deploying malicious workflows and…",
-   "date": "2026-12-17T13:06:57+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "TOOLKIT v2"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "shellpanel",
-    "credential harvesting",
-    "toolkit v2",
-    "cpanel exploitation",
-    "internet scanning",
-    "cve-2026-33725"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b23de7182f42fa4eb6982d9"
-  },
-  {
-   "name": "WA Extractor and WA Sync: Inside a large-scale WhatsApp account-theft operation in Asia Pacific",
-   "summary": "A large-scale WhatsApp account-theft operation targeting small and medium businesses across Asia-Pacific, particularly Southeast Asia, has been active since February 2026. Attackers distribute fake business documents…",
-   "date": "2026-12-17T13:00:55+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "WA Extractor",
-    "WA Sync",
-    "Winos 4.0",
-    "10FXRAT"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "session hijacking",
-    "business email compromise",
-    "10fxrat",
-    "winos 4.0",
-    "credential theft",
-    "whatsapp account theft"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b23dd077e484e522dd97f2f"
-  },
-  {
    "name": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
    "summary": "WhiteArmor emerged in October 2026 as a data extortion group targeting organizations across multiple sectors and continents, including high-profile victims like Maersk and Foxconn. Analysis of their affiliate panel…",
    "date": "2026-12-17T13:00:54+00:00",
@@ -508,13 +463,70 @@
     "affiliate panel"
    ],
    "url": "https://otx.alienvault.com/pulse/6b23dd0641bfb1e4ca773bb6"
+  },
+  {
+   "name": "GhostWaves and GHOSTBLADE: How Coruna and DarkSword Evolved into Multi-Chain iOS Delivery Hubs",
+   "summary": "Between October 29 and December 14, 2026, threat actors consolidated Coruna and DarkSword iOS exploit infrastructure into unified multi-chain delivery hubs capable of simultaneously serving multiple exploit families…",
+   "date": "2026-12-17T09:19:13+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Coruna",
+    "DarkSword",
+    "GhostWave",
+    "GHOSTBLADE"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "exploit kit",
+    "ghostwave",
+    "ghostblade",
+    "webkit rce",
+    "coruna",
+    "darksword"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b23a911ca014c2d393fc0e8"
+  },
+  {
+   "name": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+   "summary": "Nightmare Eclipse, also known as Chaotic Eclipse and Dead Eclipse, is a rogue threat actor that emerged in April 2026, operating from Russian-geolocated infrastructure. This individual conducts high-impact zero-day…",
+   "date": "2026-11-19T08:26:02+00:00",
+   "author": "AlienVault",
+   "adversary": "Eclipse",
+   "malware": [],
+   "countries": [
+    "United States of America",
+    "Brazil",
+    "British Indian Ocean Territory",
+    "France",
+    "India",
+    "Italy"
+   ],
+   "industries": [
+    "Retail",
+    "Transportation",
+    "Healthcare",
+    "Manufacturing",
+    "Technology",
+    "Education"
+   ],
+   "tags": [
+    "privilege escalation",
+    "nightmare eclipse",
+    "enterprise networks",
+    "zero-day exploitation",
+    "cve-2026-50656",
+    "windows targeting"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6afeb29a01ebff4882e70dae"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-19T05:56:52+00:00",
-  "sans": "2026-12-19T05:56:52+00:00",
-  "otx": "2026-12-19T05:56:52+00:00",
-  "urlhaus": "2026-12-19T05:56:52+00:00"
+  "threatfox": "2026-12-19T11:28:24+00:00",
+  "sans": "2026-12-19T11:28:24+00:00",
+  "otx": "2026-12-19T11:28:24+00:00",
+  "urlhaus": "2026-12-19T11:28:24+00:00"
  },
- "generated_at": "2026-12-19T05:56:52+00:00"
+ "generated_at": "2026-12-19T11:28:24+00:00"
 }

@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-19T05:56:52+00:00",
+ "generated_at": "2026-12-19T11:28:24+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
  "by_group": [
   {
    "name": "2027 Dataleaks",
-   "count": 29
+   "count": 27
   },
   {
    "name": "medusalocker",
@@ -21,6 +21,10 @@
    "count": 5
   },
   {
+   "name": "EndZone",
+   "count": 4
+  },
+  {
    "name": "Vortex",
    "count": 4
   },
@@ -31,32 +35,28 @@
   {
    "name": "qilin",
    "count": 4
-  },
-  {
-   "name": "anubis",
-   "count": 3
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 22
-  },
-  {
-   "name": "Healthcare",
-   "count": 12
+   "count": 23
   },
   {
    "name": "Financial Services",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Government & Defense",
-   "count": 10
+   "count": 11
+  },
+  {
+   "name": "Healthcare",
+   "count": 11
   },
   {
    "name": "Technology",
-   "count": 10
+   "count": 9
   },
   {
    "name": "Retail & E-Commerce",
@@ -84,7 +84,7 @@
   },
   {
    "code": "AU",
-   "count": 3,
+   "count": 4,
    "lat": -33.9,
    "lon": 151.2
   },
@@ -95,10 +95,10 @@
    "lon": -3.7
   },
   {
-   "code": "IT",
+   "code": "PH",
    "count": 3,
-   "lat": 41.9,
-   "lon": 12.5
+   "lat": 14.6,
+   "lon": 121.0
   },
   {
    "code": "CA",
@@ -125,16 +125,10 @@
    "lon": 72.9
   },
   {
-   "code": "MX",
+   "code": "IT",
    "count": 2,
-   "lat": 19.4,
-   "lon": -99.1
-  },
-  {
-   "code": "PH",
-   "count": 2,
-   "lat": 14.6,
-   "lon": 121.0
+   "lat": 41.9,
+   "lon": 12.5
   },
   {
    "code": "AE",
@@ -185,6 +179,12 @@
    "lon": 23.7
   },
   {
+   "code": "MX",
+   "count": 1,
+   "lat": 19.4,
+   "lon": -99.1
+  },
+  {
    "code": "NZ",
    "count": 1,
    "lat": -36.8,
@@ -216,6 +216,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "USPS — Sample Pack (10 datasets)",
+   "group": "TheCabal",
+   "date": "2026-12-19T04:02:11+00:00",
+   "attack_date": "2026-12-19",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/VVNQUyDigJQgU2FtcGxlIFBhY2sgKDEwIGRhdGFzZXRzKUBUaGVDYWJhbA=="
+  },
+  {
+   "victim": "Banlaw.com",
+   "group": "EndZone",
+   "date": "2026-12-19T02:52:18+00:00",
+   "attack_date": "2026-12-19",
+   "country": "AU",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/QmFubGF3LmNvbUBFbmRab25l"
+  },
+  {
+   "victim": "UCA General Insurance Services, Inc.",
+   "group": "EndZone",
+   "date": "2026-12-19T02:51:58+00:00",
+   "attack_date": "2026-12-19",
+   "country": "PH",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/VUNBIEdlbmVyYWwgSW5zdXJhbmNlIFNlcnZpY2VzLCBJbmMuQEVuZFpvbmU="
+  },
   {
    "victim": "Redacted",
    "group": "Handsome Boy Hacking Club",
@@ -1079,33 +1106,6 @@
    "country": "US",
    "sector": "Professional Services",
    "url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDLkBhbnViaXM="
-  },
-  {
-   "victim": "IRCCS Ospedale San Raffaele",
-   "group": "anubis",
-   "date": "2026-12-16T19:37:56+00:00",
-   "attack_date": "2026-12-16",
-   "country": "IT",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/SVJDQ1MgT3NwZWRhbGUgU2FuIFJhZmZhZWxlQGFudWJpcw=="
-  },
-  {
-   "victim": "transova.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:28:43+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/dHJhbnNvdmEuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "tutera.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:28:20+00:00",
-   "attack_date": "2026-12-16",
-   "country": "MX",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/dHV0ZXJhLmNvbUAyMDI3IERhdGFsZWFrcw=="
   },
   {
    "victim": "State of Alberta (Canada)",
