@@ -2,25 +2,13 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1959,
-  "c2_servers": 1258,
+  "total_iocs": 1921,
+  "c2_servers": 1236,
   "families": [
    {
-    "name": "Unknown Loader",
-    "iocs": 65,
-    "c2": 3,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 64,
-    "c2": 5,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "Unknown Stealer",
-    "iocs": 64,
-    "c2": 2,
+    "iocs": 78,
+    "c2": 3,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
@@ -30,28 +18,28 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/ios.coruna"
    },
    {
+    "name": "Unknown Loader",
+    "iocs": 61,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
+    "name": "Mirai",
+    "iocs": 56,
+    "c2": 8,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 57,
+    "iocs": 51,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Ghost RAT",
-    "iocs": 49,
-    "c2": 15,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.ghost_rat"
-   },
-   {
     "name": "Mozi",
-    "iocs": 36,
+    "iocs": 39,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
-    "name": "Vidar",
-    "iocs": 36,
-    "c2": 36,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "magecart",
@@ -64,44 +52,56 @@
     "iocs": 32,
     "c2": 27,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
+   },
+   {
+    "name": "VShell",
+    "iocs": 28,
+    "c2": 28,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 22,
+    "c2": 20,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 961,
+  "online": 990,
   "top_tags": [
    {
+    "name": "js",
+    "count": 907
+   },
+   {
     "name": "github",
-    "count": 798
+    "count": 874
    },
    {
     "name": "DEVPOPPER",
-    "count": 663
+    "count": 850
    },
    {
     "name": "PolinRider",
-    "count": 661
-   },
-   {
-    "name": "js",
-    "count": 647
+    "count": 850
    },
    {
     "name": "TxDataHiding",
-    "count": 484
+    "count": 578
    },
    {
     "name": "VSCode",
-    "count": 181
+    "count": 272
    },
    {
     "name": "SmartLoader",
-    "count": 133
+    "count": 87
    },
    {
     "name": "Mozi",
-    "count": 72
+    "count": 33
    }
   ]
  },
@@ -433,38 +433,6 @@
    "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4"
   },
   {
-   "name": "Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel",
-   "summary": "WhiteArmor emerged in October 2026 as a data extortion group targeting organizations across multiple sectors and continents, including high-profile victims like Maersk and Foxconn. Analysis of their affiliate panel…",
-   "date": "2026-12-17T13:00:54+00:00",
-   "author": "AlienVault",
-   "adversary": "Whitearmor",
-   "malware": [
-    "WhiteArmor"
-   ],
-   "countries": [
-    "Brazil",
-    "Colombia",
-    "Curaçao"
-   ],
-   "industries": [
-    "Transportation",
-    "Logistics",
-    "Manufacturing",
-    "Healthcare",
-    "Technology",
-    "Government"
-   ],
-   "tags": [
-    "rust encryptor",
-    "edr evasion",
-    "whitearmor",
-    "data extortion",
-    "cve-2025-60349",
-    "affiliate panel"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b23dd0641bfb1e4ca773bb6"
-  },
-  {
    "name": "GhostWaves and GHOSTBLADE: How Coruna and DarkSword Evolved into Multi-Chain iOS Delivery Hubs",
    "summary": "Between October 29 and December 14, 2026, threat actors consolidated Coruna and DarkSword iOS exploit infrastructure into unified multi-chain delivery hubs capable of simultaneously serving multiple exploit families…",
    "date": "2026-12-17T09:19:13+00:00",
@@ -487,6 +455,35 @@
     "darksword"
    ],
    "url": "https://otx.alienvault.com/pulse/6b23a911ca014c2d393fc0e8"
+  },
+  {
+   "name": "US Bank, IRS, and Social Security Logins Stolen by a Russian-Speaking Operation",
+   "summary": "A Russian-speaking credential-theft operation compromised 603 Windows systems between October and November 2026, stealing US bank credentials and federal identity logins from victims' own machines. Operating from a…",
+   "date": "2026-11-19T15:44:52+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "HavoX",
+    "Phantom53",
+    "Kraken Bridge"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "industries": [
+    "Finance",
+    "Government",
+    "Technology"
+   ],
+   "tags": [
+    "rmm-persistence",
+    "federal-identity",
+    "cryptocurrency-theft",
+    "chrome-encryption-bypass",
+    "password-manager-cracking",
+    "havox"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6aff1974fdd6b0d529aa3708"
   },
   {
    "name": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
@@ -523,10 +520,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-19T11:28:24+00:00",
+  "threatfox": "2026-12-19T15:59:55+00:00",
   "sans": "2026-12-19T11:28:24+00:00",
-  "otx": "2026-12-19T11:28:24+00:00",
-  "urlhaus": "2026-12-19T11:28:24+00:00"
+  "otx": "2026-12-19T15:59:55+00:00",
+  "urlhaus": "2026-12-19T15:59:55+00:00"
  },
- "generated_at": "2026-12-19T11:28:24+00:00"
+ "generated_at": "2026-12-19T15:59:55+00:00"
 }
