@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-19T15:59:55+00:00",
+ "generated_at": "2026-12-19T19:38:42+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
- "total": 100,
+ "total": 99,
  "by_group": [
   {
    "name": "2027 Dataleaks",
@@ -13,11 +13,11 @@
    "count": 14
   },
   {
-   "name": "rhysida",
-   "count": 6
+   "name": "qilin",
+   "count": 5
   },
   {
-   "name": "play",
+   "name": "rhysida",
    "count": 5
   },
   {
@@ -33,21 +33,17 @@
    "count": 4
   },
   {
-   "name": "qilin",
+   "name": "play",
    "count": 4
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 22
+   "count": 20
   },
   {
    "name": "Financial Services",
-   "count": 11
-  },
-  {
-   "name": "Government & Defense",
    "count": 11
   },
   {
@@ -55,38 +51,48 @@
    "count": 11
   },
   {
+   "name": "Government & Defense",
+   "count": 10
+  },
+  {
    "name": "Technology",
    "count": 9
   },
   {
-   "name": "Retail & E-Commerce",
-   "count": 8
+   "name": "Manufacturing",
+   "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 34,
+   "count": 35,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "GB",
-   "count": 6,
+   "count": 7,
    "lat": 51.5,
    "lon": -0.1
-  },
-  {
-   "code": "BR",
-   "count": 5,
-   "lat": -23.5,
-   "lon": -46.6
   },
   {
    "code": "AU",
    "count": 4,
    "lat": -33.9,
    "lon": 151.2
+  },
+  {
+   "code": "BR",
+   "count": 4,
+   "lat": -23.5,
+   "lon": -46.6
+  },
+  {
+   "code": "CH",
+   "count": 3,
+   "lat": 46.9,
+   "lon": 7.4
   },
   {
    "code": "ES",
@@ -99,18 +105,6 @@
    "count": 3,
    "lat": 14.6,
    "lon": 121.0
-  },
-  {
-   "code": "CA",
-   "count": 2,
-   "lat": 43.7,
-   "lon": -79.4
-  },
-  {
-   "code": "CH",
-   "count": 2,
-   "lat": 46.9,
-   "lon": 7.4
   },
   {
    "code": "DE",
@@ -137,16 +131,22 @@
    "lon": 12.5
   },
   {
-   "code": "AE",
-   "count": 1,
-   "lat": 24.5,
-   "lon": 54.4
+   "code": "MX",
+   "count": 2,
+   "lat": 19.4,
+   "lon": -99.1
   },
   {
    "code": "BE",
    "count": 1,
    "lat": 50.8,
    "lon": 4.4
+  },
+  {
+   "code": "CA",
+   "count": 1,
+   "lat": 43.7,
+   "lon": -79.4
   },
   {
    "code": "CY",
@@ -167,22 +167,10 @@
    "lon": 24.9
   },
   {
-   "code": "FR",
-   "count": 1,
-   "lat": 48.9,
-   "lon": 2.35
-  },
-  {
    "code": "GR",
    "count": 1,
    "lat": 38.0,
    "lon": 23.7
-  },
-  {
-   "code": "MX",
-   "count": 1,
-   "lat": 19.4,
-   "lon": -99.1
   },
   {
    "code": "NZ",
@@ -203,12 +191,6 @@
    "lon": 37.6
   },
   {
-   "code": "SE",
-   "count": 1,
-   "lat": 59.3,
-   "lon": 18.1
-  },
-  {
    "code": "SG",
    "count": 1,
    "lat": 1.35,
@@ -216,6 +198,60 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Cens",
+   "group": "ven0m",
+   "date": "2026-12-19T15:13:53+00:00",
+   "attack_date": "2026-12-19",
+   "country": "CH",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/Q2Vuc0B2ZW4wbQ=="
+  },
+  {
+   "victim": "Industrial Louvers, Inc.",
+   "group": "Barracuda",
+   "date": "2026-12-19T13:20:46+00:00",
+   "attack_date": "2026-12-19",
+   "country": "US",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/SW5kdXN0cmlhbCBMb3V2ZXJzLCBJbmMuQEJhcnJhY3VkYQ=="
+  },
+  {
+   "victim": "ExteNet Systems",
+   "group": "qilin",
+   "date": "2026-12-19T13:14:48+00:00",
+   "attack_date": "2026-12-19",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/RXh0ZU5ldCBTeXN0ZW1zQHFpbGlu"
+  },
+  {
+   "victim": "Savills PLC",
+   "group": "metaencryptor",
+   "date": "2026-12-19T12:10:56+00:00",
+   "attack_date": "2026-12-18",
+   "country": "GB",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/U2F2aWxscyBQTENAbWV0YWVuY3J5cHRvcg=="
+  },
+  {
+   "victim": "MSU Billings Foundation",
+   "group": "metaencryptor",
+   "date": "2026-12-19T12:10:25+00:00",
+   "attack_date": "2026-12-18",
+   "country": "US",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/TVNVIEJpbGxpbmdzIEZvdW5kYXRpb25AbWV0YWVuY3J5cHRvcg=="
+  },
+  {
+   "victim": "Beetmann",
+   "group": "metaencryptor",
+   "date": "2026-12-19T12:09:53+00:00",
+   "attack_date": "2026-12-18",
+   "country": "MX",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/QmVldG1hbm5AbWV0YWVuY3J5cHRvcg=="
+  },
   {
    "victim": "Hilcorp Energy Company",
    "group": "Falcon",
@@ -775,15 +811,6 @@
    "url": "https://www.ransomware.live/id/U3RhbmxleSBCbGFjayAmIERlY2tlckBSZWR3aXJl"
   },
   {
-   "victim": "Americana (KFC)",
-   "group": "TakeOver",
-   "date": "2026-12-17T11:21:05+00:00",
-   "attack_date": "2026-12-16",
-   "country": "AE",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/QW1lcmljYW5hIChLRkMpQFRha2VPdmVy"
-  },
-  {
    "victim": "Weinberg Wheeler Hudgins Gunn & Dial",
    "group": "SilentRansomGroup",
    "date": "2026-12-17T09:40:21+00:00",
@@ -845,24 +872,6 @@
    "country": "ES",
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/R3JpZm9sc0BWb3J0ZXg="
-  },
-  {
-   "victim": "Quadient Neopost",
-   "group": "thegentlemen",
-   "date": "2026-12-17T00:40:11+00:00",
-   "attack_date": "2026-12-16",
-   "country": "FR",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/UXVhZGllbnQgTmVvcG9zdEB0aGVnZW50bGVtZW4="
-  },
-  {
-   "victim": "NORR Group",
-   "group": "thegentlemen",
-   "date": "2026-12-17T00:35:58+00:00",
-   "attack_date": "2026-12-16",
-   "country": "SE",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Tk9SUiBHcm91cEB0aGVnZW50bGVtZW4="
   },
   {
    "victim": "kmkconsultinginc.com",
@@ -1079,42 +1088,6 @@
    "country": "US",
    "sector": "Professional Services",
    "url": "https://www.ransomware.live/id/dGFpbG9yZWRtYW5hZ2VtZW50LmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "Braip",
-   "group": "rhysida",
-   "date": "2026-12-16T21:09:42+00:00",
-   "attack_date": "2026-12-16",
-   "country": "BR",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/QnJhaXBAcmh5c2lkYQ=="
-  },
-  {
-   "victim": "Rhode Island Novelty",
-   "group": "play",
-   "date": "2026-12-16T21:08:40+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/UmhvZGUgSXNsYW5kIE5vdmVsdHlAcGxheQ=="
-  },
-  {
-   "victim": "R. S. & Associates, CPA-PSC",
-   "group": "anubis",
-   "date": "2026-12-16T19:39:47+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Ui4gUy4gJiBBc3NvY2lhdGVzLCBDUEEtUFNDQGFudWJpcw=="
-  },
-  {
-   "victim": "State of Alberta (Canada)",
-   "group": "azur",
-   "date": "2026-12-12T17:01:28+00:00",
-   "attack_date": "2026-12-17",
-   "country": "CA",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/U3RhdGUgb2YgQWxiZXJ0YSAoQ2FuYWRhKUBhenVy"
   }
  ]
 }
