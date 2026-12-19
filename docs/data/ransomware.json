@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-18T21:54:25+00:00",
+ "generated_at": "2026-12-19T00:58:25+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
  "by_group": [
   {
    "name": "2027 Dataleaks",
-   "count": 33
+   "count": 32
   },
   {
    "name": "medusalocker",
@@ -40,11 +40,11 @@
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 21
+   "count": 22
   },
   {
    "name": "Healthcare",
-   "count": 14
+   "count": 13
   },
   {
    "name": "Technology",
@@ -72,7 +72,7 @@
   },
   {
    "code": "GB",
-   "count": 7,
+   "count": 6,
    "lat": 51.5,
    "lon": -0.1
   },
@@ -84,7 +84,7 @@
   },
   {
    "code": "AU",
-   "count": 4,
+   "count": 3,
    "lat": -33.9,
    "lon": 151.2
   },
@@ -101,6 +101,12 @@
    "lon": -3.7
   },
   {
+   "code": "IT",
+   "count": 3,
+   "lat": 41.9,
+   "lon": 12.5
+  },
+  {
    "code": "IL",
    "count": 2,
    "lat": 32.1,
@@ -111,12 +117,6 @@
    "count": 2,
    "lat": 19.1,
    "lon": 72.9
-  },
-  {
-   "code": "IT",
-   "count": 2,
-   "lat": 41.9,
-   "lon": 12.5
   },
   {
    "code": "MX",
@@ -191,6 +191,12 @@
    "lon": 121.0
   },
   {
+   "code": "PL",
+   "count": 1,
+   "lat": 52.2,
+   "lon": 21.0
+  },
+  {
    "code": "RU",
    "count": 1,
    "lat": 55.75,
@@ -210,6 +216,24 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Carlsberg Polska",
+   "group": "Alduin",
+   "date": "2026-12-18T20:50:45+00:00",
+   "attack_date": "2026-12-18",
+   "country": "PL",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4="
+  },
+  {
+   "victim": "Chiomenti",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-18T20:50:22+00:00",
+   "attack_date": "2026-12-18",
+   "country": "IT",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/Q2hpb21lbnRpQDIwMjcgRGF0YWxlYWtz"
+  },
   {
    "victim": "City And County Of Honolulu",
    "group": "Shiba",
@@ -1082,24 +1106,6 @@
    "country": "DE",
    "sector": "Technology",
    "url": "https://www.ransomware.live/id/dm9jb3Zpc2lvbi5jb21AMjAyNyBEYXRhbGVha3M="
-  },
-  {
-   "victim": "vwv.co.uk",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:26:05+00:00",
-   "attack_date": "2026-12-16",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/dnd2LmNvLnVrQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "warrigal.com.au",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:25:31+00:00",
-   "attack_date": "2026-12-16",
-   "country": "AU",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/d2FycmlnYWwuY29tLmF1QDIwMjcgRGF0YWxlYWtz"
   },
   {
    "victim": "State of Alberta (Canada)",

@@ -2,37 +2,31 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2237,
-  "c2_servers": 1597,
+  "total_iocs": 2114,
+  "c2_servers": 1523,
   "families": [
    {
     "name": "Mirai",
-    "iocs": 124,
+    "iocs": 118,
     "c2": 7,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "Unknown Loader",
-    "iocs": 78,
+    "iocs": 70,
     "c2": 3,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "XMRIG",
-    "iocs": 78,
-    "c2": 53,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 69,
+    "iocs": 66,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Vidar",
-    "iocs": 61,
-    "c2": 56,
+    "iocs": 60,
+    "c2": 55,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
@@ -40,6 +34,12 @@
     "iocs": 51,
     "c2": 17,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.ghost_rat"
+   },
+   {
+    "name": "XMRIG",
+    "iocs": 50,
+    "c2": 28,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    },
    {
     "name": "Tofsee",
@@ -55,53 +55,53 @@
    },
    {
     "name": "VShell",
-    "iocs": 38,
-    "c2": 35,
+    "iocs": 41,
+    "c2": 38,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
-    "name": "Unknown RAT",
-    "iocs": 35,
-    "c2": 12,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+    "name": "Mozi",
+    "iocs": 39,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 996,
+  "online": 993,
   "top_tags": [
    {
-    "name": "DEVPOPPER",
-    "count": 962
-   },
-   {
     "name": "github",
-    "count": 962
+    "count": 931
    },
    {
-    "name": "js",
-    "count": 932
+    "name": "DEVPOPPER",
+    "count": 926
    },
    {
     "name": "PolinRider",
-    "count": 631
+    "count": 926
+   },
+   {
+    "name": "js",
+    "count": 912
    },
    {
     "name": "TxDataHiding",
-    "count": 579
+    "count": 581
    },
    {
     "name": "VSCode",
-    "count": 383
+    "count": 345
    },
    {
-    "name": "Mozi",
-    "count": 30
+    "name": "ua-wget",
+    "count": 38
    },
    {
-    "name": "py",
-    "count": 30
+    "name": "elf",
+    "count": 28
    }
   ]
  },
@@ -433,42 +433,6 @@
    "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4"
   },
   {
-   "name": "From Cobalt Strike hunting for BeaconBeagle to Emperador ransomware",
-   "summary": "Emperador is a ransomware-as-a-service operation active since at least August 2026. A hunting methodology beginning with default Cobalt Strike 404 responses and forgotten certificate fields led to discovery of a Linux…",
-   "date": "2026-12-17T13:06:58+00:00",
-   "author": "AlienVault",
-   "adversary": "Emperador",
-   "malware": [
-    "Emperador",
-    "Cobalt Strike - S0154"
-   ],
-   "countries": [
-    "United States of America",
-    "Argentina",
-    "Belgium",
-    "Brazil",
-    "Italy",
-    "Philippines"
-   ],
-   "industries": [
-    "Energy",
-    "Technology",
-    "Government",
-    "Healthcare",
-    "Transportation",
-    "Manufacturing"
-   ],
-   "tags": [
-    "emperador",
-    "windows-encryptor",
-    "rust",
-    "ransomware-as-a-service",
-    "vm-evasion",
-    "leak-site"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b23de72989677189c228102"
-  },
-  {
    "name": "Shellpanel: GitHub CI Hijacked to Exploit CVE-2026-41940",
    "summary": "The Shellpanel campaign hijacks GitHub CI/CD infrastructure to conduct large-scale internet scanning operations. Attackers compromised 937 repositories across 772 GitHub accounts, deploying malicious workflows and…",
    "date": "2026-12-17T13:06:57+00:00",
@@ -507,13 +471,37 @@
     "credential theft"
    ],
    "url": "https://otx.alienvault.com/pulse/6b23de713779f9f8eddce395"
+  },
+  {
+   "name": "WA Extractor and WA Sync: Inside a large-scale WhatsApp account-theft operation in Asia Pacific",
+   "summary": "A large-scale WhatsApp account-theft operation targeting small and medium businesses across Asia-Pacific, particularly Southeast Asia, has been active since February 2026. Attackers distribute fake business documents…",
+   "date": "2026-12-17T13:00:55+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "WA Extractor",
+    "WA Sync",
+    "Winos 4.0",
+    "10FXRAT"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "session hijacking",
+    "business email compromise",
+    "10fxrat",
+    "winos 4.0",
+    "credential theft",
+    "whatsapp account theft"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b23dd077e484e522dd97f2f"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-18T21:54:25+00:00",
-  "sans": "2026-12-18T21:54:25+00:00",
-  "otx": "2026-12-18T21:54:25+00:00",
-  "urlhaus": "2026-12-18T21:54:25+00:00"
+  "threatfox": "2026-12-19T00:58:25+00:00",
+  "sans": "2026-12-19T00:58:25+00:00",
+  "otx": "2026-12-19T00:58:25+00:00",
+  "urlhaus": "2026-12-19T00:58:25+00:00"
  },
- "generated_at": "2026-12-18T21:54:25+00:00"
+ "generated_at": "2026-12-19T00:58:25+00:00"
 }
