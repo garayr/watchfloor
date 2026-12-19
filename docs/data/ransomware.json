@@ -1,16 +1,20 @@
 {
- "generated_at": "2026-12-19T00:58:25+00:00",
+ "generated_at": "2026-12-19T05:56:52+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
  "by_group": [
   {
    "name": "2027 Dataleaks",
-   "count": 32
+   "count": 29
   },
   {
    "name": "medusalocker",
    "count": 14
+  },
+  {
+   "name": "rhysida",
+   "count": 6
   },
   {
    "name": "play",
@@ -29,10 +33,6 @@
    "count": 4
   },
   {
-   "name": "rhysida",
-   "count": 4
-  },
-  {
    "name": "anubis",
    "count": 3
   }
@@ -44,10 +44,6 @@
   },
   {
    "name": "Healthcare",
-   "count": 13
-  },
-  {
-   "name": "Technology",
    "count": 12
   },
   {
@@ -59,14 +55,18 @@
    "count": 10
   },
   {
+   "name": "Technology",
+   "count": 10
+  },
+  {
    "name": "Retail & E-Commerce",
-   "count": 7
+   "count": 8
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 37,
+   "count": 34,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -89,12 +89,6 @@
    "lon": 151.2
   },
   {
-   "code": "DE",
-   "count": 3,
-   "lat": 50.1,
-   "lon": 8.7
-  },
-  {
    "code": "ES",
    "count": 3,
    "lat": 40.4,
@@ -105,6 +99,18 @@
    "count": 3,
    "lat": 41.9,
    "lon": 12.5
+  },
+  {
+   "code": "CA",
+   "count": 2,
+   "lat": 43.7,
+   "lon": -79.4
+  },
+  {
+   "code": "DE",
+   "count": 2,
+   "lat": 50.1,
+   "lon": 8.7
   },
   {
    "code": "IL",
@@ -125,6 +131,12 @@
    "lon": -99.1
   },
   {
+   "code": "PH",
+   "count": 2,
+   "lat": 14.6,
+   "lon": 121.0
+  },
+  {
    "code": "AE",
    "count": 1,
    "lat": 24.5,
@@ -135,12 +147,6 @@
    "count": 1,
    "lat": 50.8,
    "lon": 4.4
-  },
-  {
-   "code": "CA",
-   "count": 1,
-   "lat": 43.7,
-   "lon": -79.4
   },
   {
    "code": "CH",
@@ -185,12 +191,6 @@
    "lon": 174.8
   },
   {
-   "code": "PH",
-   "count": 1,
-   "lat": 14.6,
-   "lon": 121.0
-  },
-  {
    "code": "PL",
    "count": 1,
    "lat": 52.2,
@@ -216,6 +216,42 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Redacted",
+   "group": "Handsome Boy Hacking Club",
+   "date": "2026-12-19T00:24:18+00:00",
+   "attack_date": "2026-12-19",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/UmVkYWN0ZWRASGFuZHNvbWUgQm95IEhhY2tpbmcgQ2x1Yg=="
+  },
+  {
+   "victim": "MERCURY DRUG CORPORATION",
+   "group": "Tempest",
+   "date": "2026-12-18T22:04:28+00:00",
+   "attack_date": "2026-12-18",
+   "country": "PH",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/TUVSQ1VSWSBEUlVHIENPUlBPUkFUSU9OQFRlbXBlc3Q="
+  },
+  {
+   "victim": "AidKit",
+   "group": "rhysida",
+   "date": "2026-12-18T21:17:30+00:00",
+   "attack_date": "2026-12-18",
+   "country": null,
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QWlkS2l0QHJoeXNpZGE="
+  },
+  {
+   "victim": "Levitt-Safety",
+   "group": "rhysida",
+   "date": "2026-12-18T21:16:57+00:00",
+   "attack_date": "2026-12-18",
+   "country": "CA",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh"
+  },
   {
    "victim": "Carlsberg Polska",
    "group": "Alduin",
@@ -775,15 +811,6 @@
    "url": "https://www.ransomware.live/id/R3JpZm9sc0BWb3J0ZXg="
   },
   {
-   "victim": "Shock Tech",
-   "group": "thegentlemen",
-   "date": "2026-12-17T00:40:32+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/U2hvY2sgVGVjaEB0aGVnZW50bGVtZW4="
-  },
-  {
    "victim": "Quadient Neopost",
    "group": "thegentlemen",
    "date": "2026-12-17T00:40:11+00:00",
@@ -1079,33 +1106,6 @@
    "country": "MX",
    "sector": "Education",
    "url": "https://www.ransomware.live/id/dHV0ZXJhLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "upwardhealth.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:27:46+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/dXB3YXJkaGVhbHRoLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "urologyaustin.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:27:12+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/dXJvbG9neWF1c3Rpbi5jb21AMjAyNyBEYXRhbGVha3M="
-  },
-  {
-   "victim": "vocovision.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T19:26:38+00:00",
-   "attack_date": "2026-12-16",
-   "country": "DE",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/dm9jb3Zpc2lvbi5jb21AMjAyNyBEYXRhbGVha3M="
   },
   {
    "victim": "State of Alberta (Canada)",
