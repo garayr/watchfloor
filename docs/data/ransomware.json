@@ -1,23 +1,19 @@
 {
- "generated_at": "2026-12-20T17:38:09+00:00",
+ "generated_at": "2026-12-20T20:44:01+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
- "total": 98,
+ "total": 99,
  "by_group": [
   {
    "name": "medusalocker",
    "count": 14
   },
   {
-   "name": "2027 Dataleaks",
+   "name": "rhysida",
    "count": 8
   },
   {
    "name": "qilin",
-   "count": 6
-  },
-  {
-   "name": "rhysida",
    "count": 6
   },
   {
@@ -27,6 +23,10 @@
   {
    "name": "emperador",
    "count": 5
+  },
+  {
+   "name": "Barracuda",
+   "count": 4
   },
   {
    "name": "EndZone",
@@ -39,15 +39,15 @@
  ],
  "by_sector": [
   {
-   "name": "Professional Services",
-   "count": 14
-  },
-  {
-   "name": "Technology",
+   "name": "Financial Services",
    "count": 12
   },
   {
-   "name": "Financial Services",
+   "name": "Professional Services",
+   "count": 12
+  },
+  {
+   "name": "Technology",
    "count": 11
   },
   {
@@ -59,14 +59,14 @@
    "count": 7
   },
   {
-   "name": "Healthcare",
+   "name": "Other",
    "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 28,
+   "count": 29,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -77,16 +77,16 @@
    "lon": 7.4
   },
   {
+   "code": "ES",
+   "count": 5,
+   "lat": 40.4,
+   "lon": -3.7
+  },
+  {
    "code": "BR",
    "count": 4,
    "lat": -23.5,
    "lon": -46.6
-  },
-  {
-   "code": "ES",
-   "count": 4,
-   "lat": 40.4,
-   "lon": -3.7
   },
   {
    "code": "GB",
@@ -101,10 +101,10 @@
    "lon": 121.0
   },
   {
-   "code": "AU",
+   "code": "CA",
    "count": 2,
-   "lat": -33.9,
-   "lon": 151.2
+   "lat": 43.7,
+   "lon": -79.4
   },
   {
    "code": "DE",
@@ -143,16 +143,16 @@
    "lon": 16.4
   },
   {
+   "code": "AU",
+   "count": 1,
+   "lat": -33.9,
+   "lon": 151.2
+  },
+  {
    "code": "BE",
    "count": 1,
    "lat": 50.8,
    "lon": 4.4
-  },
-  {
-   "code": "CA",
-   "count": 1,
-   "lat": 43.7,
-   "lon": -79.4
   },
   {
    "code": "CY",
@@ -161,22 +161,10 @@
    "lon": 33.4
   },
   {
-   "code": "FI",
-   "count": 1,
-   "lat": 60.2,
-   "lon": 24.9
-  },
-  {
    "code": "FR",
    "count": 1,
    "lat": 48.9,
    "lon": 2.35
-  },
-  {
-   "code": "GR",
-   "count": 1,
-   "lat": 38.0,
-   "lon": 23.7
   },
   {
    "code": "IL",
@@ -210,6 +198,69 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Neptune Marine",
+   "group": "rhysida",
+   "date": "2026-12-20T15:16:39+00:00",
+   "attack_date": "2026-12-20",
+   "country": null,
+   "sector": "Transportation",
+   "url": "https://www.ransomware.live/id/TmVwdHVuZSBNYXJpbmVAcmh5c2lkYQ=="
+  },
+  {
+   "victim": "Greater Augusta Utility District",
+   "group": "qilin",
+   "date": "2026-12-20T15:15:43+00:00",
+   "attack_date": "2026-12-20",
+   "country": "US",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/R3JlYXRlciBBdWd1c3RhIFV0aWxpdHkgRGlzdHJpY3RAcWlsaW4="
+  },
+  {
+   "victim": "First Community Credit Union",
+   "group": "rhysida",
+   "date": "2026-12-20T14:19:16+00:00",
+   "attack_date": "2026-12-20",
+   "country": "US",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/Rmlyc3QgQ29tbXVuaXR5IENyZWRpdCBVbmlvbkByaHlzaWRh"
+  },
+  {
+   "victim": "Rocky View County",
+   "group": "Barracuda",
+   "date": "2026-12-20T13:51:57+00:00",
+   "attack_date": "2026-12-20",
+   "country": "CA",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/Um9ja3kgVmlldyBDb3VudHlAQmFycmFjdWRh"
+  },
+  {
+   "victim": "Standish-Sterling Community Schools",
+   "group": "Barracuda",
+   "date": "2026-12-20T13:51:25+00:00",
+   "attack_date": "2026-12-20",
+   "country": "US",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/U3RhbmRpc2gtU3RlcmxpbmcgQ29tbXVuaXR5IFNjaG9vbHNAQmFycmFjdWRh"
+  },
+  {
+   "victim": "Barton Kramer Inc.",
+   "group": "Barracuda",
+   "date": "2026-12-20T13:50:54+00:00",
+   "attack_date": "2026-12-20",
+   "country": "US",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/QmFydG9uIEtyYW1lciBJbmMuQEJhcnJhY3VkYQ=="
+  },
+  {
+   "victim": "HOY-VOY: Driving Education Platform",
+   "group": "kazu",
+   "date": "2026-12-20T13:39:05+00:00",
+   "attack_date": "2026-12-20",
+   "country": "ES",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/SE9ZLVZPWTogRHJpdmluZyBFZHVjYXRpb24gUGxhdGZvcm1Aa2F6dQ=="
+  },
   {
    "victim": "catalyst.com",
    "group": "lockbit5",
@@ -958,15 +1009,6 @@
    "url": "https://www.ransomware.live/id/TGFuemFUZWNoQEFpTG9jaw=="
   },
   {
-   "victim": "Marshall Municipal Utilities",
-   "group": "qilin",
-   "date": "2026-12-17T12:53:04+00:00",
-   "attack_date": "2026-12-17",
-   "country": "US",
-   "sector": "Energy & Utilities",
-   "url": "https://www.ransomware.live/id/TWFyc2hhbGwgTXVuaWNpcGFsIFV0aWxpdGllc0BxaWxpbg=="
-  },
-  {
    "victim": "parishmgt.com",
    "group": "m3rx",
    "date": "2026-12-17T12:09:06+00:00",
@@ -1046,51 +1088,6 @@
    "country": "ES",
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/R3JpZm9sc0BWb3J0ZXg="
-  },
-  {
-   "victim": "kmkconsultinginc.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:29:45+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/a21rY29uc3VsdGluZ2luYy5jb21AMjAyNyBEYXRhbGVha3M="
-  },
-  {
-   "victim": "kolster.fi",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:29:23+00:00",
-   "attack_date": "2026-12-16",
-   "country": "FI",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/a29sc3Rlci5maUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "legacyhealthllc.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:29:00+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/bGVnYWN5aGVhbHRobGxjLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "legalaid.nsw.gov.au",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:28:38+00:00",
-   "attack_date": "2026-12-16",
-   "country": "AU",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/bGVnYWxhaWQubnN3Lmdvdi5hdUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "liakaslaw.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:28:14+00:00",
-   "attack_date": "2026-12-16",
-   "country": "GR",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/bGlha2FzbGF3LmNvbUAyMDI3IERhdGFsZWFrcw=="
   }
  ]
 }
