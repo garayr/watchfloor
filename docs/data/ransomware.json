@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-20T06:48:55+00:00",
+ "generated_at": "2026-12-20T12:58:43+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 99,
  "by_group": [
   {
-   "name": "2027 Dataleaks",
+   "name": "medusalocker",
    "count": 14
   },
   {
-   "name": "medusalocker",
-   "count": 14
+   "name": "2027 Dataleaks",
+   "count": 11
   },
   {
    "name": "ven0m",
@@ -47,16 +47,16 @@
    "count": 11
   },
   {
-   "name": "Government & Defense",
-   "count": 11
-  },
-  {
    "name": "Technology",
    "count": 11
   },
   {
+   "name": "Government & Defense",
+   "count": 10
+  },
+  {
    "name": "Healthcare",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Manufacturing",
@@ -95,16 +95,16 @@
    "lon": -3.7
   },
   {
-   "code": "AU",
-   "count": 3,
-   "lat": -33.9,
-   "lon": 151.2
-  },
-  {
    "code": "PH",
    "count": 3,
    "lat": 14.6,
    "lon": 121.0
+  },
+  {
+   "code": "AU",
+   "count": 2,
+   "lat": -33.9,
+   "lon": 151.2
   },
   {
    "code": "DE",
@@ -123,6 +123,18 @@
    "count": 2,
    "lat": 41.9,
    "lon": 12.5
+  },
+  {
+   "code": "SG",
+   "count": 2,
+   "lat": 1.35,
+   "lon": 103.8
+  },
+  {
+   "code": "AE",
+   "count": 1,
+   "lat": 24.5,
+   "lon": 54.4
   },
   {
    "code": "BE",
@@ -189,22 +201,43 @@
    "count": 1,
    "lat": 55.75,
    "lon": 37.6
-  },
-  {
-   "code": "SG",
-   "count": 1,
-   "lat": 1.35,
-   "lon": 103.8
   }
  ],
  "victims": [
+  {
+   "victim": "scigage",
+   "group": "incransom",
+   "date": "2026-12-20T07:15:12+00:00",
+   "attack_date": "2026-12-19",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/c2NpZ2FnZUBpbmNyYW5zb20="
+  },
+  {
+   "victim": "Bolttech",
+   "group": "Syntax",
+   "date": "2026-12-20T06:30:15+00:00",
+   "attack_date": "2026-12-20",
+   "country": "SG",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4"
+  },
+  {
+   "victim": "MC Real Estate Investments",
+   "group": "Panzer",
+   "date": "2026-12-20T05:55:23+00:00",
+   "attack_date": "2026-12-20",
+   "country": null,
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy"
+  },
   {
    "victim": "GoJitsu",
    "group": "emperador",
    "date": "2026-12-20T02:22:51+00:00",
    "attack_date": "2026-12-19",
    "country": null,
-   "sector": "Technology",
+   "sector": "Transportation",
    "url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I="
   },
   {
@@ -221,7 +254,7 @@
    "group": "Sanguis",
    "date": "2026-12-19T23:31:10+00:00",
    "attack_date": "2026-12-18",
-   "country": null,
+   "country": "AE",
    "sector": "Other",
    "url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw=="
   },
@@ -1061,33 +1094,6 @@
    "country": "GB",
    "sector": "Professional Services",
    "url": "https://www.ransomware.live/id/bWFubmlrc21pdGhncm91cC5jb21AMjAyNyBEYXRhbGVha3M="
-  },
-  {
-   "victim": "marylandattorneygeneral.gov",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:26:29+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/bWFyeWxhbmRhdHRvcm5leWdlbmVyYWwuZ292QDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "metrofin.com.au",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:26:07+00:00",
-   "attack_date": "2026-12-16",
-   "country": "AU",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/bWV0cm9maW4uY29tLmF1QDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "miorthosurgeons.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:25:44+00:00",
-   "attack_date": "2026-12-16",
-   "country": null,
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/bWlvcnRob3N1cmdlb25zLmNvbUAyMDI3IERhdGFsZWFrcw=="
   }
  ]
 }

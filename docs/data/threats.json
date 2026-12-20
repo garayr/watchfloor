@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1376,
-  "c2_servers": 758,
+  "total_iocs": 1290,
+  "c2_servers": 731,
   "families": [
    {
     "name": "Unknown Stealer",
-    "iocs": 80,
+    "iocs": 82,
     "c2": 4,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
-    "name": "Mirai",
-    "iocs": 78,
-    "c2": 11,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 61,
+    "iocs": 71,
     "c2": 6,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
+    "name": "Mirai",
+    "iocs": 63,
+    "c2": 14,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 50,
+    "iocs": 44,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Mozi",
-    "iocs": 45,
+    "iocs": 27,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "XMRIG",
-    "iocs": 31,
-    "c2": 25,
+    "iocs": 26,
+    "c2": 24,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    },
    {
-    "name": "WARDENStealer",
-    "iocs": 25,
-    "c2": 19,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
-   },
-   {
     "name": "AMOS",
-    "iocs": 22,
+    "iocs": 25,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
     "name": "Unknown RAT",
-    "iocs": 20,
-    "c2": 4,
+    "iocs": 23,
+    "c2": 2,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    },
    {
-    "name": "Vidar",
-    "iocs": 20,
-    "c2": 20,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+    "name": "Cobalt Strike",
+    "iocs": 19,
+    "c2": 19,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "Remcos",
+    "iocs": 18,
+    "c2": 18,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 994,
+  "online": 983,
   "top_tags": [
    {
+    "name": "github",
+    "count": 855
+   },
+   {
     "name": "DEVPOPPER",
-    "count": 947
+    "count": 850
    },
    {
     "name": "PolinRider",
-    "count": 947
-   },
-   {
-    "name": "github",
-    "count": 947
+    "count": 850
    },
    {
     "name": "js",
-    "count": 916
+    "count": 778
    },
    {
     "name": "TxDataHiding",
-    "count": 635
+    "count": 631
    },
    {
     "name": "VSCode",
-    "count": 312
+    "count": 219
    },
    {
     "name": "py",
-    "count": 31
+    "count": 72
    },
    {
-    "name": "elf",
-    "count": 28
+    "name": "Mozi",
+    "count": 64
    }
   ]
  },
@@ -268,25 +268,6 @@
    "url": "https://otx.alienvault.com/pulse/6b24e752edee397a303e773d"
   },
   {
-   "name": "Automated C2 Extraction For The Warden Information Stealer",
-   "summary": "Warden is a Rust-based information stealer sold on Russian-speaking underground forums since July 2026, reportedly developed with assistance from Anthropic's Claude AI models. The malware employs multiple anti-analysis…",
-   "date": "2026-12-17T21:46:38+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Warden"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "infostealer",
-    "rust",
-    "miasm",
-    "warden"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b24583e8d285d57b8edff11"
-  },
-  {
    "name": "Agentic AI Behavioural Residue",
    "summary": "Agentic offensive frameworks automate selection, execution and revision of familiar intrusion techniques rather than introducing new vulnerabilities. Public incident reporting shows changes in operational tempo…",
    "date": "2026-12-17T21:46:37+00:00",
@@ -341,23 +322,6 @@
     "etherrat"
    ],
    "url": "https://otx.alienvault.com/pulse/6b24583c6f54d89334359e60"
-  },
-  {
-   "name": "Exploited FortiWeb vulnerability enables persistent administrator access",
-   "summary": "On December 16, 2026, CISA added CVE-2026-142383 to its Known Exploited Vulnerabilities catalog after active exploitation was detected against Fortinet FortiWeb appliances. This path traversal vulnerability in the…",
-   "date": "2026-12-17T21:46:36+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "web application firewall",
-    "cve-2026-142383",
-    "cve-2025-64446",
-    "fortiweb"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b24583cca810357c8aa9b68"
   },
   {
    "name": "Operation WhiteArmor",
@@ -433,6 +397,108 @@
    "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4"
   },
   {
+   "name": "Uncovered and Disrupted BADBOX 3.0, the Largest Ad Fraud Operation by Bid Volume Ever Publicly Disclosed",
+   "summary": "BADBOX 3.0 represents the largest ad fraud operation ever disclosed, generating approximately 40 billion bid requests daily and comprising over 4% of all connected TV traffic. The operation primarily targets low-cost…",
+   "date": "2026-11-20T12:58:32+00:00",
+   "author": "AlienVault",
+   "adversary": "TXCZ",
+   "malware": [
+    "BADBOX"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "ad fraud",
+    "residential proxy",
+    "backdoor",
+    "ctv traffic",
+    "badbox",
+    "pxyedge"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b0043f873dc92a1ab3560c9"
+  },
+  {
+   "name": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
+   "summary": "A financially motivated threat group designated UAT-12643 has been discovered operating malicious infrastructure targeting cryptocurrency holders, gaming platform users, and VoIP software operators. The actor deploys…",
+   "date": "2026-11-20T12:48:53+00:00",
+   "author": "AlienVault",
+   "adversary": "UAT-12643",
+   "malware": [
+    "Good Game",
+    "Overlord"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "UAT-12643",
+    "Overlord RAT",
+    "Good Game stealer",
+    "Solana blockchain"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b0041b6f254e5321e03a189"
+  },
+  {
+   "name": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
+   "summary": "A multi-tenant malware-as-a-service platform enables fraudsters to deploy fake Google Play pages and branded Android banking trojans targeting Indian financial institutions. The operation, discovered via an unprotected…",
+   "date": "2026-11-20T10:16:21+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "SecuriDropper"
+   ],
+   "countries": [
+    "British Indian Ocean Territory",
+    "India"
+   ],
+   "industries": [
+    "Finance",
+    "Government",
+    "Agriculture"
+   ],
+   "tags": [
+    "fake google play",
+    "call forwarding",
+    "securidropper",
+    "android banking trojan",
+    "card fraud",
+    "sms stealer"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b001df518d887db38d8b386"
+  },
+  {
+   "name": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+   "summary": "N0N is a financially motivated cyber extortion group that emerged in September 2026, employing data theft and extortion tactics without using traditional encryption methods. The group leverages compromised credentials…",
+   "date": "2026-11-20T08:23:35+00:00",
+   "author": "AlienVault",
+   "adversary": "n0n",
+   "malware": [],
+   "countries": [
+    "United States of America",
+    "Botswana",
+    "Canada",
+    "France",
+    "Italy",
+    "Netherlands"
+   ],
+   "industries": [
+    "Healthcare",
+    "Retail",
+    "Finance",
+    "Technology",
+    "Education",
+    "Telecommunications"
+   ],
+   "tags": [
+    "data extortion",
+    "multi-sector targeting",
+    "administrative tools",
+    "infostealer",
+    "dark web leaks",
+    "cyber extortion"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b00038798ea9ab49aa7e331"
+  },
+  {
    "name": "ARMORY CASTLE Exploits vSphere",
    "summary": "In September 2026, the suspected PRC-nexus threat actor ARMORY CASTLE exploited CVE-2026-123890, a zero-day vulnerability in VMware vCenter Server, following their initial exploitation of CVE-2026-102764 in BeyondTrust…",
    "date": "2026-11-19T20:05:50+00:00",
@@ -457,75 +523,13 @@
     "slimsavage"
    ],
    "url": "https://otx.alienvault.com/pulse/6aff569e13ea32795e9750a1"
-  },
-  {
-   "name": "US Bank, IRS, and Social Security Logins Stolen by a Russian-Speaking Operation",
-   "summary": "A Russian-speaking credential-theft operation compromised 603 Windows systems between October and November 2026, stealing US bank credentials and federal identity logins from victims' own machines. Operating from a…",
-   "date": "2026-11-19T15:44:52+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "HavoX",
-    "Phantom53",
-    "Kraken Bridge"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "industries": [
-    "Finance",
-    "Government",
-    "Technology"
-   ],
-   "tags": [
-    "rmm-persistence",
-    "federal-identity",
-    "cryptocurrency-theft",
-    "chrome-encryption-bypass",
-    "password-manager-cracking",
-    "havox"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6aff1974fdd6b0d529aa3708"
-  },
-  {
-   "name": "Eclipse Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "summary": "Nightmare Eclipse, also known as Chaotic Eclipse and Dead Eclipse, is a rogue threat actor that emerged in April 2026, operating from Russian-geolocated infrastructure. This individual conducts high-impact zero-day…",
-   "date": "2026-11-19T08:26:02+00:00",
-   "author": "AlienVault",
-   "adversary": "Eclipse",
-   "malware": [],
-   "countries": [
-    "United States of America",
-    "Brazil",
-    "British Indian Ocean Territory",
-    "France",
-    "India",
-    "Italy"
-   ],
-   "industries": [
-    "Retail",
-    "Transportation",
-    "Healthcare",
-    "Manufacturing",
-    "Technology",
-    "Education"
-   ],
-   "tags": [
-    "privilege escalation",
-    "nightmare eclipse",
-    "enterprise networks",
-    "zero-day exploitation",
-    "cve-2026-50656",
-    "windows targeting"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6afeb29a01ebff4882e70dae"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-20T06:48:55+00:00",
-  "sans": "2026-12-20T06:48:55+00:00",
-  "otx": "2026-12-20T06:48:55+00:00",
-  "urlhaus": "2026-12-20T06:48:55+00:00"
+  "threatfox": "2026-12-20T12:58:43+00:00",
+  "sans": "2026-12-20T12:58:43+00:00",
+  "otx": "2026-12-20T12:58:43+00:00",
+  "urlhaus": "2026-12-20T12:58:43+00:00"
  },
- "generated_at": "2026-12-20T06:48:55+00:00"
+ "generated_at": "2026-12-20T12:58:43+00:00"
 }
