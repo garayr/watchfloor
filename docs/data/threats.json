@@ -2,9 +2,15 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1740,
-  "c2_servers": 974,
+  "total_iocs": 1376,
+  "c2_servers": 758,
   "families": [
+   {
+    "name": "Unknown Stealer",
+    "iocs": 80,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
    {
     "name": "Mirai",
     "iocs": 78,
@@ -12,40 +18,22 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "Unknown Stealer",
-    "iocs": 74,
-    "c2": 3,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
-   },
-   {
-    "name": "Coruna",
+    "name": "Unknown Loader",
     "iocs": 61,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/ios.coruna"
+    "c2": 6,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "ClearFake",
-    "iocs": 53,
+    "iocs": 50,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Mozi",
-    "iocs": 39,
+    "iocs": 45,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
-    "name": "magecart",
-    "iocs": 34,
-    "c2": 7,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.magecart"
-   },
-   {
-    "name": "Unknown Loader",
-    "iocs": 32,
-    "c2": 7,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "XMRIG",
@@ -54,54 +42,66 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    },
    {
-    "name": "Vidar",
-    "iocs": 22,
-    "c2": 22,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+    "name": "WARDENStealer",
+    "iocs": 25,
+    "c2": 19,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
    },
    {
-    "name": "WARDENStealer",
+    "name": "AMOS",
+    "iocs": 22,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+   },
+   {
+    "name": "Unknown RAT",
     "iocs": 20,
-    "c2": 14,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 20,
+    "c2": 20,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 991,
+  "online": 994,
   "top_tags": [
    {
-    "name": "github",
-    "count": 892
-   },
-   {
     "name": "DEVPOPPER",
-    "count": 861
+    "count": 947
    },
    {
     "name": "PolinRider",
-    "count": 861
+    "count": 947
+   },
+   {
+    "name": "github",
+    "count": 947
    },
    {
     "name": "js",
-    "count": 792
+    "count": 916
    },
    {
     "name": "TxDataHiding",
-    "count": 436
+    "count": 635
    },
    {
     "name": "VSCode",
-    "count": 425
+    "count": 312
    },
    {
     "name": "py",
-    "count": 69
+    "count": 31
    },
    {
     "name": "elf",
-    "count": 63
+    "count": 28
    }
   ]
  },
@@ -522,10 +522,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-20T01:25:56+00:00",
-  "sans": "2026-12-20T01:25:56+00:00",
-  "otx": "2026-12-20T01:25:56+00:00",
-  "urlhaus": "2026-12-20T01:25:56+00:00"
+  "threatfox": "2026-12-20T06:48:55+00:00",
+  "sans": "2026-12-20T06:48:55+00:00",
+  "otx": "2026-12-20T06:48:55+00:00",
+  "urlhaus": "2026-12-20T06:48:55+00:00"
  },
- "generated_at": "2026-12-20T01:25:56+00:00"
+ "generated_at": "2026-12-20T06:48:55+00:00"
 }

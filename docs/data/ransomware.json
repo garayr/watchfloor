@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-20T01:25:56+00:00",
+ "generated_at": "2026-12-20T06:48:55+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 99,
  "by_group": [
   {
    "name": "2027 Dataleaks",
-   "count": 21
+   "count": 14
   },
   {
    "name": "medusalocker",
@@ -14,10 +14,14 @@
   },
   {
    "name": "ven0m",
-   "count": 6
+   "count": 7
   },
   {
    "name": "qilin",
+   "count": 6
+  },
+  {
+   "name": "emperador",
    "count": 5
   },
   {
@@ -31,62 +35,52 @@
   {
    "name": "Vortex",
    "count": 4
-  },
-  {
-   "name": "emperador",
-   "count": 4
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 18
-  },
-  {
-   "name": "Government & Defense",
-   "count": 12
+   "count": 15
   },
   {
    "name": "Financial Services",
    "count": 11
   },
   {
-   "name": "Healthcare",
-   "count": 10
+   "name": "Government & Defense",
+   "count": 11
   },
   {
    "name": "Technology",
-   "count": 10
+   "count": 11
+  },
+  {
+   "name": "Healthcare",
+   "count": 9
   },
   {
    "name": "Manufacturing",
-   "count": 6
+   "count": 7
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 30,
+   "count": 29,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "CH",
-   "count": 8,
+   "count": 9,
    "lat": 46.9,
    "lon": 7.4
   },
   {
    "code": "GB",
-   "count": 6,
+   "count": 5,
    "lat": 51.5,
    "lon": -0.1
-  },
-  {
-   "code": "AU",
-   "count": 4,
-   "lat": -33.9,
-   "lon": 151.2
   },
   {
    "code": "BR",
@@ -96,9 +90,15 @@
   },
   {
    "code": "ES",
-   "count": 3,
+   "count": 4,
    "lat": 40.4,
    "lon": -3.7
+  },
+  {
+   "code": "AU",
+   "count": 3,
+   "lat": -33.9,
+   "lon": 151.2
   },
   {
    "code": "PH",
@@ -113,12 +113,6 @@
    "lon": 8.7
   },
   {
-   "code": "IL",
-   "count": 2,
-   "lat": 32.1,
-   "lon": 34.8
-  },
-  {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
@@ -129,12 +123,6 @@
    "count": 2,
    "lat": 41.9,
    "lon": 12.5
-  },
-  {
-   "code": "MX",
-   "count": 2,
-   "lat": 19.4,
-   "lon": -99.1
   },
   {
    "code": "BE",
@@ -155,22 +143,34 @@
    "lon": 33.4
   },
   {
-   "code": "DK",
-   "count": 1,
-   "lat": 55.7,
-   "lon": 12.6
-  },
-  {
    "code": "FI",
    "count": 1,
    "lat": 60.2,
    "lon": 24.9
   },
   {
+   "code": "FR",
+   "count": 1,
+   "lat": 48.9,
+   "lon": 2.35
+  },
+  {
    "code": "GR",
    "count": 1,
    "lat": 38.0,
    "lon": 23.7
+  },
+  {
+   "code": "IL",
+   "count": 1,
+   "lat": 32.1,
+   "lon": 34.8
+  },
+  {
+   "code": "MX",
+   "count": 1,
+   "lat": 19.4,
+   "lon": -99.1
   },
   {
    "code": "NZ",
@@ -198,6 +198,69 @@
   }
  ],
  "victims": [
+  {
+   "victim": "GoJitsu",
+   "group": "emperador",
+   "date": "2026-12-20T02:22:51+00:00",
+   "attack_date": "2026-12-19",
+   "country": null,
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/R29KaXRzdUBlbXBlcmFkb3I="
+  },
+  {
+   "victim": "ISCKSA",
+   "group": "Sanguis",
+   "date": "2026-12-19T23:31:46+00:00",
+   "attack_date": "2026-12-19",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/SVNDS1NBQFNhbmd1aXM="
+  },
+  {
+   "victim": "NAZIH GROUP",
+   "group": "Sanguis",
+   "date": "2026-12-19T23:31:10+00:00",
+   "attack_date": "2026-12-18",
+   "country": null,
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/TkFaSUggR1JPVVBAU2FuZ3Vpcw=="
+  },
+  {
+   "victim": "CIRSA",
+   "group": "Sanguis",
+   "date": "2026-12-19T23:30:23+00:00",
+   "attack_date": "2026-12-17",
+   "country": "ES",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/Q0lSU0FAU2FuZ3Vpcw=="
+  },
+  {
+   "victim": "Office Public de l'Habitat d'Aubervilliers",
+   "group": "qilin",
+   "date": "2026-12-19T23:16:24+00:00",
+   "attack_date": "2026-12-19",
+   "country": "FR",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/T2ZmaWNlIFB1YmxpYyBkZSBsJ0hhYml0YXQgZCdBdWJlcnZpbGxpZXJzQHFpbGlu"
+  },
+  {
+   "victim": "Brady",
+   "group": "Shiba",
+   "date": "2026-12-19T22:27:06+00:00",
+   "attack_date": "2026-12-19",
+   "country": "US",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/QnJhZHlAU2hpYmE="
+  },
+  {
+   "victim": "Kimai Valais",
+   "group": "ven0m",
+   "date": "2026-12-19T22:15:26+00:00",
+   "attack_date": "2026-12-19",
+   "country": "CH",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/S2ltYWkgVmFsYWlzQHZlbjBt"
+  },
   {
    "victim": "BTEE Airport Leak",
    "group": "ven0m",
@@ -1025,69 +1088,6 @@
    "country": null,
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/bWlvcnRob3N1cmdlb25zLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "muh.org.au",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:25:21+00:00",
-   "attack_date": "2026-12-16",
-   "country": "AU",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/bXVoLm9yZy5hdUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "nayax.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:24:58+00:00",
-   "attack_date": "2026-12-16",
-   "country": "IL",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/bmF5YXguY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "nshorehc.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:24:35+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/bnNob3JlaGMuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "pageexecutive.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:24:12+00:00",
-   "attack_date": "2026-12-16",
-   "country": "GB",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/cGFnZWV4ZWN1dGl2ZS5jb21AMjAyNyBEYXRhbGVha3M="
-  },
-  {
-   "victim": "parkhill.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:23:49+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/cGFya2hpbGwuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "patria.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:23:25+00:00",
-   "attack_date": "2026-12-16",
-   "country": "MX",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/cGF0cmlhLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "ramboll.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:23:02+00:00",
-   "attack_date": "2026-12-16",
-   "country": "DK",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/cmFtYm9sbC5jb21AMjAyNyBEYXRhbGVha3M="
   }
  ]
 }
