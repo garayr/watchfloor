@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-20T12:58:43+00:00",
+ "generated_at": "2026-12-20T17:38:09+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
- "total": 99,
+ "total": 98,
  "by_group": [
   {
    "name": "medusalocker",
@@ -10,22 +10,22 @@
   },
   {
    "name": "2027 Dataleaks",
-   "count": 11
-  },
-  {
-   "name": "ven0m",
-   "count": 7
+   "count": 8
   },
   {
    "name": "qilin",
    "count": 6
   },
   {
-   "name": "emperador",
-   "count": 5
+   "name": "rhysida",
+   "count": 6
   },
   {
-   "name": "rhysida",
+   "name": "ven0m",
+   "count": 6
+  },
+  {
+   "name": "emperador",
    "count": 5
   },
   {
@@ -40,14 +40,14 @@
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 15
-  },
-  {
-   "name": "Financial Services",
-   "count": 11
+   "count": 14
   },
   {
    "name": "Technology",
+   "count": 12
+  },
+  {
+   "name": "Financial Services",
    "count": 11
   },
   {
@@ -55,32 +55,26 @@
    "count": 10
   },
   {
-   "name": "Healthcare",
-   "count": 8
-  },
-  {
    "name": "Manufacturing",
    "count": 7
+  },
+  {
+   "name": "Healthcare",
+   "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 29,
+   "count": 28,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "CH",
-   "count": 9,
+   "count": 8,
    "lat": 46.9,
    "lon": 7.4
-  },
-  {
-   "code": "GB",
-   "count": 5,
-   "lat": 51.5,
-   "lon": -0.1
   },
   {
    "code": "BR",
@@ -93,6 +87,12 @@
    "count": 4,
    "lat": 40.4,
    "lon": -3.7
+  },
+  {
+   "code": "GB",
+   "count": 4,
+   "lat": 51.5,
+   "lon": -0.1
   },
   {
    "code": "PH",
@@ -135,6 +135,12 @@
    "count": 1,
    "lat": 24.5,
    "lon": 54.4
+  },
+  {
+   "code": "AT",
+   "count": 1,
+   "lat": 48.2,
+   "lon": 16.4
   },
   {
    "code": "BE",
@@ -204,6 +210,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "catalyst.com",
+   "group": "lockbit5",
+   "date": "2026-12-20T11:46:59+00:00",
+   "attack_date": "2026-12-20",
+   "country": null,
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1"
+  },
+  {
+   "victim": "Zalutsky & Pinski, Ltd",
+   "group": "pear",
+   "date": "2026-12-20T11:14:37+00:00",
+   "attack_date": "2026-12-17",
+   "country": "US",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy"
+  },
+  {
+   "victim": "Hotel Central GmbH",
+   "group": "rhysida",
+   "date": "2026-12-20T10:09:50+00:00",
+   "attack_date": "2026-12-20",
+   "country": "AT",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE="
+  },
   {
    "victim": "scigage",
    "group": "incransom",
@@ -329,15 +362,6 @@
    "country": "CH",
    "sector": "Government & Defense",
    "url": "https://www.ransomware.live/id/VmFsYWlzIFN0YXRlIEVtcGxveWVlIFVuaW9uQHZlbjBt"
-  },
-  {
-   "victim": "JMCO Full Festivals",
-   "group": "ven0m",
-   "date": "2026-12-19T20:36:27+00:00",
-   "attack_date": "2026-12-19",
-   "country": "CH",
-   "sector": "Hospitality",
-   "url": "https://www.ransomware.live/id/Sk1DTyBGdWxsIEZlc3RpdmFsc0B2ZW4wbQ=="
   },
   {
    "victim": "W_______ Law Firm",
@@ -1067,33 +1091,6 @@
    "country": "GR",
    "sector": "Professional Services",
    "url": "https://www.ransomware.live/id/bGlha2FzbGF3LmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "lifespacecommunities.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:27:51+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/bGlmZXNwYWNlY29tbXVuaXRpZXMuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "majesticcare.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:27:28+00:00",
-   "attack_date": "2026-12-16",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/bWFqZXN0aWNjYXJlLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "manniksmithgroup.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-16T23:26:52+00:00",
-   "attack_date": "2026-12-16",
-   "country": "GB",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/bWFubmlrc21pdGhncm91cC5jb21AMjAyNyBEYXRhbGVha3M="
   }
  ]
 }

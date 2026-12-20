@@ -2,38 +2,38 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1290,
-  "c2_servers": 731,
+  "total_iocs": 1214,
+  "c2_servers": 676,
   "families": [
    {
     "name": "Unknown Stealer",
-    "iocs": 82,
-    "c2": 4,
+    "iocs": 122,
+    "c2": 3,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
     "name": "Unknown Loader",
-    "iocs": 71,
-    "c2": 6,
+    "iocs": 86,
+    "c2": 7,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Mirai",
-    "iocs": 63,
-    "c2": 14,
+    "iocs": 64,
+    "c2": 22,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "ClearFake",
-    "iocs": 44,
+    "iocs": 46,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Mozi",
+    "name": "AMOS",
     "iocs": 27,
     "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
     "name": "XMRIG",
@@ -42,66 +42,66 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    },
    {
-    "name": "AMOS",
-    "iocs": 25,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
-   },
-   {
-    "name": "Unknown RAT",
-    "iocs": 23,
-    "c2": 2,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
-   },
-   {
     "name": "Cobalt Strike",
-    "iocs": 19,
-    "c2": 19,
+    "iocs": 18,
+    "c2": 18,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 18,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "Remcos",
     "iocs": 18,
     "c2": 18,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 15,
+    "c2": 15,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 983,
+  "online": 967,
   "top_tags": [
    {
-    "name": "github",
-    "count": 855
+    "name": "js",
+    "count": 752
    },
    {
     "name": "DEVPOPPER",
-    "count": 850
+    "count": 576
    },
    {
     "name": "PolinRider",
-    "count": 850
+    "count": 576
    },
    {
-    "name": "js",
-    "count": 778
+    "name": "github",
+    "count": 576
    },
    {
     "name": "TxDataHiding",
-    "count": 631
+    "count": 404
+   },
+   {
+    "name": "SmartLoader",
+    "count": 235
    },
    {
     "name": "VSCode",
-    "count": 219
+    "count": 172
    },
    {
-    "name": "py",
-    "count": 72
-   },
-   {
-    "name": "Mozi",
-    "count": 64
+    "name": "infostealer",
+    "count": 73
    }
   ]
  },
@@ -347,33 +347,6 @@
    "url": "https://otx.alienvault.com/pulse/6b241d5ea29d0ed737cd419a"
   },
   {
-   "name": "Analysis of Lazarus Fake Interview Campaign and Victim Fund Triage Platform",
-   "summary": "Throughout 2026, Lazarus continued its DeceptiveDevelopment campaign targeting job-seeking and freelance developers worldwide through fake coding interviews and outsourcing tasks. The operation delivers trojanized…",
-   "date": "2026-12-17T17:35:26+00:00",
-   "author": "AlienVault",
-   "adversary": "Lazarus Group",
-   "malware": [],
-   "countries": [
-    "United States of America",
-    "Bangladesh",
-    "British Indian Ocean Territory",
-    "Canada",
-    "France",
-    "India"
-   ],
-   "industries": [
-    "Technology",
-    "Finance"
-   ],
-   "tags": [
-    "supply-chain",
-    "blockchain c2",
-    "fake interview",
-    "npm hijacking"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b241d5e917bb2efdfa38ca4"
-  },
-  {
    "name": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
    "summary": "Attackers deployed 16 malicious Open VSX extensions that typosquatted popular Solidity extensions, targeting Ethereum developers. These extensions functioned as legitimate Solidity linters while establishing…",
    "date": "2026-12-17T17:35:25+00:00",
@@ -395,6 +368,31 @@
     "blockchain c2"
    ],
    "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4"
+  },
+  {
+   "name": "October 2026 APT Attack Trends Report (Domestic)",
+   "summary": "During October 2026, multiple APT campaigns targeting South Korea were observed, primarily utilizing spear phishing and malicious HWP documents. Seven distinct attack types were identified, predominantly leveraging LNK…",
+   "date": "2026-11-20T14:13:38+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "XenoRAT",
+    "Xctdoor",
+    "MeshAgent"
+   ],
+   "countries": [],
+   "industries": [
+    "Defense"
+   ],
+   "tags": [
+    "meshagent",
+    "apt",
+    "spear phishing",
+    "xenorat",
+    "xctdoor",
+    "information stealer"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b0055920249dca4654a73bb"
   },
   {
    "name": "Uncovered and Disrupted BADBOX 3.0, the Largest Ad Fraud Operation by Bid Volume Ever Publicly Disclosed",
@@ -526,10 +524,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-20T12:58:43+00:00",
-  "sans": "2026-12-20T12:58:43+00:00",
-  "otx": "2026-12-20T12:58:43+00:00",
-  "urlhaus": "2026-12-20T12:58:43+00:00"
+  "threatfox": "2026-12-20T17:38:09+00:00",
+  "sans": "2026-12-20T17:38:09+00:00",
+  "otx": "2026-12-20T17:38:09+00:00",
+  "urlhaus": "2026-12-20T17:38:09+00:00"
  },
- "generated_at": "2026-12-20T12:58:43+00:00"
+ "generated_at": "2026-12-20T17:38:09+00:00"
 }
