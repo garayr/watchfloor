@@ -2,18 +2,18 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1675,
-  "c2_servers": 967,
+  "total_iocs": 1740,
+  "c2_servers": 974,
   "families": [
    {
     "name": "Mirai",
-    "iocs": 80,
+    "iocs": 78,
     "c2": 11,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "Unknown Stealer",
-    "iocs": 73,
+    "iocs": 74,
     "c2": 3,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
@@ -25,13 +25,13 @@
    },
    {
     "name": "ClearFake",
-    "iocs": 50,
+    "iocs": 53,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Mozi",
-    "iocs": 41,
+    "iocs": 39,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
@@ -43,20 +43,20 @@
    },
    {
     "name": "Unknown Loader",
-    "iocs": 31,
+    "iocs": 32,
     "c2": 7,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "XMRIG",
-    "iocs": 30,
+    "iocs": 31,
     "c2": 25,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    },
    {
     "name": "Vidar",
-    "iocs": 20,
-    "c2": 20,
+    "iocs": 22,
+    "c2": 22,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
@@ -69,39 +69,39 @@
  },
  "urls": {
   "sample": 1000,
-  "online": 971,
+  "online": 991,
   "top_tags": [
    {
     "name": "github",
-    "count": 707
+    "count": 892
    },
    {
     "name": "DEVPOPPER",
-    "count": 675
+    "count": 861
    },
    {
     "name": "PolinRider",
-    "count": 675
+    "count": 861
    },
    {
     "name": "js",
-    "count": 655
+    "count": 792
    },
    {
     "name": "TxDataHiding",
-    "count": 509
-   },
-   {
-    "name": "ua-wget",
-    "count": 201
+    "count": 436
    },
    {
     "name": "VSCode",
-    "count": 166
+    "count": 425
    },
    {
-    "name": "mirai",
-    "count": 153
+    "name": "py",
+    "count": 69
+   },
+   {
+    "name": "elf",
+    "count": 63
    }
   ]
  },
@@ -522,10 +522,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-19T22:32:18+00:00",
-  "sans": "2026-12-19T22:32:18+00:00",
-  "otx": "2026-12-19T22:32:18+00:00",
-  "urlhaus": "2026-12-19T22:32:18+00:00"
+  "threatfox": "2026-12-20T01:25:56+00:00",
+  "sans": "2026-12-20T01:25:56+00:00",
+  "otx": "2026-12-20T01:25:56+00:00",
+  "urlhaus": "2026-12-20T01:25:56+00:00"
  },
- "generated_at": "2026-12-19T22:32:18+00:00"
+ "generated_at": "2026-12-20T01:25:56+00:00"
 }
