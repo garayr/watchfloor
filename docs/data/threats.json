@@ -2,8 +2,8 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1429,
-  "c2_servers": 649,
+  "total_iocs": 1454,
+  "c2_servers": 651,
   "families": [
    {
     "name": "Unknown Stealer",
@@ -13,21 +13,27 @@
    },
    {
     "name": "Unknown Loader",
-    "iocs": 85,
-    "c2": 1,
+    "iocs": 99,
+    "c2": 2,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Mirai",
-    "iocs": 75,
-    "c2": 22,
+    "iocs": 76,
+    "c2": 21,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "ClearFake",
-    "iocs": 56,
+    "iocs": 54,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
+    "name": "XMRIG",
+    "iocs": 35,
+    "c2": 32,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    },
    {
     "name": "Raven Stealer",
@@ -48,12 +54,6 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
    },
    {
-    "name": "XMRIG",
-    "iocs": 26,
-    "c2": 24,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
-   },
-   {
     "name": "Exile RAT",
     "iocs": 24,
     "c2": 0,
@@ -61,7 +61,7 @@
    },
    {
     "name": "Mozi",
-    "iocs": 20,
+    "iocs": 24,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
@@ -69,39 +69,39 @@
  },
  "urls": {
   "sample": 1000,
-  "online": 991,
+  "online": 998,
   "top_tags": [
    {
     "name": "github",
-    "count": 603
+    "count": 921
    },
    {
     "name": "DEVPOPPER",
-    "count": 593
+    "count": 920
    },
    {
     "name": "PolinRider",
-    "count": 593
+    "count": 920
    },
    {
     "name": "js",
-    "count": 567
+    "count": 870
    },
    {
     "name": "TxDataHiding",
-    "count": 448
-   },
-   {
-    "name": "SmartLoader",
-    "count": 356
-   },
-   {
-    "name": "lua",
-    "count": 346
+    "count": 660
    },
    {
     "name": "VSCode",
-    "count": 145
+    "count": 260
+   },
+   {
+    "name": "Mozi",
+    "count": 63
+   },
+   {
+    "name": "py",
+    "count": 50
    }
   ]
  },
@@ -524,10 +524,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-20T20:44:01+00:00",
-  "sans": "2026-12-20T20:44:01+00:00",
-  "otx": "2026-12-20T20:44:01+00:00",
-  "urlhaus": "2026-12-20T20:44:01+00:00"
+  "threatfox": "2026-12-20T23:53:00+00:00",
+  "sans": "2026-12-20T23:53:00+00:00",
+  "otx": "2026-12-20T23:53:00+00:00",
+  "urlhaus": "2026-12-20T23:53:00+00:00"
  },
- "generated_at": "2026-12-20T20:44:01+00:00"
+ "generated_at": "2026-12-20T23:53:00+00:00"
 }

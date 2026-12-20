@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:44:01+00:00",
+ "generated_at": "2026-12-20T23:53:00+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 99,
@@ -13,16 +13,8 @@
    "count": 8
   },
   {
-   "name": "qilin",
-   "count": 6
-  },
-  {
    "name": "ven0m",
    "count": 6
-  },
-  {
-   "name": "emperador",
-   "count": 5
   },
   {
    "name": "Barracuda",
@@ -35,28 +27,36 @@
   {
    "name": "Vortex",
    "count": 4
+  },
+  {
+   "name": "emperador",
+   "count": 4
+  },
+  {
+   "name": "lockbit5",
+   "count": 4
   }
  ],
  "by_sector": [
   {
-   "name": "Financial Services",
-   "count": 12
-  },
-  {
    "name": "Professional Services",
-   "count": 12
+   "count": 13
   },
   {
-   "name": "Technology",
-   "count": 11
+   "name": "Financial Services",
+   "count": 10
   },
   {
    "name": "Government & Defense",
    "count": 10
   },
   {
+   "name": "Technology",
+   "count": 10
+  },
+  {
    "name": "Manufacturing",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Other",
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 29,
+   "count": 27,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -113,6 +113,12 @@
    "lon": 8.7
   },
   {
+   "code": "FR",
+   "count": 2,
+   "lat": 48.9,
+   "lon": 2.35
+  },
+  {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
@@ -123,6 +129,12 @@
    "count": 2,
    "lat": 41.9,
    "lon": 12.5
+  },
+  {
+   "code": "PL",
+   "count": 2,
+   "lat": 52.2,
+   "lon": 21.0
   },
   {
    "code": "SG",
@@ -155,18 +167,6 @@
    "lon": 4.4
   },
   {
-   "code": "CY",
-   "count": 1,
-   "lat": 35.2,
-   "lon": 33.4
-  },
-  {
-   "code": "FR",
-   "count": 1,
-   "lat": 48.9,
-   "lon": 2.35
-  },
-  {
    "code": "IL",
    "count": 1,
    "lat": 32.1,
@@ -185,19 +185,55 @@
    "lon": 174.8
   },
   {
-   "code": "PL",
-   "count": 1,
-   "lat": 52.2,
-   "lon": 21.0
-  },
-  {
    "code": "RU",
    "count": 1,
    "lat": 55.75,
    "lon": 37.6
+  },
+  {
+   "code": "TW",
+   "count": 1,
+   "lat": 25.0,
+   "lon": 121.5
   }
  ],
  "victims": [
+  {
+   "victim": "QSR24h",
+   "group": "Wallstreet",
+   "date": "2026-12-20T18:58:21+00:00",
+   "attack_date": "2026-12-20",
+   "country": "PL",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/UVNSMjRoQFdhbGxzdHJlZXQ="
+  },
+  {
+   "victim": "Procurement Processing LLC",
+   "group": "Eclipse",
+   "date": "2026-12-20T18:52:54+00:00",
+   "attack_date": "2026-12-20",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/UHJvY3VyZW1lbnQgUHJvY2Vzc2luZyBMTENARWNsaXBzZQ=="
+  },
+  {
+   "victim": "Nan Jen Natural Gas Co., Ltd",
+   "group": "Wallstreet",
+   "date": "2026-12-20T18:29:40+00:00",
+   "attack_date": "2026-12-20",
+   "country": "TW",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/TmFuIEplbiBOYXR1cmFsIEdhcyBDby4sIEx0ZEBXYWxsc3RyZWV0"
+  },
+  {
+   "victim": "Auto Contrôle Savoyard",
+   "group": "Alduin",
+   "date": "2026-12-20T17:50:19+00:00",
+   "attack_date": "2026-12-20",
+   "country": "FR",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/QXV0byBDb250csO0bGUgU2F2b3lhcmRAQWxkdWlu"
+  },
   {
    "victim": "Neptune Marine",
    "group": "rhysida",
@@ -784,15 +820,6 @@
    "url": "https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I="
   },
   {
-   "victim": "eToro",
-   "group": "emperador",
-   "date": "2026-12-17T22:23:24+00:00",
-   "attack_date": "2026-12-17",
-   "country": "CY",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/ZVRvcm9AZW1wZXJhZG9y"
-  },
-  {
    "victim": "Chainstack",
    "group": "emperador",
    "date": "2026-12-17T22:22:47+00:00",
@@ -827,24 +854,6 @@
    "country": "BR",
    "sector": "Agriculture and Food Production",
    "url": "https://www.ransomware.live/id/QnJhc2JvbCBBbHRvIERhIEdsb3JpYUBtZWR1c2Fsb2NrZXI="
-  },
-  {
-   "victim": "Paycheck Advance",
-   "group": "qilin",
-   "date": "2026-12-17T20:50:41+00:00",
-   "attack_date": "2026-12-17",
-   "country": "US",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/UGF5Y2hlY2sgQWR2YW5jZUBxaWxpbg=="
-  },
-  {
-   "victim": "Hallcon",
-   "group": "qilin",
-   "date": "2026-12-17T20:50:04+00:00",
-   "attack_date": "2026-12-17",
-   "country": "US",
-   "sector": "Transportation",
-   "url": "https://www.ransomware.live/id/SGFsbGNvbkBxaWxpbg=="
   },
   {
    "victim": "MTW Solutions",
@@ -971,15 +980,6 @@
    "country": "IT",
    "sector": "Financial Services",
    "url": "https://www.ransomware.live/id/UHJpbWEgQXNzaWN1cmF6aW9uaUBOMG4="
-  },
-  {
-   "victim": "Signal Craft Technologies",
-   "group": "qilin",
-   "date": "2026-12-17T15:15:50+00:00",
-   "attack_date": "2026-12-17",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/U2lnbmFsIENyYWZ0IFRlY2hub2xvZ2llc0BxaWxpbg=="
   },
   {
    "victim": "Digitec Galaxus",
