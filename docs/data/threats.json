@@ -2,26 +2,32 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1454,
-  "c2_servers": 651,
+  "total_iocs": 1464,
+  "c2_servers": 664,
   "families": [
    {
-    "name": "Unknown Stealer",
-    "iocs": 122,
-    "c2": 3,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 99,
+    "iocs": 125,
     "c2": 2,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
+    "name": "Unknown Stealer",
+    "iocs": 124,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
+   {
     "name": "Mirai",
-    "iocs": 76,
-    "c2": 21,
+    "iocs": 93,
+    "c2": 22,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
+    "name": "WARDENStealer",
+    "iocs": 72,
+    "c2": 72,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
    },
    {
     "name": "ClearFake",
@@ -31,7 +37,7 @@
    },
    {
     "name": "XMRIG",
-    "iocs": 35,
+    "iocs": 36,
     "c2": 32,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    },
@@ -54,14 +60,8 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
    },
    {
-    "name": "Exile RAT",
-    "iocs": 24,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.exilerat"
-   },
-   {
     "name": "Mozi",
-    "iocs": 24,
+    "iocs": 25,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
@@ -69,39 +69,39 @@
  },
  "urls": {
   "sample": 1000,
-  "online": 998,
+  "online": 965,
   "top_tags": [
    {
     "name": "github",
-    "count": 921
+    "count": 883
    },
    {
     "name": "DEVPOPPER",
-    "count": 920
+    "count": 845
    },
    {
     "name": "PolinRider",
-    "count": 920
+    "count": 845
    },
    {
     "name": "js",
-    "count": 870
+    "count": 767
    },
    {
     "name": "TxDataHiding",
-    "count": 660
+    "count": 557
    },
    {
     "name": "VSCode",
-    "count": 260
-   },
-   {
-    "name": "Mozi",
-    "count": 63
+    "count": 288
    },
    {
     "name": "py",
-    "count": 50
+    "count": 78
+   },
+   {
+    "name": "elf",
+    "count": 75
    }
   ]
  },
@@ -180,6 +180,11 @@
  "ports_date": "2026-12-19",
  "diary": [
   {
+   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+   "url": "https://isc.sans.edu/diary/rss/33642",
+   "date": "2026-12-21T02:05:17+00:00"
+  },
+  {
    "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
    "url": "https://isc.sans.edu/diary/rss/33640",
    "date": "2026-12-18T03:05:10+00:00"
@@ -203,11 +208,6 @@
    "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
    "url": "https://isc.sans.edu/diary/rss/33632",
    "date": "2026-12-16T15:38:20+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33630",
-   "date": "2026-12-16T04:25:11+00:00"
   }
  ],
  "pulses": [
@@ -324,29 +324,6 @@
    "url": "https://otx.alienvault.com/pulse/6b24583c6f54d89334359e60"
   },
   {
-   "name": "Operation WhiteArmor",
-   "summary": "Between November 6-19, 2026, an operator using the WhiteArmor brand compromised five Colombian healthcare institutions sharing the UROSOFT electronic health record platform, exfiltrating approximately 896 GB of data…",
-   "date": "2026-12-17T17:35:26+00:00",
-   "author": "AlienVault",
-   "adversary": "Whitearmor",
-   "malware": [],
-   "countries": [
-    "Colombia"
-   ],
-   "industries": [
-    "Healthcare"
-   ],
-   "tags": [
-    "ransomware extortion",
-    "database destruction",
-    "urosoft",
-    "cve-2026-76954",
-    "sql injection",
-    "whitearmor"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b241d5ea29d0ed737cd419a"
-  },
-  {
    "name": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
    "summary": "Attackers deployed 16 malicious Open VSX extensions that typosquatted popular Solidity extensions, targeting Ethereum developers. These extensions functioned as legitimate Solidity linters while establishing…",
    "date": "2026-12-17T17:35:25+00:00",
@@ -368,6 +345,23 @@
     "blockchain c2"
    ],
    "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4"
+  },
+  {
+   "name": "Inside a Gentlemen Ransomware-Linked Intrusion",
+   "summary": "A deception alert revealed a multi-week intrusion initiated through compromised credentials on an internet-facing Citrix VDI environment lacking MFA enforcement. The threat actor, whose credentials appeared in…",
+   "date": "2026-11-21T03:49:50+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "citrix vdi",
+    "stealer-log",
+    "sftp exfiltration",
+    "domain admin compromise"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b0114de9281959005e481a4"
   },
   {
    "name": "October 2026 APT Attack Trends Report (Domestic)",
@@ -524,10 +518,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-20T23:53:00+00:00",
-  "sans": "2026-12-20T23:53:00+00:00",
-  "otx": "2026-12-20T23:53:00+00:00",
-  "urlhaus": "2026-12-20T23:53:00+00:00"
+  "threatfox": "2026-12-21T03:26:14+00:00",
+  "sans": "2026-12-21T03:26:14+00:00",
+  "otx": "2026-12-21T03:26:14+00:00",
+  "urlhaus": "2026-12-21T03:26:14+00:00"
  },
- "generated_at": "2026-12-20T23:53:00+00:00"
+ "generated_at": "2026-12-21T03:26:14+00:00"
 }
