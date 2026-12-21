@@ -1,20 +1,24 @@
 {
- "generated_at": "2026-12-21T10:59:41+00:00",
+ "generated_at": "2026-12-21T20:07:15+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
- "total": 99,
+ "total": 100,
  "by_group": [
   {
    "name": "N0n",
    "count": 20
   },
   {
+   "name": "2027 Dataleaks",
+   "count": 9
+  },
+  {
    "name": "medusalocker",
-   "count": 12
+   "count": 9
   },
   {
    "name": "rhysida",
-   "count": 8
+   "count": 9
   },
   {
    "name": "ven0m",
@@ -25,15 +29,11 @@
    "count": 4
   },
   {
-   "name": "emperador",
-   "count": 4
+   "name": "Eclipse",
+   "count": 3
   },
   {
-   "name": "play",
-   "count": 4
-  },
-  {
-   "name": "2027 Dataleaks",
+   "name": "Sub-Rosa",
    "count": 3
   }
  ],
@@ -43,30 +43,30 @@
    "count": 20
   },
   {
-   "name": "Financial Services",
-   "count": 11
+   "name": "Professional Services",
+   "count": 13
   },
   {
    "name": "Government & Defense",
-   "count": 10
+   "count": 11
   },
   {
-   "name": "Professional Services",
-   "count": 9
-  },
-  {
-   "name": "Technology",
+   "name": "Financial Services",
    "count": 9
   },
   {
    "name": "Manufacturing",
-   "count": 6
+   "count": 8
+  },
+  {
+   "name": "Technology",
+   "count": 8
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 37,
+   "count": 39,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -78,21 +78,21 @@
   },
   {
    "code": "BR",
-   "count": 5,
+   "count": 4,
    "lat": -23.5,
    "lon": -46.6
   },
   {
    "code": "ES",
-   "count": 3,
+   "count": 4,
    "lat": 40.4,
    "lon": -3.7
   },
   {
-   "code": "GB",
+   "code": "DE",
    "count": 3,
-   "lat": 51.5,
-   "lon": -0.1
+   "lat": 50.1,
+   "lon": 8.7
   },
   {
    "code": "PH",
@@ -113,28 +113,16 @@
    "lon": -79.4
   },
   {
-   "code": "DE",
-   "count": 2,
-   "lat": 50.1,
-   "lon": 8.7
-  },
-  {
    "code": "FR",
    "count": 2,
    "lat": 48.9,
    "lon": 2.35
   },
   {
-   "code": "PL",
+   "code": "GB",
    "count": 2,
-   "lat": 52.2,
-   "lon": 21.0
-  },
-  {
-   "code": "SG",
-   "count": 2,
-   "lat": 1.35,
-   "lon": 103.8
+   "lat": 51.5,
+   "lon": -0.1
   },
   {
    "code": "AE",
@@ -161,10 +149,10 @@
    "lon": 151.2
   },
   {
-   "code": "IL",
+   "code": "CR",
    "count": 1,
-   "lat": 32.1,
-   "lon": 34.8
+   "lat": 9.9,
+   "lon": -84.1
   },
   {
    "code": "IN",
@@ -179,10 +167,22 @@
    "lon": 12.5
   },
   {
-   "code": "MX",
+   "code": "NL",
    "count": 1,
-   "lat": 19.4,
-   "lon": -99.1
+   "lat": 52.4,
+   "lon": 4.9
+  },
+  {
+   "code": "PL",
+   "count": 1,
+   "lat": 52.2,
+   "lon": 21.0
+  },
+  {
+   "code": "SG",
+   "count": 1,
+   "lat": 1.35,
+   "lon": 103.8
   },
   {
    "code": "TW",
@@ -204,6 +204,141 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Palomar Technologies",
+   "group": "Global Secret Group",
+   "date": "2026-12-21T15:56:47+00:00",
+   "attack_date": "2026-12-21",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/UGFsb21hciBUZWNobm9sb2dpZXNAR2xvYmFsIFNlY3JldCBHcm91cA=="
+  },
+  {
+   "victim": "adpconsulting.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-21T15:52:40+00:00",
+   "attack_date": "2026-12-21",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/YWRwY29uc3VsdGluZy5jb21AMjAyNyBEYXRhbGVha3M="
+  },
+  {
+   "victim": "aerzen.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-21T15:52:06+00:00",
+   "attack_date": "2026-12-21",
+   "country": "DE",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/YWVyemVuLmNvbUAyMDI3IERhdGFsZWFrcw=="
+  },
+  {
+   "victim": "apdglobal.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-21T15:51:32+00:00",
+   "attack_date": "2026-12-21",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/YXBkZ2xvYmFsLmNvbUAyMDI3IERhdGFsZWFrcw=="
+  },
+  {
+   "victim": "aspect-studios.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-21T15:50:57+00:00",
+   "attack_date": "2026-12-21",
+   "country": null,
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/YXNwZWN0LXN0dWRpb3MuY29tQDIwMjcgRGF0YWxlYWtz"
+  },
+  {
+   "victim": "avancecro.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-21T15:50:22+00:00",
+   "attack_date": "2026-12-21",
+   "country": "CR",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/YXZhbmNlY3JvLmNvbUAyMDI3IERhdGFsZWFrcw=="
+  },
+  {
+   "victim": "accace.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-21T15:20:30+00:00",
+   "attack_date": "2026-12-21",
+   "country": "DE",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/YWNjYWNlLmNvbUAyMDI3IERhdGFsZWFrcw=="
+  },
+  {
+   "victim": "apple.com",
+   "group": "safepay",
+   "date": "2026-12-21T14:47:50+00:00",
+   "attack_date": "2026-12-21",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/YXBwbGUuY29tQHNhZmVwYXk="
+  },
+  {
+   "victim": "Punjab Milk Foods",
+   "group": "moneymessage",
+   "date": "2026-12-21T13:41:35+00:00",
+   "attack_date": "2026-12-21",
+   "country": "IN",
+   "sector": "Agriculture and Food Production",
+   "url": "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
+  },
+  {
+   "victim": "m5 Marketing Communications",
+   "group": "moneymessage",
+   "date": "2026-12-21T13:41:00+00:00",
+   "attack_date": "2026-12-21",
+   "country": null,
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/bTUgTWFya2V0aW5nIENvbW11bmljYXRpb25zQG1vbmV5bWVzc2FnZQ=="
+  },
+  {
+   "victim": "Momentum Textiles & Wallcovering",
+   "group": "ransomhouse",
+   "date": "2026-12-21T12:44:35+00:00",
+   "attack_date": "2026-12-21",
+   "country": "US",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/TW9tZW50dW0gVGV4dGlsZXMgJiBXYWxsY292ZXJpbmdAcmFuc29taG91c2U="
+  },
+  {
+   "victim": "Happy_seed (Cayman) Limited",
+   "group": "Eclipse",
+   "date": "2026-12-21T12:22:27+00:00",
+   "attack_date": "2026-12-21",
+   "country": "KY",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/SGFwcHlfc2VlZCAoQ2F5bWFuKSBMaW1pdGVkQEVjbGlwc2U="
+  },
+  {
+   "victim": "Spanische Agentur für internationale Entwicklung",
+   "group": "Eclipse",
+   "date": "2026-12-21T12:21:54+00:00",
+   "attack_date": "2026-12-21",
+   "country": "ES",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/U3BhbmlzY2hlIEFnZW50dXIgZsO8ciBpbnRlcm5hdGlvbmFsZSBFbnR3aWNrbHVuZ0BFY2xpcHNl"
+  },
+  {
+   "victim": "Running Creek Casino",
+   "group": "rhysida",
+   "date": "2026-12-21T09:44:45+00:00",
+   "attack_date": "2026-12-21",
+   "country": null,
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ=="
+  },
+  {
+   "victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
+   "group": "spacebears",
+   "date": "2026-12-21T08:45:37+00:00",
+   "attack_date": "2026-12-21",
+   "country": "NL",
+   "sector": "Transportation",
+   "url": "https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM="
+  },
   {
    "victim": "newbern",
    "group": "Black X",
@@ -700,15 +835,6 @@
    "url": "https://www.ransomware.live/id/TVNVIEJpbGxpbmdzIEZvdW5kYXRpb25AbWV0YWVuY3J5cHRvcg=="
   },
   {
-   "victim": "Beetmann",
-   "group": "metaencryptor",
-   "date": "2026-12-19T12:09:53+00:00",
-   "attack_date": "2026-12-18",
-   "country": "MX",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/QmVldG1hbm5AbWV0YWVuY3J5cHRvcg=="
-  },
-  {
    "victim": "Hilcorp Energy Company",
    "group": "Falcon",
    "date": "2026-12-19T09:24:47+00:00",
@@ -781,15 +907,6 @@
    "url": "https://www.ransomware.live/id/TGV2aXR0LVNhZmV0eUByaHlzaWRh"
   },
   {
-   "victim": "Carlsberg Polska",
-   "group": "Alduin",
-   "date": "2026-12-18T20:50:45+00:00",
-   "attack_date": "2026-12-18",
-   "country": "PL",
-   "sector": "Hospitality",
-   "url": "https://www.ransomware.live/id/Q2FybHNiZXJnIFBvbHNrYUBBbGR1aW4="
-  },
-  {
    "victim": "Chiomenti",
    "group": "2027 Dataleaks",
    "date": "2026-12-18T20:50:22+00:00",
@@ -815,15 +932,6 @@
    "country": "US",
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/aXF2aWEuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "VAST Data",
-   "group": "Handsome Boy Hacking Club",
-   "date": "2026-12-18T13:23:16+00:00",
-   "attack_date": "2026-12-18",
-   "country": "IL",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/VkFTVCBEYXRhQEhhbmRzb21lIEJveSBIYWNraW5nIENsdWI="
   },
   {
    "victim": "knightsplc.com",
@@ -995,105 +1103,6 @@
    "country": null,
    "sector": "Government & Defense",
    "url": "https://www.ransomware.live/id/SXRpQG1lZHVzYWxvY2tlcg=="
-  },
-  {
-   "victim": "bacamak",
-   "group": "medusalocker",
-   "date": "2026-12-17T22:44:17+00:00",
-   "attack_date": "2026-12-17",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/YmFjYW1ha0BtZWR1c2Fsb2NrZXI="
-  },
-  {
-   "victim": "Blackstone",
-   "group": "emperador",
-   "date": "2026-12-17T22:24:00+00:00",
-   "attack_date": "2026-12-17",
-   "country": "US",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/QmxhY2tzdG9uZUBlbXBlcmFkb3I="
-  },
-  {
-   "victim": "Chainstack",
-   "group": "emperador",
-   "date": "2026-12-17T22:22:47+00:00",
-   "attack_date": "2026-12-17",
-   "country": "SG",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/Q2hhaW5zdGFja0BlbXBlcmFkb3I="
-  },
-  {
-   "victim": "Bain Capital",
-   "group": "emperador",
-   "date": "2026-12-17T22:22:09+00:00",
-   "attack_date": "2026-12-17",
-   "country": "US",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/QmFpbiBDYXBpdGFsQGVtcGVyYWRvcg=="
-  },
-  {
-   "victim": "bakazac",
-   "group": "medusalocker",
-   "date": "2026-12-17T22:14:08+00:00",
-   "attack_date": "2026-12-17",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/YmFrYXphY0BtZWR1c2Fsb2NrZXI="
-  },
-  {
-   "victim": "Brasbol Alto Da Gloria",
-   "group": "medusalocker",
-   "date": "2026-12-17T22:13:37+00:00",
-   "attack_date": "2026-12-17",
-   "country": "BR",
-   "sector": "Agriculture and Food Production",
-   "url": "https://www.ransomware.live/id/QnJhc2JvbCBBbHRvIERhIEdsb3JpYUBtZWR1c2Fsb2NrZXI="
-  },
-  {
-   "victim": "MTW Solutions",
-   "group": "play",
-   "date": "2026-12-17T20:49:25+00:00",
-   "attack_date": "2026-12-17",
-   "country": "DE",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/TVRXIFNvbHV0aW9uc0BwbGF5"
-  },
-  {
-   "victim": "Tridus",
-   "group": "play",
-   "date": "2026-12-17T20:48:52+00:00",
-   "attack_date": "2026-12-17",
-   "country": null,
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/VHJpZHVzQHBsYXk="
-  },
-  {
-   "victim": "eGain",
-   "group": "play",
-   "date": "2026-12-17T20:48:18+00:00",
-   "attack_date": "2026-12-17",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/ZUdhaW5AcGxheQ=="
-  },
-  {
-   "victim": "SLM Facilities",
-   "group": "play",
-   "date": "2026-12-17T20:47:44+00:00",
-   "attack_date": "2026-12-17",
-   "country": "GB",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/U0xNIEZhY2lsaXRpZXNAcGxheQ=="
-  },
-  {
-   "victim": "U*** F***",
-   "group": "netrunner",
-   "date": "2026-12-17T20:46:52+00:00",
-   "attack_date": "2026-12-17",
-   "country": "IN",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/VSoqKiBGKioqQG5ldHJ1bm5lcg=="
   }
  ]
 }

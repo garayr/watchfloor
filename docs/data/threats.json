@@ -2,32 +2,26 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1390,
-  "c2_servers": 647,
+  "total_iocs": 1409,
+  "c2_servers": 917,
   "families": [
    {
-    "name": "Unknown Stealer",
-    "iocs": 127,
-    "c2": 3,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+    "name": "Vidar",
+    "iocs": 81,
+    "c2": 81,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "Unknown Loader",
-    "iocs": 91,
-    "c2": 2,
+    "iocs": 75,
+    "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Mirai",
-    "iocs": 75,
-    "c2": 22,
+    "iocs": 66,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
-    "name": "Vidar",
-    "iocs": 68,
-    "c2": 65,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "WARDENStealer",
@@ -37,33 +31,39 @@
    },
    {
     "name": "ClearFake",
-    "iocs": 50,
+    "iocs": 35,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Raven Stealer",
-    "iocs": 30,
+    "name": "Bundestrojaner",
+    "iocs": 31,
     "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.ravenstealer"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.bundestrojaner"
    },
    {
-    "name": "Exile RAT",
+    "name": "XMRIG",
+    "iocs": 26,
+    "c2": 8,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 25,
+    "c2": 25,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "SideWinder",
     "iocs": 24,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.exilerat"
+    "c2": 15,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sidewinder"
    },
    {
-    "name": "RevStealer",
-    "iocs": 24,
-    "c2": 21,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.revstealer"
-   },
-   {
-    "name": "AMOS",
-    "iocs": 23,
+    "name": "Mozi",
+    "iocs": 22,
     "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
   ]
  },
@@ -73,35 +73,35 @@
   "top_tags": [
    {
     "name": "github",
-    "count": 418
+    "count": 652
    },
    {
     "name": "DEVPOPPER",
-    "count": 416
-   },
-   {
-    "name": "PolinRider",
-    "count": 416
+    "count": 625
    },
    {
     "name": "js",
-    "count": 396
+    "count": 612
+   },
+   {
+    "name": "PolinRider",
+    "count": 404
    },
    {
     "name": "TxDataHiding",
-    "count": 286
+    "count": 287
    },
    {
     "name": "SmartLoader",
-    "count": 243
+    "count": 284
    },
    {
     "name": "lua",
-    "count": 241
+    "count": 263
    },
    {
     "name": "VSCode",
-    "count": 130
+    "count": 117
    }
   ]
  },
@@ -180,6 +180,11 @@
  "ports_date": "2026-12-19",
  "diary": [
   {
+   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
+   "url": "https://isc.sans.edu/diary/rss/33644",
+   "date": "2026-12-21T12:07:47+00:00"
+  },
+  {
    "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
    "url": "https://isc.sans.edu/diary/rss/33642",
    "date": "2026-12-21T02:05:17+00:00"
@@ -203,14 +208,104 @@
    "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
    "url": "https://isc.sans.edu/diary/rss/33634",
    "date": "2026-12-17T02:55:12+00:00"
-  },
-  {
-   "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-   "url": "https://isc.sans.edu/diary/rss/33632",
-   "date": "2026-12-16T15:38:20+00:00"
   }
  ],
  "pulses": [
+  {
+   "name": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "summary": "Threat actors are exploiting GitHub's issue tracking system by posting fake bug fixes that trick developers into executing malicious PowerShell commands. The attackers respond to legitimate bug reports across various…",
+   "date": "2026-12-21T14:20:03+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Lumma Stealer - S1213",
+    "LummaStealer"
+   ],
+   "countries": [],
+   "industries": [
+    "Technology"
+   ],
+   "tags": [
+    "code repository",
+    "fake fixes",
+    "lumma stealer",
+    "lummastealer",
+    "powershell",
+    "social engineering"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b29359366c1ba0d7ce7d0af"
+  },
+  {
+   "name": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
+   "summary": "Attackers are deploying SUOMIRAT, a Rust-based backdoor, through fake browser verification pages hosted on compromised websites. The campaign leverages KongTuke, a traffic distribution system that presents ClickFix…",
+   "date": "2026-12-21T11:36:42+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "SUOMIRAT",
+    "NodeSnake",
+    "InterlockRAT"
+   ],
+   "countries": [
+    "United States of America",
+    "Canada"
+   ],
+   "industries": [],
+   "tags": [
+    "clickfix",
+    "rust backdoor",
+    "interlockrat",
+    "suomirat",
+    "dll sideloading",
+    "fake browser verification"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b290f4a054e56a1fa1dd5e7"
+  },
+  {
+   "name": "Iranian Hackers Use Fake CBS News and Atlantic Council Websites to Deliver macOS and Windows Backdoors",
+   "summary": "An Iranian cyber espionage operation known as the RandApp campaign deploys macOS and Windows backdoors through fraudulent CBS News and Atlantic Council domains. The operation uses ClickFix-style lures that mimic…",
+   "date": "2026-12-21T11:32:55+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "RandApp",
+    "DotNetAgent",
+    "umpdc.dll"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "randapp campaign",
+    "clickfix lure",
+    "atlantic council impersonation",
+    "iranian espionage",
+    "macos backdoor",
+    "windows backdoor"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b290e676b67eaaf9b8c712e"
+  },
+  {
+   "name": "Anatomy of a Memory-Only Sorry Ransomware Deployment: NemesIIS",
+   "summary": "Analysis of an internet-exposed Windows Server running IIS reveals exploitation via NemesIIS (CVE-2026-142748) web vulnerability leading to multi-wave deployment of Sorry ransomware (.sorry extension). Between December…",
+   "date": "2026-12-21T09:44:26+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Sorry",
+    "FileEncryptor20"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "nemesiis",
+    "cve-2026-142748",
+    "iis exploitation",
+    "msbuild",
+    "sorry",
+    "memory-only"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b28f4fa7c92b4dc378f3617"
+  },
   {
    "name": "WebRTC card skimmer targets furniture stores through RenCommerce's CDN",
    "summary": "An attacker compromised RenCommerce's CDN by injecting malicious code into a jQuery file served to approximately 80 furniture and appliance stores. The attack began on November 25 when obfuscated JavaScript was appended…",
@@ -266,6 +361,38 @@
    "url": "https://otx.alienvault.com/pulse/6b259c41f1d66bc1a037f66a"
   },
   {
+   "name": "Gophish at Global Scale: Tracing a Multi-Continent Phishing Campaign",
+   "summary": "Investigation of a Gophish admin panel at 45.56.69.210 revealed a multi-continent phishing infrastructure spanning North America, Europe, and Asia. A single self-signed certificate linked eight hosts across six…",
+   "date": "2026-12-18T16:36:22+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Gophish",
+    "Evilgophish",
+    "Evilginx2"
+   ],
+   "countries": [
+    "United States of America",
+    "Belarus",
+    "British Indian Ocean Territory",
+    "Germany",
+    "India",
+    "Indonesia"
+   ],
+   "industries": [
+    "Finance"
+   ],
+   "tags": [
+    "multi-continent",
+    "aitm",
+    "evilgophish",
+    "gophish",
+    "evilginx2",
+    "session-hijacking"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b25610661c120489b91a5d7"
+  },
+  {
    "name": "Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors",
    "summary": "An Iranian espionage campaign active since February 2026 targets US foreign-policy experts, think-tank fellows, and outside commentators through fake Atlantic Council and CBS News websites. The operation delivers…",
    "date": "2026-12-18T15:15:00+00:00",
@@ -294,55 +421,27 @@
    "url": "https://otx.alienvault.com/pulse/6b254df4268c66feff9fe4d9"
   },
   {
-   "name": "A new Rekoobe backdoor variant targeting Linux",
-   "summary": "A sophisticated Linux backdoor variant based on Rekoobe malware has been identified during incident response activities. This ELF binary waits for attacker connections on a configured port, enabling remote shell access…",
-   "date": "2026-12-18T12:09:11+00:00",
+   "name": "ClickFix to SnappyClient: Trojanized OutlineVPN Client and Three Signed Binaries",
+   "summary": "A honeypot operation captured a complete infection chain initiated by a ClickFix social engineering attack on a compromised law firm website. The attack leveraged blockchain infrastructure for staging, deployed a…",
+   "date": "2026-12-18T15:08:31+00:00",
    "author": "AlienVault",
-   "adversary": "APT31",
+   "adversary": null,
    "malware": [
-    "Rekoobe",
-    "Tiny SHell",
-    "Syslogk"
+    "ForeverLoader",
+    "HijackLoader",
+    "SnappyClient"
    ],
    "countries": [],
    "industries": [],
    "tags": [
-    "rekoobe",
-    "tiny shell",
-    "linux backdoor",
-    "tinyshell",
-    "tmpfs hiding"
+    "clickfix",
+    "etherhiding",
+    "trojanized vpn client",
+    "credential theft",
+    "blockchain rpc",
+    "electron abuse"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b252267d8d3f325ed7d528f"
-  },
-  {
-   "name": "Agentic AI Behavioural Residue",
-   "summary": "Agentic offensive frameworks automate selection, execution and revision of familiar intrusion techniques rather than introducing new vulnerabilities. Public incident reporting shows changes in operational tempo…",
-   "date": "2026-12-17T21:46:37+00:00",
-   "author": "AlienVault",
-   "adversary": "Storm-0940",
-   "malware": [
-    "ARTEX",
-    "CyberStrikeAI",
-    "PentAGI"
-   ],
-   "countries": [],
-   "industries": [
-    "Technology",
-    "Telecommunications",
-    "Finance",
-    "Healthcare",
-    "Government"
-   ],
-   "tags": [
-    "cyberstrikeai",
-    "artex",
-    "pentagi",
-    "cloud intrusion",
-    "ai automation",
-    "agentic offensive frameworks"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b24583d34bca85024e51381"
+   "url": "https://otx.alienvault.com/pulse/6b254c6fd3da313b6958781f"
   },
   {
    "name": "Inside a Gentlemen Ransomware-Linked Intrusion",
@@ -406,120 +505,13 @@
     "pxyedge"
    ],
    "url": "https://otx.alienvault.com/pulse/6b0043f873dc92a1ab3560c9"
-  },
-  {
-   "name": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infostealing",
-   "summary": "A financially motivated threat group designated UAT-12643 has been discovered operating malicious infrastructure targeting cryptocurrency holders, gaming platform users, and VoIP software operators. The actor deploys…",
-   "date": "2026-11-20T12:48:53+00:00",
-   "author": "AlienVault",
-   "adversary": "UAT-12643",
-   "malware": [
-    "Good Game",
-    "Overlord"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "UAT-12643",
-    "Overlord RAT",
-    "Good Game stealer",
-    "Solana blockchain"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0041b6f254e5321e03a189"
-  },
-  {
-   "name": "Inside the 'Party' Panel: How Fraudsters Rent Android Banking Trojans to Target Indian Bank Customers",
-   "summary": "A multi-tenant malware-as-a-service platform enables fraudsters to deploy fake Google Play pages and branded Android banking trojans targeting Indian financial institutions. The operation, discovered via an unprotected…",
-   "date": "2026-11-20T10:16:21+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "SecuriDropper"
-   ],
-   "countries": [
-    "British Indian Ocean Territory",
-    "India"
-   ],
-   "industries": [
-    "Finance",
-    "Government",
-    "Agriculture"
-   ],
-   "tags": [
-    "fake google play",
-    "call forwarding",
-    "securidropper",
-    "android banking trojan",
-    "card fraud",
-    "sms stealer"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b001df518d887db38d8b386"
-  },
-  {
-   "name": "N0N Ransomware Group: Victims, Leak Site, TTPs & IOCs",
-   "summary": "N0N is a financially motivated cyber extortion group that emerged in September 2026, employing data theft and extortion tactics without using traditional encryption methods. The group leverages compromised credentials…",
-   "date": "2026-11-20T08:23:35+00:00",
-   "author": "AlienVault",
-   "adversary": "n0n",
-   "malware": [],
-   "countries": [
-    "United States of America",
-    "Botswana",
-    "Canada",
-    "France",
-    "Italy",
-    "Netherlands"
-   ],
-   "industries": [
-    "Healthcare",
-    "Retail",
-    "Finance",
-    "Technology",
-    "Education",
-    "Telecommunications"
-   ],
-   "tags": [
-    "data extortion",
-    "multi-sector targeting",
-    "administrative tools",
-    "infostealer",
-    "dark web leaks",
-    "cyber extortion"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b00038798ea9ab49aa7e331"
-  },
-  {
-   "name": "ARMORY CASTLE Exploits vSphere",
-   "summary": "In September 2026, the suspected PRC-nexus threat actor ARMORY CASTLE exploited CVE-2026-123890, a zero-day vulnerability in VMware vCenter Server, following their initial exploitation of CVE-2026-102764 in BeyondTrust…",
-   "date": "2026-11-19T20:05:50+00:00",
-   "author": "AlienVault",
-   "adversary": "UTA0178",
-   "malware": [
-    "BONESAW",
-    "SAWSNAKE",
-    "SLIMSAVAGE",
-    "CAGEMATCH",
-    "BEARBONES",
-    "LAZYBONES"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "vsphere",
-    "bonesaw",
-    "bearbones",
-    "webshells",
-    "esxi",
-    "slimsavage"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6aff569e13ea32795e9750a1"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-21T10:59:41+00:00",
-  "sans": "2026-12-21T10:59:41+00:00",
-  "otx": "2026-12-21T10:59:41+00:00",
-  "urlhaus": "2026-12-21T10:59:41+00:00"
+  "threatfox": "2026-12-21T20:07:15+00:00",
+  "sans": "2026-12-21T20:07:15+00:00",
+  "otx": "2026-12-21T20:07:15+00:00",
+  "urlhaus": "2026-12-21T20:07:15+00:00"
  },
- "generated_at": "2026-12-21T10:59:41+00:00"
+ "generated_at": "2026-12-21T20:07:15+00:00"
 }
