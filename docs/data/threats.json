@@ -2,44 +2,44 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1464,
-  "c2_servers": 664,
+  "total_iocs": 1390,
+  "c2_servers": 647,
   "families": [
    {
-    "name": "Unknown Loader",
-    "iocs": 125,
-    "c2": 2,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
     "name": "Unknown Stealer",
-    "iocs": 124,
+    "iocs": 127,
     "c2": 3,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
+    "name": "Unknown Loader",
+    "iocs": 91,
+    "c2": 2,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
     "name": "Mirai",
-    "iocs": 93,
+    "iocs": 75,
     "c2": 22,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
+    "name": "Vidar",
+    "iocs": 68,
+    "c2": 65,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
     "name": "WARDENStealer",
-    "iocs": 72,
-    "c2": 72,
+    "iocs": 66,
+    "c2": 66,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
    },
    {
     "name": "ClearFake",
-    "iocs": 54,
+    "iocs": 50,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
-   },
-   {
-    "name": "XMRIG",
-    "iocs": 36,
-    "c2": 32,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.xmrig"
    },
    {
     "name": "Raven Stealer",
@@ -48,60 +48,60 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.ravenstealer"
    },
    {
+    "name": "Exile RAT",
+    "iocs": 24,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.exilerat"
+   },
+   {
+    "name": "RevStealer",
+    "iocs": 24,
+    "c2": 21,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.revstealer"
+   },
+   {
     "name": "AMOS",
-    "iocs": 27,
+    "iocs": 23,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
-   },
-   {
-    "name": "Coinminer",
-    "iocs": 27,
-    "c2": 12,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.coinminer"
-   },
-   {
-    "name": "Mozi",
-    "iocs": 25,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 965,
+  "online": 955,
   "top_tags": [
    {
     "name": "github",
-    "count": 883
+    "count": 418
    },
    {
     "name": "DEVPOPPER",
-    "count": 845
+    "count": 416
    },
    {
     "name": "PolinRider",
-    "count": 845
+    "count": 416
    },
    {
     "name": "js",
-    "count": 767
+    "count": 396
    },
    {
     "name": "TxDataHiding",
-    "count": 557
+    "count": 286
+   },
+   {
+    "name": "SmartLoader",
+    "count": 243
+   },
+   {
+    "name": "lua",
+    "count": 241
    },
    {
     "name": "VSCode",
-    "count": 288
-   },
-   {
-    "name": "py",
-    "count": 78
-   },
-   {
-    "name": "elf",
-    "count": 75
+    "count": 130
    }
   ]
  },
@@ -212,6 +212,88 @@
  ],
  "pulses": [
   {
+   "name": "WebRTC card skimmer targets furniture stores through RenCommerce's CDN",
+   "summary": "An attacker compromised RenCommerce's CDN by injecting malicious code into a jQuery file served to approximately 80 furniture and appliance stores. The attack began on November 25 when obfuscated JavaScript was appended…",
+   "date": "2026-12-19T01:03:21+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "ChatSDK",
+    "PaperCut"
+   ],
+   "countries": [],
+   "industries": [
+    "Retail"
+   ],
+   "tags": [
+    "papercut",
+    "chatsdk",
+    "cdn compromise",
+    "furniture stores",
+    "rencommerce",
+    "webrtc"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b25d7d9212b22bdee012fb5"
+  },
+  {
+   "name": "SUOMIRAT: Meet the Rust backdoor distributed via KongTuke with worm capabilities",
+   "summary": "SUOMIRAT is a newly identified Rust-based backdoor delivered through ClickFix social engineering lures using the KongTuke Traffic Distribution System. The malware features a two-stage architecture with a custom loader…",
+   "date": "2026-12-18T20:49:05+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "SUOMIRAT",
+    "KongTuke",
+    "MINTSLOADER",
+    "GhostWeaver",
+    "StealC",
+    "NodeSnake"
+   ],
+   "countries": [],
+   "industries": [
+    "Education",
+    "Government",
+    "Telecommunications"
+   ],
+   "tags": [
+    "nodesnake",
+    "domain generation algorithm",
+    "mintsloader",
+    "rust backdoor",
+    "suomirat",
+    "kongtuke"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b259c41f1d66bc1a037f66a"
+  },
+  {
+   "name": "Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors",
+   "summary": "An Iranian espionage campaign active since February 2026 targets US foreign-policy experts, think-tank fellows, and outside commentators through fake Atlantic Council and CBS News websites. The operation delivers…",
+   "date": "2026-12-18T15:15:00+00:00",
+   "author": "AlienVault",
+   "adversary": "RandApp campaign",
+   "malware": [
+    "DotNetAgent",
+    "umpdc.dll",
+    "RandApp"
+   ],
+   "countries": [
+    "United States of America"
+   ],
+   "industries": [
+    "Media",
+    "Government"
+   ],
+   "tags": [
+    "clickfix",
+    "randapp",
+    "macos-backdoor",
+    "think-tank-targeting",
+    "nativeaot",
+    "dotnetagent"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b254df4268c66feff9fe4d9"
+  },
+  {
    "name": "A new Rekoobe backdoor variant targeting Linux",
    "summary": "A sophisticated Linux backdoor variant based on Rekoobe malware has been identified during incident response activities. This ELF binary waits for attacker connections on a configured port, enabling remote shell access…",
    "date": "2026-12-18T12:09:11+00:00",
@@ -232,40 +314,6 @@
     "tmpfs hiding"
    ],
    "url": "https://otx.alienvault.com/pulse/6b252267d8d3f325ed7d528f"
-  },
-  {
-   "name": "From Edge Device to Backdoor: Inside a Multi-Architecture VShell Campaign",
-   "summary": "An operation exploiting CVE-2025-9387 and CVE-2023-30135 compromises DCN DCME-720 gateways and Tenda AC18 routers across Vietnam, Brazil, India, South Africa, and Indonesia. Attackers inject commands through vulnerable…",
-   "date": "2026-12-18T07:57:06+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "VShell",
-    "m12-agent"
-   ],
-   "countries": [
-    "Brazil",
-    "British Indian Ocean Territory",
-    "India",
-    "Indonesia",
-    "South Africa"
-   ],
-   "industries": [
-    "Technology",
-    "Manufacturing",
-    "Construction",
-    "Government",
-    "Healthcare",
-    "Transportation"
-   ],
-   "tags": [
-    "tenda ac18",
-    "cve-2025-9387",
-    "m12-agent",
-    "vshell",
-    "cve-2023-30135"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b24e752edee397a303e773d"
   },
   {
    "name": "Agentic AI Behavioural Residue",
@@ -295,56 +343,6 @@
     "agentic offensive frameworks"
    ],
    "url": "https://otx.alienvault.com/pulse/6b24583d34bca85024e51381"
-  },
-  {
-   "name": "EtherSnake Backdoor Can Survive Microsoft's NemesIIS Patch",
-   "summary": "Attackers exploiting the NemesIIS vulnerability (CVE-2026-142748) in ASP.NET on Microsoft IIS servers are deploying EtherSnake, a Python backdoor that retrieves command-and-control addresses from Ethereum smart…",
-   "date": "2026-12-17T21:46:36+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "EtherSnake",
-    "EtherRAT"
-   ],
-   "countries": [],
-   "industries": [
-    "Technology",
-    "Education",
-    "Manufacturing",
-    "Telecommunications"
-   ],
-   "tags": [
-    "iis servers",
-    "blockchain infrastructure",
-    "asp.net exploitation",
-    "cve-2026-142748",
-    "ethersnake",
-    "etherrat"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b24583c6f54d89334359e60"
-  },
-  {
-   "name": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-   "summary": "Attackers deployed 16 malicious Open VSX extensions that typosquatted popular Solidity extensions, targeting Ethereum developers. These extensions functioned as legitimate Solidity linters while establishing…",
-   "date": "2026-12-17T17:35:25+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Fiber.Program.dll"
-   ],
-   "countries": [],
-   "industries": [
-    "Technology"
-   ],
-   "tags": [
-    "solidity",
-    "typosquatting",
-    "steganography",
-    "developer targeting",
-    "supply chain attack",
-    "blockchain c2"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b241d5d01b67b36910b6de4"
   },
   {
    "name": "Inside a Gentlemen Ransomware-Linked Intrusion",
@@ -518,10 +516,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-21T03:26:14+00:00",
-  "sans": "2026-12-21T03:26:14+00:00",
-  "otx": "2026-12-21T03:26:14+00:00",
-  "urlhaus": "2026-12-21T03:26:14+00:00"
+  "threatfox": "2026-12-21T10:59:41+00:00",
+  "sans": "2026-12-21T10:59:41+00:00",
+  "otx": "2026-12-21T10:59:41+00:00",
+  "urlhaus": "2026-12-21T10:59:41+00:00"
  },
- "generated_at": "2026-12-21T03:26:14+00:00"
+ "generated_at": "2026-12-21T10:59:41+00:00"
 }

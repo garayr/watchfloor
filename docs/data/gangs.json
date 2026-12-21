@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:53:00+00:00",
+ "generated_at": "2026-12-21T10:59:41+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -945,8 +945,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-09-13",
-   "last_seen": "2026-12-11",
-   "victims_total": 402,
+   "last_seen": "2026-12-21",
+   "victims_total": 448,
    "cves": [],
    "tools": [],
    "techniques": [
@@ -966,7 +966,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 178
+      "count": 210
      },
      {
       "name": "GB",
@@ -974,7 +974,7 @@
      },
      {
       "name": "CA",
-      "count": 39
+      "count": 42
      },
      {
       "name": "KR",
@@ -982,29 +982,29 @@
      },
      {
       "name": "DE",
-      "count": 7
+      "count": 8
      },
      {
-      "name": "ID",
+      "name": "BR",
       "count": 7
      }
     ],
     "sectors": [
      {
       "name": "Retail & E-Commerce",
-      "count": 90
-     },
-     {
-      "name": "Financial Services",
-      "count": 40
+      "count": 96
      },
      {
       "name": "Healthcare",
-      "count": 40
+      "count": 63
+     },
+     {
+      "name": "Financial Services",
+      "count": 44
      },
      {
       "name": "Technology",
-      "count": 39
+      "count": 40
      },
      {
       "name": "Transportation",
@@ -1012,7 +1012,7 @@
      },
      {
       "name": "Manufacturing",
-      "count": 25
+      "count": 28
      }
     ]
    },
@@ -1063,19 +1063,19 @@
     },
     {
      "month": "2026-12",
-     "count": 150
+     "count": 196
     }
    ],
-   "history_size": 402,
-   "updated": "2026-12-12T08:31:43+00:00"
+   "history_size": 448,
+   "updated": "2026-12-21T10:59:41+00:00"
   },
   "play": {
    "name": "play",
    "description": "Initially observed in June 2022, the Play ransomware (a.k.a PlayCrypt) operates through double extortion, targeting numerous organizations in Latin America. Its Initial Access method is quite similar to other ransomwares, involving attacks such as Phishing, Exposed Services to the Internet, and Valid Account compromises. On April 19, 2023, the security company Symantec published two new tools developed by the Play group. These tools allow the malicious actor to enumerate and exfiltrate data from the internal network. The post mentions the following: 'Play threat actors use the.NET infostealer to enumerate software and services via WMI, WinRM, Remote Registry, and Remote Service. The malware checks for the existence of security and backup software, as well as remote administration tools and other programs, saving the information in.CSV files that are compressed into a.ZIP file for later manual exfiltration by threat actors.'Source: https://github.com/crocodyli/ThreatActors-TTPs",
    "aliases": [],
    "first_seen": "2022-11-26",
-   "last_seen": "2026-12-13",
-   "victims_total": 1372,
+   "last_seen": "2026-12-17",
+   "victims_total": 1380,
    "cves": [],
    "tools": [
     "HandleKatz",
@@ -1099,30 +1099,30 @@
     "Valid Accounts",
     "Valid Accounts: Domain Accounts",
     "Valid Accounts: Local Accounts",
+    "Replication Through Removable Media",
     "External Remote Services",
     "Exploit Public-Facing Application",
     "Scheduled Task/Job: Scheduled Task",
     "Command and Scripting Interpreter",
     "Command and Scripting Interpreter: PowerShell",
     "Command and Scripting Interpreter: Windows Command Shell",
+    "Shared Modules",
     "Obfuscated Files or Information",
     "Obfuscated Files or Information: Command Obfuscation",
+    "Process Injection",
     "Indicator Removal",
     "Indicator Removal: File Deletion",
-    "OS Credential Dumping",
-    "OS Credential Dumping: LSASS Memory",
-    "OS Credential Dumping: NTDS",
-    "Unsecured Credentials",
-    "System Network Configuration Discovery",
-    "Remote System Discovery",
-    "Network Service Discovery"
+    "Virtualization/Sandbox Evasion",
+    "Hide Artifacts",
+    "Hijack Execution Flow",
+    "OS Credential Dumping"
    ],
    "links": [],
    "targets": {
     "countries": [
      {
       "name": "US",
-      "count": 969
+      "count": 973
      },
      {
       "name": "CA",
@@ -1130,11 +1130,11 @@
      },
      {
       "name": "GB",
-      "count": 44
+      "count": 46
      },
      {
       "name": "DE",
-      "count": 42
+      "count": 43
      },
      {
       "name": "NL",
@@ -1152,15 +1152,15 @@
      },
      {
       "name": "Professional Services",
-      "count": 307
+      "count": 308
      },
      {
       "name": "Technology",
-      "count": 176
+      "count": 178
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 104
+      "count": 106
      },
      {
       "name": "Transportation",
@@ -1215,15 +1215,15 @@
     },
     {
      "month": "2026-11",
-     "count": 17
+     "count": 16
     },
     {
      "month": "2026-12",
-     "count": 15
+     "count": 24
     }
    ],
-   "history_size": 1372,
-   "updated": "2026-12-14T04:44:58+00:00"
+   "history_size": 1380,
+   "updated": "2026-12-21T10:59:41+00:00"
   },
   "interlock": {
    "name": "interlock",
@@ -8791,6 +8791,124 @@
    ],
    "history_size": 21,
    "updated": "2026-12-20T20:44:01+00:00"
+  },
+  "Black X": {
+   "name": "Black X",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2025-05-07",
+   "last_seen": "2026-12-21",
+   "victims_total": 24,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "KR",
+      "count": 4
+     },
+     {
+      "name": "ES",
+      "count": 3
+     },
+     {
+      "name": "PH",
+      "count": 3
+     },
+     {
+      "name": "DE",
+      "count": 2
+     },
+     {
+      "name": "IR",
+      "count": 2
+     },
+     {
+      "name": "US",
+      "count": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Healthcare",
+      "count": 4
+     },
+     {
+      "name": "Professional Services",
+      "count": 4
+     },
+     {
+      "name": "Financial Services",
+      "count": 3
+     },
+     {
+      "name": "Energy & Utilities",
+      "count": 2
+     },
+     {
+      "name": "Hospitality",
+      "count": 2
+     },
+     {
+      "name": "Manufacturing",
+      "count": 2
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 5
+    },
+    {
+     "month": "2026-07",
+     "count": 3
+    },
+    {
+     "month": "2026-08",
+     "count": 2
+    },
+    {
+     "month": "2026-09",
+     "count": 1
+    },
+    {
+     "month": "2026-10",
+     "count": 3
+    },
+    {
+     "month": "2026-11",
+     "count": 7
+    },
+    {
+     "month": "2026-12",
+     "count": 3
+    }
+   ],
+   "history_size": 24,
+   "updated": "2026-12-21T10:59:41+00:00"
   }
  }
 }
