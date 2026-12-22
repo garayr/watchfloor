@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T08:48:48+00:00",
+ "generated_at": "2026-12-22T16:23:32+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -40,7 +40,7 @@
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 31
+   "count": 32
   },
   {
    "name": "Professional Services",
@@ -51,22 +51,22 @@
    "count": 8
   },
   {
-   "name": "Financial Services",
+   "name": "Manufacturing",
    "count": 7
+  },
+  {
+   "name": "Financial Services",
+   "count": 6
   },
   {
    "name": "Other",
-   "count": 7
-  },
-  {
-   "name": "Education",
-   "count": 5
+   "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 43,
+   "count": 45,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -131,12 +131,6 @@
    "lon": -58.4
   },
   {
-   "code": "AT",
-   "count": 1,
-   "lat": 48.2,
-   "lon": 16.4
-  },
-  {
    "code": "BR",
    "count": 1,
    "lat": -23.5,
@@ -159,6 +153,12 @@
    "count": 1,
    "lat": -0.2,
    "lon": -78.5
+  },
+  {
+   "code": "IL",
+   "count": 1,
+   "lat": 32.1,
+   "lon": 34.8
   },
   {
    "code": "LK",
@@ -191,12 +191,6 @@
    "lon": 21.0
   },
   {
-   "code": "SG",
-   "count": 1,
-   "lat": 1.35,
-   "lon": 103.8
-  },
-  {
    "code": "TW",
    "count": 1,
    "lat": 25.0,
@@ -216,6 +210,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Bay Area Community Health",
+   "group": "morpheus",
+   "date": "2026-12-22T09:17:01+00:00",
+   "attack_date": "2026-12-22",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QmF5IEFyZWEgQ29tbXVuaXR5IEhlYWx0aEBtb3JwaGV1cw=="
+  },
+  {
+   "victim": "Anderson Industrial Engines Co., Inc.",
+   "group": "RunSomeWares",
+   "date": "2026-12-22T08:58:32+00:00",
+   "attack_date": "2026-12-22",
+   "country": "US",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/QW5kZXJzb24gSW5kdXN0cmlhbCBFbmdpbmVzIENvLiwgSW5jLkBSdW5Tb21lV2FyZXM="
+  },
+  {
+   "victim": "DOMAR Construction & Development Ltd, Yehud, Israel",
+   "group": "rhysida",
+   "date": "2026-12-22T08:44:25+00:00",
+   "attack_date": "2026-12-22",
+   "country": "IL",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkLCBZZWh1ZCwgSXNyYWVsQHJoeXNpZGE="
+  },
   {
    "victim": "MediCard | AIA",
    "group": "Spirals",
@@ -1088,33 +1109,6 @@
    "country": null,
    "sector": "Technology",
    "url": "https://www.ransomware.live/id/Y2F0YWx5c3QuY29tQGxvY2tiaXQ1"
-  },
-  {
-   "victim": "Hotel Central GmbH",
-   "group": "rhysida",
-   "date": "2026-12-20T10:09:50+00:00",
-   "attack_date": "2026-12-20",
-   "country": "AT",
-   "sector": "Hospitality",
-   "url": "https://www.ransomware.live/id/SG90ZWwgQ2VudHJhbCBHbWJIQHJoeXNpZGE="
-  },
-  {
-   "victim": "Bolttech",
-   "group": "Syntax",
-   "date": "2026-12-20T06:30:15+00:00",
-   "attack_date": "2026-12-20",
-   "country": "SG",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/Qm9sdHRlY2hAU3ludGF4"
-  },
-  {
-   "victim": "MC Real Estate Investments",
-   "group": "Panzer",
-   "date": "2026-12-20T05:55:23+00:00",
-   "attack_date": "2026-12-20",
-   "country": null,
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/TUMgUmVhbCBFc3RhdGUgSW52ZXN0bWVudHNAUGFuemVy"
   }
  ]
 }

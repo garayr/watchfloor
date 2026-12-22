@@ -2,8 +2,8 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1839,
-  "c2_servers": 1027,
+  "total_iocs": 1708,
+  "c2_servers": 1010,
   "families": [
    {
     "name": "IClickFix",
@@ -13,27 +13,15 @@
    },
    {
     "name": "Unknown Stealer",
-    "iocs": 90,
-    "c2": 0,
+    "iocs": 91,
+    "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
-    "name": "Unknown Loader",
-    "iocs": 53,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 50,
+    "iocs": 58,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 49,
-    "c2": 13,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "Vidar",
@@ -42,142 +30,154 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
-    "name": "Bundestrojaner",
-    "iocs": 31,
+    "name": "Unknown Loader",
+    "iocs": 35,
     "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.bundestrojaner"
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "Cobalt Strike",
-    "iocs": 27,
-    "c2": 27,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
-    "name": "SideWinder",
-    "iocs": 24,
-    "c2": 15,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sidewinder"
+    "name": "Mirai",
+    "iocs": 25,
+    "c2": 6,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "AMOS",
     "iocs": 22,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 20,
+    "c2": 20,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 17,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
+    "name": "Unknown RAT",
+    "iocs": 14,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 984,
+  "online": 951,
   "top_tags": [
    {
     "name": "github",
-    "count": 910
+    "count": 818
    },
    {
     "name": "DEVPOPPER",
-    "count": 500
+    "count": 817
    },
    {
     "name": "PolinRider",
-    "count": 500
+    "count": 817
    },
    {
     "name": "js",
-    "count": 484
+    "count": 796
    },
    {
     "name": "TxDataHiding",
-    "count": 411
-   },
-   {
-    "name": "zip",
-    "count": 411
-   },
-   {
-    "name": "SmartLoader",
-    "count": 410
+    "count": 635
    },
    {
     "name": "VSCode",
-    "count": 89
+    "count": 182
+   },
+   {
+    "name": "elf",
+    "count": 124
+   },
+   {
+    "name": "honeypot",
+    "count": 88
    }
   ]
  },
  "ports": [
   {
-   "port": 22,
-   "service": "SSH",
-   "records": 360428,
-   "targets": 297,
-   "sources": 9804
-  },
-  {
-   "port": 23,
-   "service": "Telnet",
-   "records": 312135,
-   "targets": 283,
-   "sources": 9418
-  },
-  {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 287344,
-   "targets": 287,
-   "sources": 12458
-  },
-  {
-   "port": 2222,
-   "service": null,
-   "records": 209709,
-   "targets": 277,
-   "sources": 5669
+   "records": 369262,
+   "targets": 251,
+   "sources": 7404
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 168030,
-   "targets": 267,
-   "sources": 10006
+   "records": 128048,
+   "targets": 240,
+   "sources": 3385
+  },
+  {
+   "port": 22,
+   "service": "SSH",
+   "records": 91621,
+   "targets": 265,
+   "sources": 4305
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 78147,
+   "targets": 259,
+   "sources": 2986
+  },
+  {
+   "port": 2222,
+   "service": null,
+   "records": 52672,
+   "targets": 244,
+   "sources": 2289
   },
   {
    "port": 16767,
    "service": null,
-   "records": 138820,
-   "targets": 25,
-   "sources": 3794
+   "records": 40539,
+   "targets": 11,
+   "sources": 2049
   },
   {
-   "port": 2323,
-   "service": "Telnet (alt)",
-   "records": 103508,
-   "targets": 244,
-   "sources": 1392
+   "port": 8443,
+   "service": "Web (HTTPS alt)",
+   "records": 35526,
+   "targets": 229,
+   "sources": 1268
   },
   {
-   "port": 51413,
+   "port": 6881,
    "service": null,
-   "records": 82807,
-   "targets": 225,
-   "sources": 3248
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 65893,
-   "targets": 278,
-   "sources": 4277
+   "records": 27308,
+   "targets": 144,
+   "sources": 739
   },
   {
    "port": 137,
    "service": null,
-   "records": 63836,
-   "targets": 210,
-   "sources": 759
+   "records": 22261,
+   "targets": 153,
+   "sources": 209
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 20590,
+   "targets": 251,
+   "sources": 2130
   }
  ],
- "ports_date": "2026-12-19",
+ "ports_date": "2026-12-22",
  "diary": [
   {
    "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
@@ -212,6 +212,79 @@
  ],
  "pulses": [
   {
+   "name": "Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers",
+   "summary": "Four exposed attacker workspaces reveal an AI-augmented operation against defense, aerospace, and national research targets across the US and Europe. AI agents automated reconnaissance, target ranking, exploit…",
+   "date": "2026-12-22T12:01:17+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [
+    "United States of America",
+    "Belgium",
+    "United Kingdom of Great Britain and Northern Ireland"
+   ],
+   "industries": [
+    "Aerospace",
+    "Defense",
+    "Government"
+   ],
+   "tags": [
+    "autonomous agents",
+    "hermes pipeline",
+    "cve-2026-12795",
+    "cve-2024-3400",
+    "ai-driven exploitation",
+    "cve-2026-59822"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2a668d0787e94c636adb35"
+  },
+  {
+   "name": "Attacks Using AI Agents to Exploit a.NET Framework Vulnerability (CVE-2026-142748)",
+   "summary": "Exploitation of a remote code execution vulnerability in.NET Framework has been observed targeting organizations in Japan shortly after disclosure. Attackers are employing agentic offensive frameworks that leverage AI…",
+   "date": "2026-12-22T03:24:10+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Mimikatz",
+    "Rubeus"
+   ],
+   "countries": [
+    "Japan"
+   ],
+   "industries": [],
+   "tags": [
+    "iis servers",
+    "japan targets",
+    "lateral movement",
+    "ai agents",
+    "strix",
+    "agentic offensive frameworks"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b29ed5ac08a23906b95ab98"
+  },
+  {
+   "name": "Hunting for Agentic Offensive Frameworks",
+   "summary": "An investigation into ARTEX and other AI-driven autonomous penetration testing frameworks reveals growing adoption in real-world attacks. Analysis of 5.8 million canary records between October 2025 and December 2026…",
+   "date": "2026-12-21T22:41:44+00:00",
+   "author": "AlienVault",
+   "adversary": "Storm-0940",
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Finance",
+    "Technology"
+   ],
+   "tags": [
+    "cve-2025-22905",
+    "cve-2026-136536",
+    "ai-driven attacks",
+    "machine-speed exploitation",
+    "cve-2026-138294",
+    "cve-2026-37004"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b29ab2878fa01b113f5cc67"
+  },
+  {
    "name": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "summary": "Threat actors are exploiting GitHub's issue tracking system by posting fake bug fixes that trick developers into executing malicious PowerShell commands. The attackers respond to legitimate bug reports across various…",
    "date": "2026-12-21T14:20:03+00:00",
@@ -234,6 +307,50 @@
     "social engineering"
    ],
    "url": "https://otx.alienvault.com/pulse/6b29359366c1ba0d7ce7d0af"
+  },
+  {
+   "name": "CryRaster: A Four-Stage npm Attack That Drops a Windows RAT",
+   "summary": "A sophisticated malware campaign discovered in December 2026 utilizes three npm packages to deliver a Windows remote access trojan. The attack chain splits a 64 MB installer across raster-svg (containing an encrypted…",
+   "date": "2026-12-21T13:58:53+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "CryRaster",
+    "CryBound",
+    "cry_advanced.dll"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "cryraster",
+    "rat",
+    "cryptocurrency theft",
+    "npm supply chain",
+    "infostealer",
+    "crybound"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b29309dcaa8dbc81fdf96dd"
+  },
+  {
+   "name": "Inside a new InstallFix campaign delivered via Bing search",
+   "summary": "Cybersecurity researchers are tracking an InstallFix campaign featuring fake installation pages for at least 12 developer and AI tools, including Claude Code, Codex CLI, Gemini CLI, Qwen Code, OpenCode, OpenClaw, Hermes…",
+   "date": "2026-12-21T13:58:52+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Technology"
+   ],
+   "tags": [
+    "ai tools",
+    "installfix",
+    "powershell",
+    "infostealer",
+    "clickfix",
+    "credential theft"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b29309cac03b181130a1220"
   },
   {
    "name": "Hackers Use Fake Browser Verification Pages to Install SUOMIRAT Malware on Windows",
@@ -391,127 +508,13 @@
     "session-hijacking"
    ],
    "url": "https://otx.alienvault.com/pulse/6b25610661c120489b91a5d7"
-  },
-  {
-   "name": "Iranian espionage campaign uses fake Atlantic Council and CBS News pages to stage macOS and Windows backdoors",
-   "summary": "An Iranian espionage campaign active since February 2026 targets US foreign-policy experts, think-tank fellows, and outside commentators through fake Atlantic Council and CBS News websites. The operation delivers…",
-   "date": "2026-12-18T15:15:00+00:00",
-   "author": "AlienVault",
-   "adversary": "RandApp campaign",
-   "malware": [
-    "DotNetAgent",
-    "umpdc.dll",
-    "RandApp"
-   ],
-   "countries": [
-    "United States of America"
-   ],
-   "industries": [
-    "Media",
-    "Government"
-   ],
-   "tags": [
-    "clickfix",
-    "randapp",
-    "macos-backdoor",
-    "think-tank-targeting",
-    "nativeaot",
-    "dotnetagent"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b254df4268c66feff9fe4d9"
-  },
-  {
-   "name": "ClickFix to SnappyClient: Trojanized OutlineVPN Client and Three Signed Binaries",
-   "summary": "A honeypot operation captured a complete infection chain initiated by a ClickFix social engineering attack on a compromised law firm website. The attack leveraged blockchain infrastructure for staging, deployed a…",
-   "date": "2026-12-18T15:08:31+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "ForeverLoader",
-    "HijackLoader",
-    "SnappyClient"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "clickfix",
-    "etherhiding",
-    "trojanized vpn client",
-    "credential theft",
-    "blockchain rpc",
-    "electron abuse"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b254c6fd3da313b6958781f"
-  },
-  {
-   "name": "Inside a Gentlemen Ransomware-Linked Intrusion",
-   "summary": "A deception alert revealed a multi-week intrusion initiated through compromised credentials on an internet-facing Citrix VDI environment lacking MFA enforcement. The threat actor, whose credentials appeared in…",
-   "date": "2026-11-21T03:49:50+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "citrix vdi",
-    "stealer-log",
-    "sftp exfiltration",
-    "domain admin compromise"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0114de9281959005e481a4"
-  },
-  {
-   "name": "October 2026 APT Attack Trends Report (Domestic)",
-   "summary": "During October 2026, multiple APT campaigns targeting South Korea were observed, primarily utilizing spear phishing and malicious HWP documents. Seven distinct attack types were identified, predominantly leveraging LNK…",
-   "date": "2026-11-20T14:13:38+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "XenoRAT",
-    "Xctdoor",
-    "MeshAgent"
-   ],
-   "countries": [],
-   "industries": [
-    "Defense"
-   ],
-   "tags": [
-    "meshagent",
-    "apt",
-    "spear phishing",
-    "xenorat",
-    "xctdoor",
-    "information stealer"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0055920249dca4654a73bb"
-  },
-  {
-   "name": "Uncovered and Disrupted BADBOX 3.0, the Largest Ad Fraud Operation by Bid Volume Ever Publicly Disclosed",
-   "summary": "BADBOX 3.0 represents the largest ad fraud operation ever disclosed, generating approximately 40 billion bid requests daily and comprising over 4% of all connected TV traffic. The operation primarily targets low-cost…",
-   "date": "2026-11-20T12:58:32+00:00",
-   "author": "AlienVault",
-   "adversary": "TXCZ",
-   "malware": [
-    "BADBOX"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "ad fraud",
-    "residential proxy",
-    "backdoor",
-    "ctv traffic",
-    "badbox",
-    "pxyedge"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0043f873dc92a1ab3560c9"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-22T08:48:48+00:00",
-  "sans": "2026-12-22T08:48:48+00:00",
-  "otx": "2026-12-22T08:48:48+00:00",
-  "urlhaus": "2026-12-22T08:48:48+00:00"
+  "threatfox": "2026-12-22T16:23:32+00:00",
+  "sans": "2026-12-22T16:23:32+00:00",
+  "otx": "2026-12-22T16:23:32+00:00",
+  "urlhaus": "2026-12-22T16:23:32+00:00"
  },
- "generated_at": "2026-12-22T08:48:48+00:00"
+ "generated_at": "2026-12-22T16:23:32+00:00"
 }
