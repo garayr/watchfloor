@@ -2,8 +2,8 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1708,
-  "c2_servers": 1010,
+  "total_iocs": 1939,
+  "c2_servers": 987,
   "families": [
    {
     "name": "IClickFix",
@@ -12,32 +12,44 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    },
    {
+    "name": "ZStealer",
+    "iocs": 210,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.zstealer"
+   },
+   {
     "name": "Unknown Stealer",
-    "iocs": 91,
-    "c2": 1,
+    "iocs": 105,
+    "c2": 10,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
+    "name": "ValleyRAT",
+    "iocs": 61,
+    "c2": 61,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.valley_rat"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 58,
+    "iocs": 54,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Vidar",
-    "iocs": 46,
-    "c2": 46,
+    "iocs": 47,
+    "c2": 47,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "Unknown Loader",
-    "iocs": 35,
+    "iocs": 38,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Mirai",
-    "iocs": 25,
+    "iocs": 32,
     "c2": 6,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
@@ -52,56 +64,44 @@
     "iocs": 20,
     "c2": 20,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
-    "name": "Mozi",
-    "iocs": 17,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
-    "name": "Unknown RAT",
-    "iocs": 14,
-    "c2": 3,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 951,
+  "online": 940,
   "top_tags": [
    {
     "name": "github",
-    "count": 818
+    "count": 559
    },
    {
     "name": "DEVPOPPER",
-    "count": 817
+    "count": 555
    },
    {
     "name": "PolinRider",
-    "count": 817
+    "count": 555
    },
    {
     "name": "js",
-    "count": 796
+    "count": 532
    },
    {
     "name": "TxDataHiding",
-    "count": 635
+    "count": 363
+   },
+   {
+    "name": "SmartLoader",
+    "count": 201
+   },
+   {
+    "name": "lua",
+    "count": 199
    },
    {
     "name": "VSCode",
-    "count": 182
-   },
-   {
-    "name": "elf",
-    "count": 124
-   },
-   {
-    "name": "honeypot",
-    "count": 88
+    "count": 192
    }
   ]
  },
@@ -109,72 +109,72 @@
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 369262,
-   "targets": 251,
-   "sources": 7404
+   "records": 1397283,
+   "targets": 285,
+   "sources": 12866
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 128048,
-   "targets": 240,
-   "sources": 3385
+   "records": 449512,
+   "targets": 283,
+   "sources": 7935
   },
   {
    "port": 22,
    "service": "SSH",
-   "records": 91621,
-   "targets": 265,
-   "sources": 4305
+   "records": 341735,
+   "targets": 299,
+   "sources": 10229
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 78147,
-   "targets": 259,
-   "sources": 2986
+   "records": 304074,
+   "targets": 286,
+   "sources": 8170
   },
   {
    "port": 2222,
    "service": null,
-   "records": 52672,
-   "targets": 244,
-   "sources": 2289
-  },
-  {
-   "port": 16767,
-   "service": null,
-   "records": 40539,
-   "targets": 11,
-   "sources": 2049
+   "records": 196030,
+   "targets": 279,
+   "sources": 6621
   },
   {
    "port": 8443,
    "service": "Web (HTTPS alt)",
-   "records": 35526,
-   "targets": 229,
-   "sources": 1268
+   "records": 117917,
+   "targets": 274,
+   "sources": 3287
+  },
+  {
+   "port": 16767,
+   "service": null,
+   "records": 105761,
+   "targets": 28,
+   "sources": 3338
   },
   {
    "port": 6881,
    "service": null,
-   "records": 27308,
-   "targets": 144,
-   "sources": 739
+   "records": 100882,
+   "targets": 241,
+   "sources": 2194
   },
   {
    "port": 137,
    "service": null,
-   "records": 22261,
-   "targets": 153,
-   "sources": 209
+   "records": 78176,
+   "targets": 218,
+   "sources": 733
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 20590,
-   "targets": 251,
-   "sources": 2130
+   "records": 77055,
+   "targets": 282,
+   "sources": 5047
   }
  ],
  "ports_date": "2026-12-22",
@@ -511,10 +511,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-22T16:23:32+00:00",
-  "sans": "2026-12-22T16:23:32+00:00",
-  "otx": "2026-12-22T16:23:32+00:00",
-  "urlhaus": "2026-12-22T16:23:32+00:00"
+  "threatfox": "2026-12-22T21:36:53+00:00",
+  "sans": "2026-12-22T21:36:53+00:00",
+  "otx": "2026-12-22T21:36:53+00:00",
+  "urlhaus": "2026-12-22T21:36:53+00:00"
  },
- "generated_at": "2026-12-22T16:23:32+00:00"
+ "generated_at": "2026-12-22T21:36:53+00:00"
 }

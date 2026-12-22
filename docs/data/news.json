@@ -4,6 +4,14 @@
    "group": "Arrests, courts and policy",
    "items": [
     {
+     "title": "German police investigate teen behind AI-built Prime Market drug platform",
+     "summary": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-22T18:50:58+00:00",
+     "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+     "group": "Arrests, courts and policy"
+    },
+    {
      "title": "Archetyp dark web marketplace admin gets nine years in prison",
      "summary": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
      "source": "BleepingComputer",
@@ -32,6 +40,30 @@
   {
    "group": "Breaches and ransomware",
    "items": [
+    {
+     "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+     "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-22T21:25:12+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+     "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account…",
+     "source": "The Hacker News",
+     "date": "2026-12-22T17:42:41+00:00",
+     "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+     "summary": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on…",
+     "source": "SecurityWeek",
+     "date": "2026-12-22T16:33:51+00:00",
+     "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+     "group": "Breaches and ransomware"
+    },
     {
      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
      "summary": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
@@ -103,14 +135,6 @@
      "date": "2026-12-21T12:56:24+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "European railway operator Eurostar discloses data breach",
-     "summary": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-21T11:38:02+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
@@ -163,7 +187,10 @@
      "source": "SecurityWeek",
      "date": "2026-12-22T07:06:58+00:00",
      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-     "group": "Exploited right now"
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-145459"
+     ]
     },
     {
      "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
@@ -171,7 +198,10 @@
      "source": "The Hacker News",
      "date": "2026-12-22T02:39:40+00:00",
      "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-     "group": "Exploited right now"
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-145459"
+     ]
     },
     {
      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
@@ -186,6 +216,22 @@
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+     "summary": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor…",
+     "source": "The Hacker News",
+     "date": "2026-12-22T17:31:20+00:00",
+     "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+     "group": "Malware and campaigns"
+    },
+    {
+     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+     "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox…",
+     "source": "BleepingComputer",
+     "date": "2026-12-22T16:32:08+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
      "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19…",
@@ -208,22 +254,6 @@
      "source": "BleepingComputer",
      "date": "2026-12-21T16:01:21+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
-     "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information…",
-     "source": "The Hacker News",
-     "date": "2026-12-21T12:29:54+00:00",
-     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
-     "group": "Malware and campaigns"
-    },
-    {
-     "title": "Investment Scam Spreads Android Rooting and iOS Malware Targeting 150+ Crypto Wallet Apps",
-     "summary": "Cybersecurity researchers have disclosed details of two different mobile malware families that are distributed through a fraudulent online investment platform named AuroraEx. The threat leads to the deployment of…",
-     "source": "The Hacker News",
-     "date": "2026-12-21T11:30:25+00:00",
-     "url": "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
      "group": "Malware and campaigns"
     }
    ]
@@ -312,35 +342,11 @@
      "group": "Other news"
     },
     {
-     "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-     "summary": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration…",
-     "source": "SecurityWeek",
-     "date": "2026-12-21T16:59:49+00:00",
-     "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-     "group": "Other news"
-    },
-    {
      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more…",
      "source": "The Hacker News",
      "date": "2026-12-21T15:10:41+00:00",
      "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-     "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest…",
-     "source": "The Hacker News",
-     "date": "2026-12-21T12:21:36+00:00",
-     "url": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Your Post-Quantum Migration Needs Five Deadlines",
-     "summary": "Your post-quantum deadline is not 2030. NIST says it will set an earlier date, and Chrome has already set one for March 15, 2027. Both moves followed a week of AI-driven cryptography news. On Nov. 30, Anthropic…",
-     "source": "The Hacker News",
-     "date": "2026-12-21T11:30:00+00:00",
-     "url": "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
      "group": "Other news"
     }
    ]

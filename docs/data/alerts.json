@@ -1,6 +1,62 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-138442",
+   "date": "2026-12-22",
+   "src": "CISA",
+   "vendor": "ServiceNow ServiceNow AI Platform",
+   "vendor_name": "ServiceNow",
+   "product": "ServiceNow AI Platform",
+   "title": "ServiceNow AI Platform Unsafe Reflection Vulnerability",
+   "detail": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-25",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-138442"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
+   "kev": true,
+   "epss": 0.0158,
+   "cvss": 9.3,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-145459",
+   "date": "2026-12-22",
+   "src": "CISA",
+   "vendor": "Apple iOS and iPadOS",
+   "vendor_name": "Apple",
+   "product": "iOS and iPadOS",
+   "title": "Apple iOS and iPadOS SQL Injection Vulnerability",
+   "detail": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-25",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-145459"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
+   "kev": true,
+   "epss": 0.0036,
+   "cvss": 7.0,
+   "sev": "high",
+   "news": [
+    {
+     "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+     "source": "SecurityWeek",
+     "date": "2026-12-22T07:06:58+00:00"
+    },
+    {
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "source": "The Hacker News",
+     "date": "2026-12-22T02:39:40+00:00"
+    }
+   ]
+  },
+  {
    "id": "CVE-2026-146888",
    "date": "2026-12-18",
    "src": "CISA",
