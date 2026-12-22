@@ -4,6 +4,14 @@
    "group": "Arrests, courts and policy",
    "items": [
     {
+     "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
+     "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December…",
+     "source": "The Hacker News",
+     "date": "2026-12-22T07:33:08+00:00",
+     "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+     "group": "Arrests, courts and policy"
+    },
+    {
      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
      "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named…",
      "source": "The Hacker News",
@@ -135,28 +143,28 @@
      "date": "2026-12-18T22:41:27+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-     "summary": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-18T20:12:09+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-     "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is…",
-     "source": "The Hacker News",
-     "date": "2026-12-18T17:45:31+00:00",
-     "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
+     "summary": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on…",
+     "source": "SecurityWeek",
+     "date": "2026-12-22T07:06:58+00:00",
+     "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts…",
+     "source": "The Hacker News",
+     "date": "2026-12-22T02:39:40+00:00",
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+     "group": "Exploited right now"
+    },
     {
      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
      "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown…",
@@ -182,20 +190,6 @@
      "group": "Exploited right now"
     },
     {
-     "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
-     "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on…",
-     "source": "SecurityWeek",
-     "date": "2026-12-20T11:00:00+00:00",
-     "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-146888",
-      "CVE-2026-146868",
-      "CVE-2026-146879",
-      "CVE-2026-146859"
-     ]
-    },
-    {
      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is…",
      "source": "The Hacker News",
@@ -215,26 +209,20 @@
       "CVE-2026-152079",
       "CVE-2026-87887"
      ]
-    },
-    {
-     "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-     "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help…",
-     "source": "The Hacker News",
-     "date": "2026-12-18T17:44:35+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-146888",
-      "CVE-2026-146868",
-      "CVE-2026-146879",
-      "CVE-2026-146859"
-     ]
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+     "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19…",
+     "source": "The Hacker News",
+     "date": "2026-12-22T02:28:11+00:00",
+     "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
      "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian…",
@@ -252,7 +240,7 @@
      "group": "Malware and campaigns"
     },
     {
-     "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+     "title": "Over 9,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information…",
      "source": "The Hacker News",
      "date": "2026-12-21T12:29:54+00:00",
@@ -280,6 +268,14 @@
   {
    "group": "Other news",
    "items": [
+    {
+     "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
+     "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken…",
+     "source": "The Hacker News",
+     "date": "2026-12-22T02:26:28+00:00",
+     "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+     "group": "Other news"
+    },
     {
      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
      "summary": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
@@ -350,14 +346,6 @@
      "source": "The Hacker News",
      "date": "2026-12-19T06:57:04+00:00",
      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-     "group": "Other news"
-    },
-    {
-     "title": "FreshBooks takes accounting platform offline after security threat",
-     "summary": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-18T21:11:31+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
      "group": "Other news"
     }
    ]
