@@ -1,6 +1,90 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-156441",
+   "date": "2026-12-23",
+   "src": "CISA",
+   "vendor": "Quantum CatDV",
+   "vendor_name": "Quantum",
+   "product": "CatDV",
+   "title": "Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+   "detail": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-156441"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
+   "kev": true,
+   "epss": 0.0082,
+   "cvss": 9.1,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-125615",
+   "date": "2026-12-23",
+   "src": "CISA",
+   "vendor": "Six Apart Movable Type",
+   "vendor_name": "Six Apart",
+   "product": "Movable Type",
+   "title": "Six Apart Movable Type OS Command Injection Vulnerability",
+   "detail": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-125615"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-125615",
+   "kev": true,
+   "epss": 0.2641,
+   "cvss": 9.3,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-156442",
+   "date": "2026-12-23",
+   "src": "CISA",
+   "vendor": "Quantum CatDV",
+   "vendor_name": "Quantum",
+   "product": "CatDV",
+   "title": "Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+   "detail": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-156442"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
+   "kev": true,
+   "epss": 0.0046,
+   "cvss": 7.7,
+   "sev": "high"
+  },
+  {
+   "id": "CVE-2026-144980",
+   "date": "2026-12-23",
+   "src": "CISA",
+   "vendor": "Six Apart Movable Type",
+   "vendor_name": "Six Apart",
+   "product": "Movable Type",
+   "title": "Six Apart Movable Type Observable Discrepancy Vulnerability",
+   "detail": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-26",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-144980"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-144980",
+   "kev": true,
+   "epss": 0.0076,
+   "cvss": 8.7,
+   "sev": "high"
+  },
+  {
    "id": "CVE-2026-138442",
    "date": "2026-12-22",
    "src": "CISA",
@@ -17,7 +101,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
    "kev": true,
-   "epss": 0.0158,
+   "epss": 0.0284,
    "cvss": 9.3,
    "sev": "critical",
    "news": [
@@ -52,17 +136,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145459",
    "kev": true,
-   "epss": 0.0036,
+   "epss": 0.0057,
    "cvss": 7.0,
-   "sev": "high",
-   "news": [
-    {
-     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-     "source": "The Hacker News",
-     "date": "2026-12-22T02:39:40+00:00"
-    }
-   ]
+   "sev": "high"
   },
   {
    "id": "CVE-2026-146888",
@@ -482,7 +558,15 @@
    "kev": true,
    "epss": 0.9881,
    "cvss": 7.6,
-   "sev": "critical"
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+     "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+     "source": "The Hacker News",
+     "date": "2026-12-23T15:43:25+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2025-46337",

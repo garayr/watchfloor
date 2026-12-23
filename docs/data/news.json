@@ -26,20 +26,28 @@
      "date": "2026-12-22T12:17:34+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
      "group": "Arrests, courts and policy"
-    },
-    {
-     "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-     "summary": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December…",
-     "source": "The Hacker News",
-     "date": "2026-12-22T07:33:08+00:00",
-     "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
-     "group": "Arrests, courts and policy"
     }
    ]
   },
   {
    "group": "Breaches and ransomware",
    "items": [
+    {
+     "title": "W3C resets all account passwords after hackers breach its systems",
+     "summary": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-23T18:33:14+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+     "summary": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-23T17:40:49+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+     "group": "Breaches and ransomware"
+    },
     {
      "title": "Game marketplace itch.io discloses data breach affecting early users",
      "summary": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
@@ -143,20 +151,39 @@
      "date": "2026-12-22T12:26:58+00:00",
      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-     "summary": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-22T09:01:11+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+     "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October…",
+     "source": "The Hacker News",
+     "date": "2026-12-23T19:36:16+00:00",
+     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+     "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the…",
+     "source": "The Hacker News",
+     "date": "2026-12-23T16:09:00+00:00",
+     "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+     "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an…",
+     "source": "The Hacker News",
+     "date": "2026-12-23T15:43:25+00:00",
+     "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2025-4123"
+     ]
+    },
     {
      "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
      "summary": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
@@ -237,47 +264,28 @@
      "date": "2026-12-22T13:47:29+00:00",
      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-     "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its…",
-     "source": "The Hacker News",
-     "date": "2026-12-22T12:00:00+00:00",
-     "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-     "summary": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-22T10:05:05+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-     "summary": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server…",
-     "source": "The Hacker News",
-     "date": "2026-12-22T08:51:20+00:00",
-     "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-     "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts…",
-     "source": "The Hacker News",
-     "date": "2026-12-22T02:39:40+00:00",
-     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-145459"
-     ]
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+     "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted…",
+     "source": "The Hacker News",
+     "date": "2026-12-23T16:50:51+00:00",
+     "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+     "group": "Malware and campaigns"
+    },
+    {
+     "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+     "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download…",
+     "source": "The Hacker News",
+     "date": "2026-12-23T15:29:06+00:00",
+     "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
      "summary": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared…",
@@ -308,6 +316,14 @@
    "group": "Other news",
    "items": [
     {
+     "title": "Australian agencies pause online services over holidays to thwart hackers",
+     "summary": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-23T20:19:22+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+     "group": "Other news"
+    },
+    {
      "title": "Why Helpdesk Verification Has to Work Both Ways",
      "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could…",
      "source": "The Hacker News",
@@ -337,22 +353,6 @@
      "source": "SecurityWeek",
      "date": "2026-12-22T13:33:46+00:00",
      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
-     "group": "Other news"
-    },
-    {
-     "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-     "summary": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled…",
-     "source": "The Hacker News",
-     "date": "2026-12-22T12:01:04+00:00",
-     "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-     "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-22T11:11:31+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
      "group": "Other news"
     }
    ]
