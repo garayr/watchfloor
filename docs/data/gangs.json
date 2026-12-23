@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T16:23:32+00:00",
+ "generated_at": "2026-12-23T07:53:12+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -384,8 +384,8 @@
    "description": "Brain Cipher emerged in July 2024. Both Windows and Linux variants are available. Brain Cipher using the leaked build of LockBit Black for their operations. The group suspected to have exploited CVE-2023-28252 (Microsoft Windows CLFS Driver Privilege Escalation Vulnerability). The Ransom demand ranges from $150,000 to $1,00,0000. Demand to be paid with Monero (XMR) cryptocurrency. In 2025, they have shifted their new Negotiation portal to new server with vanity TOR Domain starting with 'brain'.",
    "aliases": [],
    "first_seen": "2024-07-01",
-   "last_seen": "2026-12-15",
-   "victims_total": 160,
+   "last_seen": "2026-12-22",
+   "victims_total": 164,
    "cves": [],
    "tools": [],
    "techniques": [
@@ -400,7 +400,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 65
+      "count": 67
      },
      {
       "name": "CA",
@@ -415,26 +415,26 @@
       "count": 6
      },
      {
-      "name": "MX",
+      "name": "ES",
       "count": 6
      },
      {
-      "name": "ES",
-      "count": 5
+      "name": "FR",
+      "count": 6
      }
     ],
     "sectors": [
      {
       "name": "Professional Services",
-      "count": 43
+      "count": 44
      },
      {
       "name": "Healthcare",
-      "count": 23
+      "count": 24
      },
      {
       "name": "Technology",
-      "count": 20
+      "count": 21
      },
      {
       "name": "Manufacturing",
@@ -497,11 +497,11 @@
     },
     {
      "month": "2026-12",
-     "count": 45
+     "count": 49
     }
    ],
-   "history_size": 160,
-   "updated": "2026-12-16T07:29:33+00:00"
+   "history_size": 164,
+   "updated": "2026-12-23T07:53:12+00:00"
   },
   "emperador": {
    "name": "emperador",
@@ -2353,289 +2353,6 @@
    "history_size": 26,
    "updated": "2026-12-19T19:38:42+00:00"
   },
-  "Panzer": {
-   "name": "Panzer",
-   "description": null,
-   "aliases": [],
-   "first_seen": "2026-08-05",
-   "last_seen": "2026-11-22",
-   "victims_total": 52,
-   "cves": [
-    {
-     "id": "CVE-2026-20131",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2026-50751",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2023-21529",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2024-1708",
-     "cvss": null,
-     "label": null
-    }
-   ],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "DE",
-      "count": 6
-     },
-     {
-      "name": "FR",
-      "count": 4
-     },
-     {
-      "name": "ID",
-      "count": 4
-     },
-     {
-      "name": "IT",
-      "count": 4
-     },
-     {
-      "name": "ES",
-      "count": 3
-     },
-     {
-      "name": "BR",
-      "count": 2
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "count": 9
-     },
-     {
-      "name": "Manufacturing",
-      "count": 7
-     },
-     {
-      "name": "Technology",
-      "count": 7
-     },
-     {
-      "name": "Government & Defense",
-      "count": 6
-     },
-     {
-      "name": "Other",
-      "count": 6
-     },
-     {
-      "name": "Education",
-      "count": 4
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 0
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 17
-    },
-    {
-     "month": "2026-09",
-     "count": 18
-    },
-    {
-     "month": "2026-10",
-     "count": 11
-    },
-    {
-     "month": "2026-11",
-     "count": 6
-    }
-   ],
-   "history_size": 52,
-   "updated": "2026-11-23T02:57:12+00:00"
-  },
-  "direwolf": {
-   "name": "direwolf",
-   "description": "Dire Wolf is a sophisticated human-operated ransomware group first documented in May 2025, written in Golang using Curve25519/ChaCha20 encryption, targeting manufacturing and technology sectors across 13+ countries with ransoms up to $500,000, operated by a tight core team rather than a broad affiliate program.",
-   "aliases": [],
-   "first_seen": "2025-04-17",
-   "last_seen": "2026-11-22",
-   "victims_total": 143,
-   "cves": [
-    {
-     "id": "CVE-2026-48027",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2026-50751",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2023-21529",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2024-1708",
-     "cvss": null,
-     "label": null
-    },
-    {
-     "id": "CVE-2025-60710",
-     "cvss": null,
-     "label": null
-    }
-   ],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 35
-     },
-     {
-      "name": "MY",
-      "count": 11
-     },
-     {
-      "name": "BR",
-      "count": 9
-     },
-     {
-      "name": "TH",
-      "count": 9
-     },
-     {
-      "name": "GB",
-      "count": 8
-     },
-     {
-      "name": "SG",
-      "count": 5
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Technology",
-      "count": 24
-     },
-     {
-      "name": "Healthcare",
-      "count": 21
-     },
-     {
-      "name": "Professional Services",
-      "count": 20
-     },
-     {
-      "name": "Manufacturing",
-      "count": 19
-     },
-     {
-      "name": "Financial Services",
-      "count": 13
-     },
-     {
-      "name": "Transportation",
-      "count": 9
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 6
-    },
-    {
-     "month": "2026-01",
-     "count": 12
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 4
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 43
-    },
-    {
-     "month": "2026-09",
-     "count": 17
-    },
-    {
-     "month": "2026-10",
-     "count": 3
-    },
-    {
-     "month": "2026-11",
-     "count": 5
-    }
-   ],
-   "history_size": 143,
-   "updated": "2026-11-22T22:27:05+00:00"
-  },
   "SilentRansomGroup": {
    "name": "SilentRansomGroup",
    "description": "A former Conti team aka Chatty Spider and UNC3753",
@@ -4450,8 +4167,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-11-04",
-   "last_seen": "2026-12-16",
-   "victims_total": 27,
+   "last_seen": "2026-12-22",
+   "victims_total": 32,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -4460,7 +4177,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 12
+      "count": 16
      },
      {
       "name": "CA",
@@ -4497,15 +4214,15 @@
       "count": 4
      },
      {
+      "name": "Other",
+      "count": 3
+     },
+     {
       "name": "Professional Services",
       "count": 3
      },
      {
-      "name": "Other",
-      "count": 2
-     },
-     {
-      "name": "Transportation",
+      "name": "Education",
       "count": 2
      }
     ]
@@ -4557,11 +4274,11 @@
     },
     {
      "month": "2026-12",
-     "count": 7
+     "count": 12
     }
    ],
-   "history_size": 27,
-   "updated": "2026-12-16T07:29:33+00:00"
+   "history_size": 32,
+   "updated": "2026-12-23T07:53:12+00:00"
   },
   "medusalocker": {
    "name": "medusalocker",

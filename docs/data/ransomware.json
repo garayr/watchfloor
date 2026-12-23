@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T01:44:46+00:00",
+ "generated_at": "2026-12-23T07:53:12+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -10,7 +10,7 @@
   },
   {
    "name": "Redwire",
-   "count": 12
+   "count": 15
   },
   {
    "name": "safepay",
@@ -40,7 +40,7 @@
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 20
+   "count": 21
   },
   {
    "name": "Professional Services",
@@ -59,14 +59,14 @@
    "count": 7
   },
   {
-   "name": "Financial Services",
+   "name": "Transportation",
    "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 43,
+   "count": 42,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -101,6 +101,12 @@
    "lon": -3.7
   },
   {
+   "code": "IN",
+   "count": 3,
+   "lat": 19.1,
+   "lon": 72.9
+  },
+  {
    "code": "CH",
    "count": 2,
    "lat": 46.9,
@@ -111,12 +117,6 @@
    "count": 2,
    "lat": 4.7,
    "lon": -74.1
-  },
-  {
-   "code": "IN",
-   "count": 2,
-   "lat": 19.1,
-   "lon": 72.9
   },
   {
    "code": "AE",
@@ -222,6 +222,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Little Otter Health",
+   "group": "Redwire",
+   "date": "2026-12-22T21:37:56+00:00",
+   "attack_date": "2026-12-22",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/TGl0dGxlIE90dGVyIEhlYWx0aEBSZWR3aXJl"
+  },
+  {
+   "victim": "Wellthy",
+   "group": "Redwire",
+   "date": "2026-12-22T21:37:13+00:00",
+   "attack_date": "2026-12-22",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/V2VsbHRoeUBSZWR3aXJl"
+  },
+  {
+   "victim": "Aster DM Healthcare",
+   "group": "Redwire",
+   "date": "2026-12-22T21:36:29+00:00",
+   "attack_date": "2026-12-22",
+   "country": "IN",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QXN0ZXIgRE0gSGVhbHRoY2FyZUBSZWR3aXJl"
+  },
   {
    "victim": "Freedom Mortgage",
    "group": "Redwire",
@@ -1094,33 +1121,6 @@
    "country": "NL",
    "sector": "Transportation",
    "url": "https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM="
-  },
-  {
-   "victim": "MDCARE Vision Infonet",
-   "group": "Spirals",
-   "date": "2026-12-21T01:12:14+00:00",
-   "attack_date": "2026-12-21",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/TURDQVJFIFZpc2lvbiBJbmZvbmV0QFNwaXJhbHM="
-  },
-  {
-   "victim": "Company #424",
-   "group": "N0n",
-   "date": "2026-12-21T01:08:45+00:00",
-   "attack_date": "2026-12-21",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDI0QE4wbg=="
-  },
-  {
-   "victim": "Company #423",
-   "group": "N0n",
-   "date": "2026-12-21T01:08:09+00:00",
-   "attack_date": "2026-12-21",
-   "country": "US",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjNDIzQE4wbg=="
   }
  ]
 }
