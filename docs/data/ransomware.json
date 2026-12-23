@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-23T07:53:12+00:00",
+ "generated_at": "2026-12-23T15:24:29+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
  "by_group": [
   {
    "name": "2027 Dataleaks",
-   "count": 29
+   "count": 26
   },
   {
    "name": "Redwire",
@@ -14,18 +14,18 @@
   },
   {
    "name": "safepay",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Global Secret Group",
    "count": 6
   },
   {
-   "name": "spacebears",
-   "count": 6
+   "name": "Dark Project",
+   "count": 5
   },
   {
-   "name": "Dark Project",
+   "name": "spacebears",
    "count": 5
   },
   {
@@ -40,7 +40,7 @@
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 21
+   "count": 22
   },
   {
    "name": "Professional Services",
@@ -51,34 +51,34 @@
    "count": 12
   },
   {
-   "name": "Technology",
-   "count": 9
-  },
-  {
    "name": "Other",
-   "count": 7
+   "count": 8
   },
   {
-   "name": "Transportation",
+   "name": "Technology",
+   "count": 8
+  },
+  {
+   "name": "Financial Services",
    "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 42,
+   "count": 44,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "DE",
-   "count": 8,
+   "count": 9,
    "lat": 50.1,
    "lon": 8.7
   },
   {
    "code": "AU",
-   "count": 5,
+   "count": 6,
    "lat": -33.9,
    "lon": 151.2
   },
@@ -95,28 +95,28 @@
    "lon": -0.1
   },
   {
+   "code": "CH",
+   "count": 3,
+   "lat": 46.9,
+   "lon": 7.4
+  },
+  {
    "code": "ES",
    "count": 3,
    "lat": 40.4,
    "lon": -3.7
   },
   {
-   "code": "IN",
-   "count": 3,
-   "lat": 19.1,
-   "lon": 72.9
-  },
-  {
-   "code": "CH",
-   "count": 2,
-   "lat": 46.9,
-   "lon": 7.4
-  },
-  {
    "code": "CO",
    "count": 2,
    "lat": 4.7,
    "lon": -74.1
+  },
+  {
+   "code": "IN",
+   "count": 2,
+   "lat": 19.1,
+   "lon": 72.9
   },
   {
    "code": "AE",
@@ -141,12 +141,6 @@
    "count": 1,
    "lat": 39.9,
    "lon": 116.4
-  },
-  {
-   "code": "CR",
-   "count": 1,
-   "lat": 9.9,
-   "lon": -84.1
   },
   {
    "code": "EC",
@@ -191,12 +185,6 @@
    "lon": 101.7
   },
   {
-   "code": "NL",
-   "count": 1,
-   "lat": 52.4,
-   "lon": 4.9
-  },
-  {
    "code": "PH",
    "count": 1,
    "lat": 14.6,
@@ -222,6 +210,78 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Chesterfield Township Police Department",
+   "group": "rhysida",
+   "date": "2026-12-23T11:04:03+00:00",
+   "attack_date": "2026-12-23",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/Q2hlc3RlcmZpZWxkIFRvd25zaGlwIFBvbGljZSBEZXBhcnRtZW50QHJoeXNpZGE="
+  },
+  {
+   "victim": "DVA International GmbH",
+   "group": "aurora",
+   "date": "2026-12-23T10:52:53+00:00",
+   "attack_date": "2026-12-23",
+   "country": "DE",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/RFZBIEludGVybmF0aW9uYWwgR21iSEBhdXJvcmE="
+  },
+  {
+   "victim": "BI Management GmbH",
+   "group": "aurora",
+   "date": "2026-12-23T09:44:22+00:00",
+   "attack_date": "2026-12-23",
+   "country": "DE",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/QkkgTWFuYWdlbWVudCBHbWJIQGF1cm9yYQ=="
+  },
+  {
+   "victim": "Adecco Group AG",
+   "group": "Falcon",
+   "date": "2026-12-23T09:22:33+00:00",
+   "attack_date": "2026-12-23",
+   "country": "CH",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/QWRlY2NvIEdyb3VwIEFHQEZhbGNvbg=="
+  },
+  {
+   "victim": "Neurocrine Biosciences, Inc",
+   "group": "Falcon",
+   "date": "2026-12-23T09:21:56+00:00",
+   "attack_date": "2026-12-23",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/TmV1cm9jcmluZSBCaW9zY2llbmNlcywgSW5jQEZhbGNvbg=="
+  },
+  {
+   "victim": "Collins Law",
+   "group": "qilin",
+   "date": "2026-12-23T08:51:39+00:00",
+   "attack_date": "2026-12-23",
+   "country": "AU",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/Q29sbGlucyBMYXdAcWlsaW4="
+  },
+  {
+   "victim": "MDFlow Systems",
+   "group": "Spirals",
+   "date": "2026-12-23T04:54:01+00:00",
+   "attack_date": "2026-12-23",
+   "country": null,
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/TURGbG93IFN5c3RlbXNAU3BpcmFscw=="
+  },
+  {
+   "victim": "Bridgeway, Inc. Data Breach",
+   "group": "HYFLOCK",
+   "date": "2026-12-23T04:22:54+00:00",
+   "attack_date": "2026-12-23",
+   "country": "US",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/QnJpZGdld2F5LCBJbmMuIERhdGEgQnJlYWNoQEhZRkxPQ0s="
+  },
   {
    "victim": "Little Otter Health",
    "group": "Redwire",
@@ -1049,78 +1109,6 @@
    "country": "US",
    "sector": "Professional Services",
    "url": "https://www.ransomware.live/id/YXBkZ2xvYmFsLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "aspect-studios.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-21T15:50:57+00:00",
-   "attack_date": "2026-12-21",
-   "country": null,
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/YXNwZWN0LXN0dWRpb3MuY29tQDIwMjcgRGF0YWxlYWtz"
-  },
-  {
-   "victim": "avancecro.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-21T15:50:22+00:00",
-   "attack_date": "2026-12-21",
-   "country": "CR",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/YXZhbmNlY3JvLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "accace.com",
-   "group": "2027 Dataleaks",
-   "date": "2026-12-21T15:20:30+00:00",
-   "attack_date": "2026-12-21",
-   "country": "DE",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/YWNjYWNlLmNvbUAyMDI3IERhdGFsZWFrcw=="
-  },
-  {
-   "victim": "apple.com",
-   "group": "safepay",
-   "date": "2026-12-21T14:47:50+00:00",
-   "attack_date": "2026-12-21",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/YXBwbGUuY29tQHNhZmVwYXk="
-  },
-  {
-   "victim": "Punjab Milk Foods",
-   "group": "moneymessage",
-   "date": "2026-12-21T13:41:35+00:00",
-   "attack_date": "2026-12-21",
-   "country": "IN",
-   "sector": "Agriculture and Food Production",
-   "url": "https://www.ransomware.live/id/UHVuamFiIE1pbGsgRm9vZHNAbW9uZXltZXNzYWdl"
-  },
-  {
-   "victim": "m5 Marketing Communications",
-   "group": "moneymessage",
-   "date": "2026-12-21T13:41:00+00:00",
-   "attack_date": "2026-12-21",
-   "country": null,
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/bTUgTWFya2V0aW5nIENvbW11bmljYXRpb25zQG1vbmV5bWVzc2FnZQ=="
-  },
-  {
-   "victim": "Running Creek Casino",
-   "group": "rhysida",
-   "date": "2026-12-21T09:44:45+00:00",
-   "attack_date": "2026-12-21",
-   "country": null,
-   "sector": "Hospitality",
-   "url": "https://www.ransomware.live/id/UnVubmluZyBDcmVlayBDYXNpbm9Acmh5c2lkYQ=="
-  },
-  {
-   "victim": "Royal Boskalis B.V. (Origin: SDJ Design Engineering Limited)",
-   "group": "spacebears",
-   "date": "2026-12-21T08:45:37+00:00",
-   "attack_date": "2026-12-21",
-   "country": "NL",
-   "sector": "Transportation",
-   "url": "https://www.ransomware.live/id/Um95YWwgQm9za2FsaXMgQi5WLiAoT3JpZ2luOiBTREogRGVzaWduIEVuZ2luZWVyaW5nIExpbWl0ZWQpQHNwYWNlYmVhcnM="
   }
  ]
 }
