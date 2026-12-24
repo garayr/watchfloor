@@ -2,50 +2,44 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1432,
-  "c2_servers": 850,
+  "total_iocs": 1466,
+  "c2_servers": 945,
   "families": [
    {
-    "name": "Mirai",
+    "name": "Unknown Loader",
     "iocs": 67,
-    "c2": 16,
+    "c2": 1,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
+    "name": "Mirai",
+    "iocs": 62,
+    "c2": 21,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "Mozi",
-    "iocs": 54,
+    "iocs": 56,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "ClearFake",
-    "iocs": 46,
+    "iocs": 48,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Vidar",
-    "iocs": 43,
-    "c2": 43,
+    "iocs": 45,
+    "c2": 45,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
-    "name": "Unknown Loader",
-    "iocs": 35,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
-    "name": "VShell",
-    "iocs": 28,
-    "c2": 10,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
-   },
-   {
-    "name": "ValleyRAT",
-    "iocs": 28,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.valley_rat"
+    "name": "Unknown RAT",
+    "iocs": 29,
+    "c2": 13,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    },
    {
     "name": "AMOS",
@@ -54,54 +48,60 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
-    "name": "Unknown RAT",
-    "iocs": 24,
-    "c2": 7,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+    "name": "Cobalt Strike",
+    "iocs": 22,
+    "c2": 19,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "NetWire RC",
+    "iocs": 21,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.netwire"
    },
    {
     "name": "Unknown Stealer",
-    "iocs": 24,
-    "c2": 1,
+    "iocs": 21,
+    "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 1000,
+  "online": 985,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 995
-   },
-   {
-    "name": "PolinRider",
-    "count": 869
+    "count": 941
    },
    {
     "name": "github",
-    "count": 869
+    "count": 859
+   },
+   {
+    "name": "PolinRider",
+    "count": 857
    },
    {
     "name": "js",
-    "count": 864
+    "count": 836
    },
    {
     "name": "TxDataHiding",
-    "count": 588
+    "count": 717
    },
    {
     "name": "VSCode",
-    "count": 281
+    "count": 140
+   },
+   {
+    "name": "elf",
+    "count": 32
    },
    {
     "name": "py",
-    "count": 5
-   },
-   {
-    "name": "Mozi",
-    "count": 4
+    "count": 21
    }
   ]
  },
@@ -109,75 +109,75 @@
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 579671,
-   "targets": 256,
-   "sources": 8492
+   "records": 1269750,
+   "targets": 283,
+   "sources": 9746
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 289062,
-   "targets": 269,
-   "sources": 7683
-  },
-  {
-   "port": 23,
-   "service": "Telnet",
-   "records": 252985,
-   "targets": 272,
-   "sources": 4594
+   "records": 401522,
+   "targets": 284,
+   "sources": 8623
   },
   {
    "port": 22,
    "service": "SSH",
-   "records": 194116,
-   "targets": 281,
-   "sources": 6068
+   "records": 362416,
+   "targets": 297,
+   "sources": 9898
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 354887,
+   "targets": 289,
+   "sources": 8537
   },
   {
    "port": 2222,
    "service": null,
-   "records": 92053,
-   "targets": 262,
-   "sources": 3461
-  },
-  {
-   "port": 16767,
-   "service": null,
-   "records": 61685,
-   "targets": 12,
-   "sources": 2442
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 41962,
-   "targets": 268,
-   "sources": 4484
-  },
-  {
-   "port": 137,
-   "service": null,
-   "records": 38527,
-   "targets": 193,
-   "sources": 342
+   "records": 331394,
+   "targets": 282,
+   "sources": 8580
   },
   {
    "port": 7680,
    "service": null,
-   "records": 38438,
-   "targets": 29,
-   "sources": 1987
+   "records": 119296,
+   "targets": 40,
+   "sources": 2751
   },
   {
-   "port": 51413,
+   "port": 16767,
    "service": null,
-   "records": 33354,
-   "targets": 49,
-   "sources": 919
+   "records": 103279,
+   "targets": 51,
+   "sources": 3536
+  },
+  {
+   "port": 6881,
+   "service": null,
+   "records": 91373,
+   "targets": 246,
+   "sources": 3277
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 87895,
+   "targets": 285,
+   "sources": 5047
+  },
+  {
+   "port": 137,
+   "service": null,
+   "records": 73327,
+   "targets": 222,
+   "sources": 813
   }
  ],
- "ports_date": "2026-12-23",
+ "ports_date": "2026-12-24",
  "diary": [
   {
    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
@@ -497,10 +497,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-24T14:58:46+00:00",
-  "sans": "2026-12-24T14:58:46+00:00",
-  "otx": "2026-12-24T14:58:46+00:00",
-  "urlhaus": "2026-12-24T14:58:46+00:00"
+  "threatfox": "2026-12-24T20:29:32+00:00",
+  "sans": "2026-12-24T20:29:32+00:00",
+  "otx": "2026-12-24T20:29:32+00:00",
+  "urlhaus": "2026-12-24T20:29:32+00:00"
  },
- "generated_at": "2026-12-24T14:58:46+00:00"
+ "generated_at": "2026-12-24T20:29:32+00:00"
 }

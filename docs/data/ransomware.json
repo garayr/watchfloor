@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T14:58:46+00:00",
+ "generated_at": "2026-12-24T20:29:32+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -10,7 +10,7 @@
   },
   {
    "name": "Redwire",
-   "count": 15
+   "count": 13
   },
   {
    "name": "safepay",
@@ -29,26 +29,26 @@
    "count": 5
   },
   {
-   "name": "Global Secret Group",
+   "name": "Booba Project",
    "count": 4
   },
   {
-   "name": "Vexy Ransomware",
-   "count": 3
+   "name": "Global Secret Group",
+   "count": 4
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 20
+   "count": 19
   },
   {
    "name": "Healthcare",
-   "count": 16
+   "count": 18
   },
   {
    "name": "Manufacturing",
-   "count": 12
+   "count": 13
   },
   {
    "name": "Financial Services",
@@ -56,7 +56,7 @@
   },
   {
    "name": "Other",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Technology",
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 37,
+   "count": 38,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -95,6 +95,12 @@
    "lon": -0.1
   },
   {
+   "code": "NL",
+   "count": 3,
+   "lat": 52.4,
+   "lon": 4.9
+  },
+  {
    "code": "CO",
    "count": 2,
    "lat": 4.7,
@@ -111,24 +117,6 @@
    "count": 2,
    "lat": 19.1,
    "lon": 72.9
-  },
-  {
-   "code": "MY",
-   "count": 2,
-   "lat": 3.1,
-   "lon": 101.7
-  },
-  {
-   "code": "NL",
-   "count": 2,
-   "lat": 52.4,
-   "lon": 4.9
-  },
-  {
-   "code": "AE",
-   "count": 1,
-   "lat": 24.5,
-   "lon": 54.4
   },
   {
    "code": "AU",
@@ -179,6 +167,18 @@
    "lon": 127.0
   },
   {
+   "code": "LU",
+   "count": 1,
+   "lat": 49.6,
+   "lon": 6.1
+  },
+  {
+   "code": "MY",
+   "count": 1,
+   "lat": 3.1,
+   "lon": 101.7
+  },
+  {
    "code": "PH",
    "count": 1,
    "lat": 14.6,
@@ -195,15 +195,81 @@
    "count": 1,
    "lat": 10.5,
    "lon": -66.9
-  },
-  {
-   "code": "ZA",
-   "count": 1,
-   "lat": -26.2,
-   "lon": 28.0
   }
  ],
  "victims": [
+  {
+   "victim": "GKSS Limited",
+   "group": "interlock",
+   "date": "2026-12-24T15:10:29+00:00",
+   "attack_date": "2026-12-24",
+   "country": "GB",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw=="
+  },
+  {
+   "victim": "Event USA",
+   "group": "incransom",
+   "date": "2026-12-24T15:09:50+00:00",
+   "attack_date": "2026-12-24",
+   "country": "US",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/RXZlbnQgVVNBQGluY3JhbnNvbQ=="
+  },
+  {
+   "victim": "Access Health Louisiana",
+   "group": "Booba Project",
+   "date": "2026-12-24T14:52:09+00:00",
+   "attack_date": "2026-12-24",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA=="
+  },
+  {
+   "victim": "Eye Associates",
+   "group": "Booba Project",
+   "date": "2026-12-24T14:51:28+00:00",
+   "attack_date": "2026-12-24",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/RXllIEFzc29jaWF0ZXNAQm9vYmEgUHJvamVjdA=="
+  },
+  {
+   "victim": "Lelie zorggroep",
+   "group": "Booba Project",
+   "date": "2026-12-24T14:51:07+00:00",
+   "attack_date": "2026-12-24",
+   "country": "NL",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q="
+  },
+  {
+   "victim": "Liewen Dobaussen",
+   "group": "Booba Project",
+   "date": "2026-12-24T14:50:46+00:00",
+   "attack_date": "2026-12-24",
+   "country": "LU",
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/TGlld2VuIERvYmF1c3NlbkBCb29iYSBQcm9qZWN0"
+  },
+  {
+   "victim": "boad.org",
+   "group": "lockbit5",
+   "date": "2026-12-24T14:08:08+00:00",
+   "attack_date": "2026-12-24",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/Ym9hZC5vcmdAbG9ja2JpdDU="
+  },
+  {
+   "victim": "University Hospitals Health System",
+   "group": "rhysida",
+   "date": "2026-12-24T13:12:26+00:00",
+   "attack_date": "2026-12-24",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh"
+  },
   {
    "victim": "Community Resource Project",
    "group": "abyss",
@@ -383,15 +449,6 @@
    "country": null,
    "sector": "Manufacturing",
    "url": "https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw=="
-  },
-  {
-   "victim": "Detego Global",
-   "group": "metaencryptor",
-   "date": "2026-12-23T21:42:13+00:00",
-   "attack_date": "2026-12-22",
-   "country": "GB",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/RGV0ZWdvIEdsb2JhbEBtZXRhZW5jcnlwdG9y"
   },
   {
    "victim": "Audio-Digest Foundation",
@@ -952,15 +1009,6 @@
    "url": "https://www.ransomware.live/id/T3JhbGhvbWVAcGxheQ=="
   },
   {
-   "victim": "Kangra Coal",
-   "group": "Eclipse",
-   "date": "2026-12-22T16:52:21+00:00",
-   "attack_date": "2026-12-22",
-   "country": "ZA",
-   "sector": "Energy & Utilities",
-   "url": "https://www.ransomware.live/id/S2FuZ3JhIENvYWxARWNsaXBzZQ=="
-  },
-  {
    "victim": "Pollak Food & Medical Distributors",
    "group": "Aoqin",
    "date": "2026-12-22T16:50:52+00:00",
@@ -1049,60 +1097,6 @@
    "country": "GB",
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/QXRoZW5hIENhcmUgSG9tZXMgKFVLKSBMaW1pdGVkQHNwYWNlYmVhcnM="
-  },
-  {
-   "victim": "L & Co PLT",
-   "group": "incransom",
-   "date": "2026-12-22T03:13:36+00:00",
-   "attack_date": "2026-12-22",
-   "country": "MY",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/TCAmIENvIFBMVEBpbmNyYW5zb20="
-  },
-  {
-   "victim": "Medcare",
-   "group": "Redwire",
-   "date": "2026-12-22T03:01:19+00:00",
-   "attack_date": "2026-12-22",
-   "country": "AE",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/TWVkY2FyZUBSZWR3aXJl"
-  },
-  {
-   "victim": "Crowell & Moring",
-   "group": "Redwire",
-   "date": "2026-12-22T03:00:43+00:00",
-   "attack_date": "2026-12-22",
-   "country": "US",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Q3Jvd2VsbCAmIE1vcmluZ0BSZWR3aXJl"
-  },
-  {
-   "victim": "Company #9",
-   "group": "OBSOFT",
-   "date": "2026-12-22T02:54:54+00:00",
-   "attack_date": "2026-12-22",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjOUBPQlNPRlQ="
-  },
-  {
-   "victim": "TAKKION",
-   "group": "Vortex",
-   "date": "2026-12-21T22:36:19+00:00",
-   "attack_date": "2026-12-21",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/VEFLS0lPTkBWb3J0ZXg="
-  },
-  {
-   "victim": "Castle Biosciences, Inc.",
-   "group": "Vortex",
-   "date": "2026-12-21T22:35:46+00:00",
-   "attack_date": "2026-12-21",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/Q2FzdGxlIEJpb3NjaWVuY2VzLCBJbmMuQFZvcnRleA=="
   }
  ]
 }
