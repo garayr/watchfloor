@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T20:49:11+00:00",
+ "generated_at": "2026-12-24T01:02:38+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -1230,8 +1230,8 @@
    "description": "Interlock is a ransomware group first observed in September 2024 that targets critical infrastructure sectors including healthcare, government, education, and technology across North America and Europe using double-extortion, with 57+ claimed victims including a major US dialysis provider exposing over two million patient records.",
    "aliases": [],
    "first_seen": "2023-12-01",
-   "last_seen": "2026-12-03",
-   "victims_total": 159,
+   "last_seen": "2026-12-23",
+   "victims_total": 166,
    "cves": [
     {
      "id": "CVE-2026-20131",
@@ -1258,7 +1258,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 123
+      "count": 128
      },
      {
       "name": "CA",
@@ -1266,7 +1266,7 @@
      },
      {
       "name": "GB",
-      "count": 8
+      "count": 9
      },
      {
       "name": "AU",
@@ -1284,7 +1284,7 @@
     "sectors": [
      {
       "name": "Education",
-      "count": 40
+      "count": 43
      },
      {
       "name": "Manufacturing",
@@ -1292,7 +1292,7 @@
      },
      {
       "name": "Professional Services",
-      "count": 22
+      "count": 24
      },
      {
       "name": "Healthcare",
@@ -1355,11 +1355,11 @@
     },
     {
      "month": "2026-12",
-     "count": 3
+     "count": 10
     }
    ],
-   "history_size": 159,
-   "updated": "2026-12-04T15:56:56+00:00"
+   "history_size": 166,
+   "updated": "2026-12-24T01:02:38+00:00"
   },
   "aurora": {
    "name": "aurora",
@@ -8850,6 +8850,92 @@
    ],
    "history_size": 9,
    "updated": "2026-12-22T16:23:32+00:00"
+  },
+  "TakeOver": {
+   "name": "TakeOver",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-23",
+   "victims_total": 2,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "AE",
+      "count": 1
+     },
+     {
+      "name": "ES",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "count": 1
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 2
+    }
+   ],
+   "history_size": 2,
+   "updated": "2026-12-24T01:02:38+00:00"
   }
  }
 }
