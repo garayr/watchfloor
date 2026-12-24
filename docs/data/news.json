@@ -143,20 +143,42 @@
      "date": "2026-12-22T15:36:47+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-     "summary": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-22T12:26:58+00:00",
-     "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+     "summary": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a…",
+     "source": "The Hacker News",
+     "date": "2026-12-24T06:32:03+00:00",
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+     "summary": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner…",
+     "source": "SecurityWeek",
+     "date": "2026-12-24T06:29:15+00:00",
+     "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog…",
+     "source": "The Hacker News",
+     "date": "2026-12-24T05:48:28+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-156441",
+      "CVE-2026-125615",
+      "CVE-2026-156442",
+      "CVE-2026-144980"
+     ]
+    },
     {
      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
      "summary": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October…",
@@ -256,14 +278,6 @@
      "date": "2026-12-22T14:30:00+00:00",
      "url": "https://www.securityweek.com/game-over-continue/",
      "group": "Exploited right now"
-    },
-    {
-     "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-     "summary": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared…",
-     "source": "SecurityWeek",
-     "date": "2026-12-22T13:47:29+00:00",
-     "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-     "group": "Exploited right now"
     }
    ]
   },
@@ -345,14 +359,6 @@
      "source": "The Hacker News",
      "date": "2026-12-22T14:53:38+00:00",
      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-     "group": "Other news"
-    },
-    {
-     "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-     "summary": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State…",
-     "source": "SecurityWeek",
-     "date": "2026-12-22T13:33:46+00:00",
-     "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
      "group": "Other news"
     }
    ]

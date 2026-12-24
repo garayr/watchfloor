@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T01:02:38+00:00",
+ "generated_at": "2026-12-24T07:22:43+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -1484,8 +1484,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-07-06",
-   "last_seen": "2026-12-05",
-   "victims_total": 38,
+   "last_seen": "2026-12-23",
+   "victims_total": 45,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -1509,11 +1509,11 @@
       "count": 2
      },
      {
-      "name": "GB",
+      "name": "CN",
       "count": 2
      },
      {
-      "name": "IT",
+      "name": "GB",
       "count": 2
      }
     ],
@@ -1527,12 +1527,12 @@
       "count": 5
      },
      {
-      "name": "Other",
+      "name": "Manufacturing",
       "count": 4
      },
      {
-      "name": "Manufacturing",
-      "count": 3
+      "name": "Other",
+      "count": 4
      },
      {
       "name": "Education",
@@ -1591,11 +1591,11 @@
     },
     {
      "month": "2026-12",
-     "count": 3
+     "count": 10
     }
    ],
-   "history_size": 38,
-   "updated": "2026-12-05T21:22:40+00:00"
+   "history_size": 45,
+   "updated": "2026-12-24T07:22:43+00:00"
   },
   "Eclipse": {
    "name": "Eclipse",
@@ -2606,8 +2606,8 @@
    "description": "Everest ransom group collects and analyzes information about their victims. They specialize in customer privacy data, financial information, databases, credit card information, and more. The Everest ransom group leaks the victim's data to the darknet and they announced that any victim that will not contact them will suffer from a data leak and they will not delete hist files for future usage.",
    "aliases": [],
    "first_seen": "2021-09-09",
-   "last_seen": "2026-12-03",
-   "victims_total": 447,
+   "last_seen": "2026-12-24",
+   "victims_total": 467,
    "cves": [],
    "tools": [
     "ProcDump",
@@ -2620,45 +2620,48 @@
     "Splashtop"
    ],
    "techniques": [
+    "Command and Scripting Interpreter",
+    "Create or Modify System Process",
+    "Windows Service",
     "Obfuscated Files or Information",
     "Obfuscated Files or Information: Dynamic API Resolution",
+    "Process Injection",
+    "Indicator Removal",
     "Valid Accounts: Local Accounts",
     "Deobfuscate/Decode Files or Information",
+    "Indirect Command Execution",
     "Execution Guardrails",
     "Hide Artifacts",
+    "Hidden Window",
     "Debugger Evasion",
+    "OS Credential Dumping",
+    "Steal Web Session Cookie",
     "Remote System Discovery",
-    "Network Share Discovery",
-    "Software Discovery: Security Software Discovery",
-    "System Location Discovery: System Language Discovery",
-    "Remote Services: SMB/Windows Admin Shares",
-    "Application Layer Protocol: Web Protocols",
-    "Data Encrypted for Impact",
-    "Service Stop",
-    "Inhibit System Recovery",
-    "Modify Registry"
+    "System Information Discovery",
+    "File and Directory Discovery",
+    "Network Share Discovery"
    ],
    "links": [],
    "targets": {
     "countries": [
      {
       "name": "US",
-      "count": 118
+      "count": 121
      },
      {
       "name": "IT",
-      "count": 16
+      "count": 17
      },
      {
       "name": "DE",
       "count": 14
      },
      {
-      "name": "GB",
-      "count": 13
+      "name": "JP",
+      "count": 14
      },
      {
-      "name": "JP",
+      "name": "GB",
       "count": 13
      },
      {
@@ -2668,28 +2671,28 @@
     ],
     "sectors": [
      {
-      "name": "Technology",
-      "count": 73
+      "name": "Professional Services",
+      "count": 80
      },
      {
       "name": "Healthcare",
-      "count": 72
+      "count": 74
      },
      {
-      "name": "Professional Services",
-      "count": 71
+      "name": "Technology",
+      "count": 74
      },
      {
       "name": "Manufacturing",
-      "count": 63
+      "count": 64
      },
      {
       "name": "Financial Services",
-      "count": 39
+      "count": 44
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 24
+      "count": 25
      }
     ]
    },
@@ -2740,11 +2743,11 @@
     },
     {
      "month": "2026-12",
-     "count": 4
+     "count": 24
     }
    ],
-   "history_size": 447,
-   "updated": "2026-12-04T07:11:54+00:00"
+   "history_size": 467,
+   "updated": "2026-12-24T07:22:43+00:00"
   },
   "anubis": {
    "name": "anubis",
@@ -7499,8 +7502,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-12-12",
-   "last_seen": "2026-12-16",
-   "victims_total": 10,
+   "last_seen": "2026-12-23",
+   "victims_total": 15,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -7509,7 +7512,7 @@
     "countries": [
      {
       "name": "AE",
-      "count": 3
+      "count": 4
      },
      {
       "name": "JO",
@@ -7520,26 +7523,26 @@
       "count": 1
      },
      {
+      "name": "ES",
+      "count": 1
+     },
+     {
       "name": "ID",
       "count": 1
      },
      {
       "name": "KW",
       "count": 1
-     },
-     {
-      "name": "SA",
-      "count": 1
      }
     ],
     "sectors": [
      {
       "name": "Other",
-      "count": 3
+      "count": 4
      },
      {
       "name": "Financial Services",
-      "count": 2
+      "count": 3
      },
      {
       "name": "Healthcare",
@@ -7547,14 +7550,14 @@
      },
      {
       "name": "Manufacturing",
+      "count": 2
+     },
+     {
+      "name": "Hospitality",
       "count": 1
      },
      {
       "name": "Professional Services",
-      "count": 1
-     },
-     {
-      "name": "Retail & E-Commerce",
       "count": 1
      }
     ]
@@ -7606,11 +7609,11 @@
     },
     {
      "month": "2026-12",
-     "count": 10
+     "count": 15
     }
    ],
-   "history_size": 10,
-   "updated": "2026-12-16T18:14:42+00:00"
+   "history_size": 15,
+   "updated": "2026-12-24T07:22:43+00:00"
   },
   "Memory Hole": {
    "name": "Memory Hole",
