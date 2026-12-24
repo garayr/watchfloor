@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T07:22:43+00:00",
+ "generated_at": "2026-12-24T14:58:46+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -6218,8 +6218,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-06",
-   "victims_total": 8,
+   "last_seen": "2026-12-24",
+   "victims_total": 10,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -6228,14 +6228,23 @@
     "countries": [
      {
       "name": "KR",
-      "count": 5
+      "count": 6
      },
      {
       "name": "US",
+      "count": 2
+     },
+     {
+      "name": "AE",
       "count": 1
      }
     ],
-    "sectors": []
+    "sectors": [
+     {
+      "name": "Retail & E-Commerce",
+      "count": 1
+     }
+    ]
    },
    "monthly": [
     {
@@ -6280,15 +6289,15 @@
     },
     {
      "month": "2026-11",
-     "count": 7
+     "count": 6
     },
     {
      "month": "2026-12",
-     "count": 1
+     "count": 4
     }
    ],
-   "history_size": 8,
-   "updated": "2026-12-07T01:02:55+00:00"
+   "history_size": 10,
+   "updated": "2026-12-24T14:58:46+00:00"
   },
   "Spirals": {
    "name": "Spirals",
@@ -8939,6 +8948,124 @@
    ],
    "history_size": 2,
    "updated": "2026-12-24T01:02:38+00:00"
+  },
+  "abyss": {
+   "name": "abyss",
+   "description": "Abyss (also known as Abyss Locker) is a ransomware operation first identified in March 2023, derived from the Babuk source code, that targets Windows and Linux/VMware ESXi systems using double-extortion tactics across healthcare, manufacturing, finance, and technology sectors — predominantly in North America.",
+   "aliases": [],
+   "first_seen": "2023-03-21",
+   "last_seen": "2026-12-24",
+   "victims_total": 92,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "US",
+      "count": 43
+     },
+     {
+      "name": "GB",
+      "count": 4
+     },
+     {
+      "name": "CA",
+      "count": 3
+     },
+     {
+      "name": "CH",
+      "count": 2
+     },
+     {
+      "name": "DE",
+      "count": 2
+     },
+     {
+      "name": "HK",
+      "count": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "count": 22
+     },
+     {
+      "name": "Healthcare",
+      "count": 14
+     },
+     {
+      "name": "Technology",
+      "count": 14
+     },
+     {
+      "name": "Manufacturing",
+      "count": 12
+     },
+     {
+      "name": "Agriculture and Food Production",
+      "count": 8
+     },
+     {
+      "name": "Financial Services",
+      "count": 6
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 1
+    },
+    {
+     "month": "2026-02",
+     "count": 1
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 1
+    },
+    {
+     "month": "2026-06",
+     "count": 2
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 1
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 1
+    }
+   ],
+   "history_size": 92,
+   "updated": "2026-12-24T14:58:46+00:00"
   }
  }
 }

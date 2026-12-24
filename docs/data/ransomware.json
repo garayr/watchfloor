@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-24T07:22:43+00:00",
+ "generated_at": "2026-12-24T14:58:46+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
  "by_group": [
   {
-   "name": "Redwire",
-   "count": 15
+   "name": "everest",
+   "count": 16
   },
   {
-   "name": "everest",
-   "count": 14
+   "name": "Redwire",
+   "count": 15
   },
   {
    "name": "safepay",
@@ -21,16 +21,16 @@
    "count": 7
   },
   {
-   "name": "Global Secret Group",
-   "count": 6
-  },
-  {
    "name": "BrainCipher",
    "count": 5
   },
   {
    "name": "qilin",
    "count": 5
+  },
+  {
+   "name": "Global Secret Group",
+   "count": 4
   },
   {
    "name": "Vexy Ransomware",
@@ -44,19 +44,19 @@
   },
   {
    "name": "Healthcare",
-   "count": 15
+   "count": 16
   },
   {
    "name": "Manufacturing",
-   "count": 13
+   "count": 12
   },
   {
    "name": "Financial Services",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Other",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Technology",
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 40,
+   "count": 37,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -173,10 +173,10 @@
    "lon": 35.9
   },
   {
-   "code": "LK",
+   "code": "KR",
    "count": 1,
-   "lat": 6.9,
-   "lon": 79.9
+   "lat": 37.6,
+   "lon": 127.0
   },
   {
    "code": "PH",
@@ -204,6 +204,42 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Community Resource Project",
+   "group": "abyss",
+   "date": "2026-12-24T10:27:59+00:00",
+   "attack_date": "2026-12-24",
+   "country": null,
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q29tbXVuaXR5IFJlc291cmNlIFByb2plY3RAYWJ5c3M="
+  },
+  {
+   "victim": "Company #10",
+   "group": "OBSOFT",
+   "date": "2026-12-24T08:53:07+00:00",
+   "attack_date": "2026-12-24",
+   "country": "KR",
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMTBAT0JTT0ZU"
+  },
+  {
+   "victim": "Lancer Insurance",
+   "group": "everest",
+   "date": "2026-12-24T03:35:28+00:00",
+   "attack_date": "2026-12-24",
+   "country": null,
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/TGFuY2VyIEluc3VyYW5jZUBldmVyZXN0"
+  },
+  {
+   "victim": "Department of Environmental Protection",
+   "group": "everest",
+   "date": "2026-12-24T03:34:52+00:00",
+   "attack_date": "2026-12-24",
+   "country": null,
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/RGVwYXJ0bWVudCBvZiBFbnZpcm9ubWVudGFsIFByb3RlY3Rpb25AZXZlcmVzdA=="
+  },
   {
    "victim": "CNC Catastrophe & National Claims",
    "group": "everest",
@@ -1067,42 +1103,6 @@
    "country": "US",
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/Q2FzdGxlIEJpb3NjaWVuY2VzLCBJbmMuQFZvcnRleA=="
-  },
-  {
-   "victim": "Pioneer Drive Baptist Church",
-   "group": "Dark Project",
-   "date": "2026-12-21T22:21:33+00:00",
-   "attack_date": "2026-12-21",
-   "country": "US",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/UGlvbmVlciBEcml2ZSBCYXB0aXN0IENodXJjaEBEYXJrIFByb2plY3Q="
-  },
-  {
-   "victim": "Ravi Autos Sundar (Pvt) Ltd",
-   "group": "spacebears",
-   "date": "2026-12-21T21:59:16+00:00",
-   "attack_date": "2026-12-21",
-   "country": "LK",
-   "sector": "Transportation",
-   "url": "https://www.ransomware.live/id/UmF2aSBBdXRvcyBTdW5kYXIgKFB2dCkgTHRkQHNwYWNlYmVhcnM="
-  },
-  {
-   "victim": "PEACE, Inc.",
-   "group": "Global Secret Group",
-   "date": "2026-12-21T21:27:31+00:00",
-   "attack_date": "2026-12-21",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/UEVBQ0UsIEluYy5AR2xvYmFsIFNlY3JldCBHcm91cA=="
-  },
-  {
-   "victim": "Tennsco LLC",
-   "group": "Global Secret Group",
-   "date": "2026-12-21T21:26:22+00:00",
-   "attack_date": "2026-12-21",
-   "country": "US",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/VGVubnNjbyBMTENAR2xvYmFsIFNlY3JldCBHcm91cA=="
   }
  ]
 }

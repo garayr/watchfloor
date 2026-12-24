@@ -2,105 +2,105 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1701,
-  "c2_servers": 962,
+  "total_iocs": 1432,
+  "c2_servers": 850,
   "families": [
    {
-    "name": "ValleyRAT",
-    "iocs": 89,
-    "c2": 65,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.valley_rat"
-   },
-   {
     "name": "Mirai",
-    "iocs": 83,
-    "c2": 17,
+    "iocs": 67,
+    "c2": 16,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "Unknown Loader",
-    "iocs": 60,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
     "name": "Mozi",
-    "iocs": 44,
+    "iocs": 54,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
-    "name": "Vidar",
-    "iocs": 44,
-    "c2": 42,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "Unknown Stealer",
-    "iocs": 39,
-    "c2": 8,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 37,
+    "iocs": 46,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Unknown RAT",
-    "iocs": 32,
-    "c2": 9,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+    "name": "Vidar",
+    "iocs": 43,
+    "c2": 43,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
+    "name": "Unknown Loader",
+    "iocs": 35,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "VShell",
-    "iocs": 27,
-    "c2": 9,
+    "iocs": 28,
+    "c2": 10,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
+    "name": "ValleyRAT",
+    "iocs": 28,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.valley_rat"
+   },
+   {
     "name": "AMOS",
-    "iocs": 20,
-    "c2": 0,
+    "iocs": 24,
+    "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+   },
+   {
+    "name": "Unknown RAT",
+    "iocs": 24,
+    "c2": 7,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+   },
+   {
+    "name": "Unknown Stealer",
+    "iocs": 24,
+    "c2": 1,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 995,
+  "online": 1000,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 988
-   },
-   {
-    "name": "github",
-    "count": 970
+    "count": 995
    },
    {
     "name": "PolinRider",
-    "count": 958
+    "count": 869
+   },
+   {
+    "name": "github",
+    "count": 869
    },
    {
     "name": "js",
-    "count": 947
+    "count": 864
    },
    {
     "name": "TxDataHiding",
-    "count": 895
+    "count": 588
    },
    {
     "name": "VSCode",
-    "count": 63
+    "count": 281
    },
    {
     "name": "py",
-    "count": 11
+    "count": 5
    },
    {
-    "name": "SmartLoader",
+    "name": "Mozi",
     "count": 4
    }
   ]
@@ -212,6 +212,182 @@
  ],
  "pulses": [
   {
+   "name": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
+   "summary": "Two malicious releases of the PyPI package pyxcp were published in December 2026, compromising a Python implementation of the Universal Measurement and Calibration Protocol used in automotive and embedded systems. The…",
+   "date": "2026-12-24T12:08:40+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "UCX",
+    "MimoSplice"
+   ],
+   "countries": [],
+   "industries": [
+    "Automotive"
+   ],
+   "tags": [
+    "ucx loader",
+    "pypi poisoning",
+    "oidc abuse",
+    "mimosplice",
+    "supply chain attack",
+    "ci/cd abuse"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2d0b48932fb210cdecf8a4"
+  },
+  {
+   "name": "Operator mass-exploits WordPress file-upload plugins from a university firewall",
+   "summary": "An operator conducted a mass WordPress exploitation campaign from December 12-23, 2026, using a compromised Indonesian university firewall (OPNsense on FreeBSD). The attacker deployed an extensive toolkit containing…",
+   "date": "2026-12-24T12:01:45+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Alfa Team webshell"
+   ],
+   "countries": [
+    "Ukraine"
+   ],
+   "industries": [
+    "Healthcare",
+    "Technology",
+    "Education"
+   ],
+   "tags": [
+    "opnsense firewall",
+    "indonesian university",
+    "wordpress exploitation",
+    "university firewall compromise",
+    "webshell deployment",
+    "mass scanning"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2d09a946b7ae3a82a4d944"
+  },
+  {
+   "name": "Globalso breach drives 5,918-host iOS exploit campaign",
+   "summary": "Between December 2 and 11, 2026, attackers compromised the Chinese export site builder globalso, injecting hidden iOS exploit frames into 5,918 hosts. The breach affected 5,693 hosts on globalso's servers and poisoned a…",
+   "date": "2026-12-24T09:50:38+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Coruna",
+    "DarkSword"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "hosting infrastructure breach",
+    "coruna",
+    "ios exploitation",
+    "darksword",
+    "exploit kit campaign",
+    "cdn poisoning"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2ceaeecf19e296a18c283b"
+  },
+  {
+   "name": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "summary": "Since December 18, 2026, threat actor Storm-3429 exploited compromised credentials from Ivanti IT Service Management cloud environments to access Microsoft Entra ID tenants. The actor used an agentic offensive framework…",
+   "date": "2026-12-24T09:25:09+00:00",
+   "author": "AlienVault",
+   "adversary": "Storm-3429",
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "microsoft graph",
+    "azure compromise",
+    "agentic offensive framework",
+    "credential theft",
+    "ivanti itsm"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2ce4f5356dad5041c09200"
+  },
+  {
+   "name": "6 Malicious Chrome Extensions Pose as Rust Game Companions to Steal Steam Sessions",
+   "summary": "Socket's Threat Research Team discovered six malicious Chrome extensions targeting players of the popular Steam game Rust. These extensions masquerade as companion tools for the game but actually steal Steam session…",
+   "date": "2026-12-24T03:13:18+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Technology"
+   ],
+   "tags": [
+    "credential harvesting",
+    "rust game",
+    "browser extension",
+    "cookie stealing"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2c8dce26d670e714341255"
+  },
+  {
+   "name": "AI Offensive Frameworks Target SE Asia Payments",
+   "summary": "Analysis identified 72 servers hosting AI-driven offensive framework files with exposed directory listings on the internet. Twenty-seven distinct framework labels were found, with Hermes Agent appearing most frequently…",
+   "date": "2026-12-23T22:44:28+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "pentest-ai",
+    "Hermes Agent",
+    "PentAGI",
+    "Cairn",
+    "PentestGPT",
+    "Strix"
+   ],
+   "countries": [
+    "Brazil",
+    "British Indian Ocean Territory",
+    "Cambodia",
+    "France",
+    "Georgia",
+    "India"
+   ],
+   "industries": [
+    "Finance",
+    "Technology"
+   ],
+   "tags": [
+    "hermes agent",
+    "ai offensive frameworks",
+    "artex",
+    "reconnaissance"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2c4eccee8b799231bde797"
+  },
+  {
+   "name": "One iPhone Exploit Service, Many Customers: Active Victims by Channel (AH-GL-2026-008)",
+   "summary": "An iPhone exploit kit delivery service has been identified operating across 1,167 websites. The service allows customers to embed a single line of code on websites that checks if visitors use vulnerable iPhone iOS…",
+   "date": "2026-12-23T18:31:57+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [
+    "United States of America",
+    "Brazil",
+    "British Indian Ocean Territory",
+    "China",
+    "Denmark",
+    "France"
+   ],
+   "industries": [
+    "Government",
+    "Healthcare",
+    "Manufacturing",
+    "Media",
+    "Energy",
+    "Technology"
+   ],
+   "tags": [
+    "exploit kit",
+    "channel-based tracking",
+    "website compromise",
+    "iphone exploit",
+    "ios 18 vulnerability"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2c139d5913b8900abf60d9"
+  },
+  {
    "name": "Anatomy of a Linux Kill-Chain: Phantom Droppers, Rootkits, and the Criticality of Ecosystem-Wide Incident Response",
    "summary": "Following the remediation of a noisy XMRig cryptomining operation, threat actors pivoted to launch a sophisticated second-wave attack through a trusted third-party ecosystem. The attackers deployed a multi-stage…",
    "date": "2026-12-23T14:09:50+00:00",
@@ -318,199 +494,13 @@
     "vector-database"
    ],
    "url": "https://otx.alienvault.com/pulse/6b2b9557c1ddcdc6ad7b8619"
-  },
-  {
-   "name": "Hunting Coruna and DarkSword iOS exploit pages by what they leave in the browser",
-   "summary": "Coruna and DarkSword are iOS exploit kits publicly disclosed in March 2026, with code subsequently leaked and deployed by multiple groups. Recent campaigns detected between October and November targeted crypto wallets…",
-   "date": "2026-12-23T09:05:06+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Coruna",
-    "DarkSword"
-   ],
-   "countries": [
-    "United States of America",
-    "Colombia"
-   ],
-   "industries": [
-    "Government",
-    "Finance"
-   ],
-   "tags": [
-    "compromised websites",
-    "crypto wallet theft",
-    "social media hijacking",
-    "javascript injection",
-    "coruna",
-    "ios exploit kit"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2b8ec2533948049fc81768"
-  },
-  {
-   "name": "QuickFetch supply chain attacks hit DigiCert and Barnes & Noble",
-   "summary": "A cybercrime group named QuickFetch conducted supply chain attacks against major organizations including DigiCert and Barnes & Noble in December 2026 by compromising vendor scripts. The threat actors deployed card…",
-   "date": "2026-12-23T05:34:37+00:00",
-   "author": "AlienVault",
-   "adversary": "QuickFetch",
-   "malware": [
-    "QuickFetch",
-    "CcrtcClient",
-    "ChatSDK"
-   ],
-   "countries": [
-    "United States of America",
-    "Canada",
-    "Colombia",
-    "Mexico"
-   ],
-   "industries": [
-    "Retail",
-    "Technology",
-    "Hospitality",
-    "Healthcare",
-    "Finance",
-    "Media"
-   ],
-   "tags": [
-    "credential theft",
-    "cloud storage compromise",
-    "payment data",
-    "retail targeting",
-    "supply chain attack",
-    "ccrtcclient"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2b5d6dfc002baec95bfb7b"
-  },
-  {
-   "name": "MOTT.ADB Botnet: Inside a Multi-Architecture Android Botnet Leveraging Exposed ADB Services for Mass Device Compromise and DDoS Operations",
-   "summary": "A sophisticated Android botnet operation tracked as MOTT.ADB has been identified targeting Android mobile devices and TV boxes through exposed ADB debugging services. The operation uses masscan to discover vulnerable…",
-   "date": "2026-12-22T16:09:03+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "adbloader",
-    "minibot"
-   ],
-   "countries": [
-    "United States of America",
-    "Germany",
-    "Japan"
-   ],
-   "industries": [],
-   "tags": [
-    "minibot",
-    "multi-architecture payloads",
-    "ddos attacks",
-    "adbloader",
-    "exposed debugging services",
-    "android botnet"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2aa09faa04aa0a8acbf28c"
-  },
-  {
-   "name": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ \"top rated\" malicious skills to deliver a Windows infostealer",
-   "summary": "A sophisticated supply-chain attack compromised the skills.sh directory by flooding it with over 10,000 malicious coding agent skills. The operators published approximately 3,778 skills from free surge.sh sites and…",
-   "date": "2026-12-22T15:49:24+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "dxgibudget.exe",
-    "icmhost.exe"
-   ],
-   "countries": [],
-   "industries": [
-    "Technology"
-   ],
-   "tags": [
-    "etherhiding",
-    "infostealer",
-    "supply-chain attack",
-    "browser credential theft",
-    "leaderboardcoup",
-    "icmhost.exe"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2a9c04a822b2707f3d0d5b"
-  },
-  {
-   "name": "Autonomous AI Agents Targeted 130+ US and European Aerospace & Defense Suppliers",
-   "summary": "Four exposed attacker workspaces reveal an AI-augmented operation against defense, aerospace, and national research targets across the US and Europe. AI agents automated reconnaissance, target ranking, exploit…",
-   "date": "2026-12-22T12:01:17+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [
-    "United States of America",
-    "Belgium",
-    "United Kingdom of Great Britain and Northern Ireland"
-   ],
-   "industries": [
-    "Aerospace",
-    "Defense",
-    "Government"
-   ],
-   "tags": [
-    "autonomous agents",
-    "hermes pipeline",
-    "cve-2026-12795",
-    "cve-2024-3400",
-    "ai-driven exploitation",
-    "cve-2026-59822"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2a668d0787e94c636adb35"
-  },
-  {
-   "name": "Attacks Using AI Agents to Exploit a.NET Framework Vulnerability (CVE-2026-142748)",
-   "summary": "Exploitation of a remote code execution vulnerability in.NET Framework has been observed targeting organizations in Japan shortly after disclosure. Attackers are employing agentic offensive frameworks that leverage AI…",
-   "date": "2026-12-22T03:24:10+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Mimikatz",
-    "Rubeus"
-   ],
-   "countries": [
-    "Japan"
-   ],
-   "industries": [],
-   "tags": [
-    "iis servers",
-    "japan targets",
-    "lateral movement",
-    "ai agents",
-    "strix",
-    "agentic offensive frameworks"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b29ed5ac08a23906b95ab98"
-  },
-  {
-   "name": "Hunting for Agentic Offensive Frameworks",
-   "summary": "An investigation into ARTEX and other AI-driven autonomous penetration testing frameworks reveals growing adoption in real-world attacks. Analysis of 5.8 million canary records between October 2025 and December 2026…",
-   "date": "2026-12-21T22:41:44+00:00",
-   "author": "AlienVault",
-   "adversary": "Storm-0940",
-   "malware": [],
-   "countries": [],
-   "industries": [
-    "Finance",
-    "Technology"
-   ],
-   "tags": [
-    "cve-2025-22905",
-    "cve-2026-136536",
-    "ai-driven attacks",
-    "machine-speed exploitation",
-    "cve-2026-138294",
-    "cve-2026-37004"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b29ab2878fa01b113f5cc67"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-24T07:22:43+00:00",
-  "sans": "2026-12-24T07:22:43+00:00",
-  "otx": "2026-12-24T07:22:43+00:00",
-  "urlhaus": "2026-12-24T07:22:43+00:00"
+  "threatfox": "2026-12-24T14:58:46+00:00",
+  "sans": "2026-12-24T14:58:46+00:00",
+  "otx": "2026-12-24T14:58:46+00:00",
+  "urlhaus": "2026-12-24T14:58:46+00:00"
  },
- "generated_at": "2026-12-24T07:22:43+00:00"
+ "generated_at": "2026-12-24T14:58:46+00:00"
 }
