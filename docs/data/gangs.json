@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T14:32:09+00:00",
+ "generated_at": "2026-12-25T20:07:08+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -7,8 +7,8 @@
    "description": "The Gentlemen is a RaaS group that emerged in July–August 2025, rapidly claiming over 320 victims across 17+ countries by offering affiliates a 90% revenue share, deploying a Go-based locker against Windows, Linux, NAS, and BSD systems; a compromised C2 server in 2026 revealed more than 1,570 linked victims.",
    "aliases": [],
    "first_seen": "2025-02-19",
-   "last_seen": "2026-12-11",
-   "victims_total": 1254,
+   "last_seen": "2026-12-25",
+   "victims_total": 1345,
    "cves": [
     {
      "id": "CVE-2025-32433",
@@ -130,19 +130,19 @@
     "countries": [
      {
       "name": "US",
-      "count": 285
+      "count": 320
      },
      {
       "name": "DE",
-      "count": 59
+      "count": 66
      },
      {
       "name": "BR",
-      "count": 51
+      "count": 54
      },
      {
       "name": "TH",
-      "count": 48
+      "count": 49
      },
      {
       "name": "FR",
@@ -150,33 +150,33 @@
      },
      {
       "name": "IT",
-      "count": 46
+      "count": 47
      }
     ],
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 236
+      "count": 251
      },
      {
       "name": "Technology",
-      "count": 163
+      "count": 173
      },
      {
       "name": "Professional Services",
-      "count": 145
+      "count": 155
      },
      {
       "name": "Healthcare",
-      "count": 130
+      "count": 142
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 91
+      "count": 100
      },
      {
       "name": "Other",
-      "count": 74
+      "count": 76
      }
     ]
    },
@@ -227,11 +227,11 @@
     },
     {
      "month": "2026-12",
-     "count": 88
+     "count": 179
     }
    ],
-   "history_size": 1254,
-   "updated": "2026-12-12T08:31:43+00:00"
+   "history_size": 1345,
+   "updated": "2026-12-25T20:07:08+00:00"
   },
   "safepay": {
    "name": "safepay",
@@ -652,8 +652,8 @@
    "description": "Rhysida is a ransomware-as-a-service (RAAS) group that emerged in May 2023. The group utilizes a namesake ransomware through phishing attacks and Cobalt Strike to breach the targets' networks and deploy their payloads. The group threatens to publicly distribute exfiltrated data if the ransom is not paid, and it's worth mentioning that Rhysida is still in the early stages of development. The ransomware leaves PDF notes in the affected folders, instructing victims to contact the group through its portal, and payment is made via Bitcoin. After encryption, the ransomware appends the extension '.ryshida' to encrypted files. Source: https://github.com/crocodyli/ThreatActors-TTPs",
    "aliases": [],
    "first_seen": "2023-06-05",
-   "last_seen": "2026-12-16",
-   "victims_total": 361,
+   "last_seen": "2026-12-25",
+   "victims_total": 379,
    "cves": [
     {
      "id": "CVE-2026-90436",
@@ -723,11 +723,11 @@
     "countries": [
      {
       "name": "US",
-      "count": 147
+      "count": 153
      },
      {
       "name": "CA",
-      "count": 20
+      "count": 21
      },
      {
       "name": "DE",
@@ -738,38 +738,38 @@
       "count": 12
      },
      {
-      "name": "IT",
+      "name": "BR",
       "count": 9
      },
      {
-      "name": "AU",
-      "count": 8
+      "name": "IT",
+      "count": 9
      }
     ],
     "sectors": [
      {
       "name": "Professional Services",
-      "count": 63
+      "count": 65
      },
      {
       "name": "Education",
-      "count": 61
+      "count": 62
      },
      {
       "name": "Healthcare",
-      "count": 55
+      "count": 58
      },
      {
       "name": "Manufacturing",
-      "count": 39
+      "count": 42
      },
      {
       "name": "Government & Defense",
-      "count": 36
+      "count": 39
      },
      {
       "name": "Technology",
-      "count": 27
+      "count": 28
      }
     ]
    },
@@ -820,11 +820,11 @@
     },
     {
      "month": "2026-12",
-     "count": 16
+     "count": 34
     }
    ],
-   "history_size": 361,
-   "updated": "2026-12-17T00:08:36+00:00"
+   "history_size": 379,
+   "updated": "2026-12-25T20:07:08+00:00"
   },
   "Doommageddon": {
    "name": "Doommageddon",

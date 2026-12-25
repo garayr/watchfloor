@@ -74,28 +74,28 @@
      "date": "2026-12-23T13:54:39+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-     "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the…",
-     "source": "The Hacker News",
-     "date": "2026-12-23T12:09:21+00:00",
-     "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-     "summary": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-23T11:49:58+00:00",
-     "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been…",
+     "source": "The Hacker News",
+     "date": "2026-12-25T17:19:21+00:00",
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+     "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL…",
+     "source": "The Hacker News",
+     "date": "2026-12-25T15:53:47+00:00",
+     "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+     "group": "Exploited right now"
+    },
     {
      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this…",
@@ -247,20 +247,28 @@
      "date": "2026-12-23T12:56:04+00:00",
      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-     "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user…",
-     "source": "The Hacker News",
-     "date": "2026-12-23T12:16:48+00:00",
-     "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-     "group": "Exploited right now"
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+     "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites…",
+     "source": "The Hacker News",
+     "date": "2026-12-25T18:28:52+00:00",
+     "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+     "group": "Malware and campaigns"
+    },
+    {
+     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+     "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-25T15:21:32+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November…",
@@ -344,14 +352,6 @@
      "source": "BleepingComputer",
      "date": "2026-12-23T20:19:22+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-     "group": "Other news"
-    },
-    {
-     "title": "Why Helpdesk Verification Has to Work Both Ways",
-     "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could…",
-     "source": "The Hacker News",
-     "date": "2026-12-23T11:43:04+00:00",
-     "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
      "group": "Other news"
     }
    ]
