@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T00:35:07+00:00",
+ "generated_at": "2026-12-25T06:58:01+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -14,7 +14,7 @@
   },
   {
    "name": "safepay",
-   "count": 8
+   "count": 7
   },
   {
    "name": "qilin",
@@ -29,11 +29,11 @@
    "count": 5
   },
   {
-   "name": "Booba Project",
-   "count": 4
+   "name": "Vexy Ransomware",
+   "count": 5
   },
   {
-   "name": "Global Secret Group",
+   "name": "Booba Project",
    "count": 4
   }
  ],
@@ -48,7 +48,7 @@
   },
   {
    "name": "Manufacturing",
-   "count": 14
+   "count": 13
   },
   {
    "name": "Financial Services",
@@ -56,7 +56,7 @@
   },
   {
    "name": "Other",
-   "count": 8
+   "count": 6
   },
   {
    "name": "Technology",
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 39,
+   "count": 38,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -113,6 +113,12 @@
    "lon": -0.1
   },
   {
+   "code": "ID",
+   "count": 2,
+   "lat": -6.2,
+   "lon": 106.8
+  },
+  {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
@@ -143,18 +149,6 @@
    "lon": 23.7
   },
   {
-   "code": "ID",
-   "count": 1,
-   "lat": -6.2,
-   "lon": 106.8
-  },
-  {
-   "code": "IT",
-   "count": 1,
-   "lat": 41.9,
-   "lon": 12.5
-  },
-  {
    "code": "JO",
    "count": 1,
    "lat": 31.9,
@@ -179,6 +173,12 @@
    "lon": 101.7
   },
   {
+   "code": "NO",
+   "count": 1,
+   "lat": 59.9,
+   "lon": 10.8
+  },
+  {
    "code": "SG",
    "count": 1,
    "lat": 1.35,
@@ -186,6 +186,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "UniNet",
+   "group": "Vexy Ransomware",
+   "date": "2026-12-24T23:29:25+00:00",
+   "attack_date": "2026-12-24",
+   "country": "ID",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ=="
+  },
+  {
+   "victim": "AAR CORP",
+   "group": "Falcon",
+   "date": "2026-12-24T23:22:42+00:00",
+   "attack_date": "2026-12-24",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u"
+  },
+  {
+   "victim": "Erotikk1.no",
+   "group": "Whitearmor",
+   "date": "2026-12-24T21:04:01+00:00",
+   "attack_date": "2026-12-24",
+   "country": "NO",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg=="
+  },
   {
    "victim": "Canadian Fruit & Produce",
    "group": "qilin",
@@ -997,15 +1024,6 @@
    "url": "https://www.ransomware.live/id/cmJhLmVzQEJyYWluQ2lwaGVy"
   },
   {
-   "victim": "alfagroup.it",
-   "group": "safepay",
-   "date": "2026-12-22T20:09:19+00:00",
-   "attack_date": "2026-12-22",
-   "country": "IT",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/YWxmYWdyb3VwLml0QHNhZmVwYXk="
-  },
-  {
    "victim": "comarcadelaranda.com",
    "group": "safepay",
    "date": "2026-12-22T20:08:47+00:00",
@@ -1067,24 +1085,6 @@
    "country": "SG",
    "sector": "Energy & Utilities",
    "url": "https://www.ransomware.live/id/YnAtc2lub3BlYy5jb20uc2dAc2FmZXBheQ=="
-  },
-  {
-   "victim": "Blauer",
-   "group": "Global Secret Group",
-   "date": "2026-12-22T18:54:24+00:00",
-   "attack_date": "2026-12-22",
-   "country": "US",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/QmxhdWVyQEdsb2JhbCBTZWNyZXQgR3JvdXA="
-  },
-  {
-   "victim": "The Northwest Group, LLC",
-   "group": "Global Secret Group",
-   "date": "2026-12-22T18:53:16+00:00",
-   "attack_date": "2026-12-22",
-   "country": "US",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/VGhlIE5vcnRod2VzdCBHcm91cCwgTExDQEdsb2JhbCBTZWNyZXQgR3JvdXA="
   }
  ]
 }

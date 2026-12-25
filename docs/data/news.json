@@ -4,6 +4,14 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+     "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four…",
+     "source": "The Hacker News",
+     "date": "2026-12-25T06:09:38+00:00",
+     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "Singapore healthcare data breach impacts 1.1 million people",
      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
      "source": "BleepingComputer",
@@ -89,14 +97,6 @@
      "source": "The Hacker News",
      "date": "2026-12-23T10:00:46+00:00",
      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Voya Financial Discloses Data Breach Impacting Thousands",
-     "summary": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on…",
-     "source": "SecurityWeek",
-     "date": "2026-12-23T09:15:10+00:00",
-     "url": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/",
      "group": "Breaches and ransomware"
     }
    ]
@@ -266,23 +266,20 @@
      "alerts": [
       "CVE-2026-138442"
      ]
-    },
-    {
-     "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-     "summary": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on…",
-     "source": "SecurityWeek",
-     "date": "2026-12-23T09:22:29+00:00",
-     "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-138442"
-     ]
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+     "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in…",
+     "source": "The Hacker News",
+     "date": "2026-12-25T05:46:28+00:00",
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in…",
