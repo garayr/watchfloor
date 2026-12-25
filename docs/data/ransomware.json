@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:58:01+00:00",
+ "generated_at": "2026-12-25T14:32:09+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -11,10 +11,6 @@
   {
    "name": "everest",
    "count": 16
-  },
-  {
-   "name": "safepay",
-   "count": 7
   },
   {
    "name": "qilin",
@@ -35,12 +31,16 @@
   {
    "name": "Booba Project",
    "count": 4
+  },
+  {
+   "name": "Falcon",
+   "count": 4
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
-   "count": 19
+   "count": 18
   },
   {
    "name": "Healthcare",
@@ -55,24 +55,24 @@
    "count": 11
   },
   {
-   "name": "Other",
-   "count": 6
+   "name": "Technology",
+   "count": 7
   },
   {
-   "name": "Technology",
-   "count": 6
+   "name": "Other",
+   "count": 5
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 38,
+   "count": 40,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "CA",
-   "count": 6,
+   "count": 5,
    "lat": 43.7,
    "lon": -79.4
   },
@@ -81,12 +81,6 @@
    "count": 5,
    "lat": 50.1,
    "lon": 8.7
-  },
-  {
-   "code": "ES",
-   "count": 4,
-   "lat": 40.4,
-   "lon": -3.7
   },
   {
    "code": "NL",
@@ -101,10 +95,22 @@
    "lon": 2.35
   },
   {
+   "code": "AU",
+   "count": 2,
+   "lat": -33.9,
+   "lon": 151.2
+  },
+  {
    "code": "CN",
    "count": 2,
    "lat": 39.9,
    "lon": 116.4
+  },
+  {
+   "code": "ES",
+   "count": 2,
+   "lat": 40.4,
+   "lon": -3.7
   },
   {
    "code": "GB",
@@ -125,28 +131,16 @@
    "lon": 72.9
   },
   {
-   "code": "AU",
-   "count": 1,
-   "lat": -33.9,
-   "lon": 151.2
-  },
-  {
    "code": "CH",
    "count": 1,
    "lat": 46.9,
    "lon": 7.4
   },
   {
-   "code": "CO",
+   "code": "IL",
    "count": 1,
-   "lat": 4.7,
-   "lon": -74.1
-  },
-  {
-   "code": "GR",
-   "count": 1,
-   "lat": 38.0,
-   "lon": 23.7
+   "lat": 32.1,
+   "lon": 34.8
   },
   {
    "code": "JO",
@@ -186,6 +180,60 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Comcast",
+   "group": "TheCabal",
+   "date": "2026-12-25T08:29:21+00:00",
+   "attack_date": "2026-12-25",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA=="
+  },
+  {
+   "victim": "L** T**** L**************",
+   "group": "Doommageddon",
+   "date": "2026-12-25T08:21:55+00:00",
+   "attack_date": "2026-12-25",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/TCoqIFQqKioqIEwqKioqKioqKioqKioqKkBEb29tbWFnZWRkb24="
+  },
+  {
+   "victim": "DOMAR Construction & Development Ltd and Inbar Hotel, Yehud and Arad",
+   "group": "rhysida",
+   "date": "2026-12-25T08:13:43+00:00",
+   "attack_date": "2026-12-25",
+   "country": "IL",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/RE9NQVIgQ29uc3RydWN0aW9uICYgRGV2ZWxvcG1lbnQgTHRkIGFuZCBJbmJhciBIb3RlbCwgWWVodWQgYW5kIEFyYWRAcmh5c2lkYQ=="
+  },
+  {
+   "victim": "Mantina Quarries and Mantina Concrete",
+   "group": "incransom",
+   "date": "2026-12-25T08:10:05+00:00",
+   "attack_date": "2026-12-25",
+   "country": "AU",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/TWFudGluYSBRdWFycmllcyBhbmQgTWFudGluYSBDb25jcmV0ZUBpbmNyYW5zb20="
+  },
+  {
+   "victim": "Instacart",
+   "group": "emperador",
+   "date": "2026-12-25T07:22:10+00:00",
+   "attack_date": "2026-12-25",
+   "country": "US",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/SW5zdGFjYXJ0QGVtcGVyYWRvcg=="
+  },
+  {
+   "victim": "CSX Group",
+   "group": "Whitearmor",
+   "date": "2026-12-25T04:29:26+00:00",
+   "attack_date": "2026-12-25",
+   "country": "US",
+   "sector": "Transportation",
+   "url": "https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I="
+  },
   {
    "victim": "UniNet",
    "group": "Vexy Ransomware",
@@ -1022,60 +1070,6 @@
    "country": "ES",
    "sector": "Professional Services",
    "url": "https://www.ransomware.live/id/cmJhLmVzQEJyYWluQ2lwaGVy"
-  },
-  {
-   "victim": "comarcadelaranda.com",
-   "group": "safepay",
-   "date": "2026-12-22T20:08:47+00:00",
-   "attack_date": "2026-12-22",
-   "country": "ES",
-   "sector": "Agriculture and Food Production",
-   "url": "https://www.ransomware.live/id/Y29tYXJjYWRlbGFyYW5kYS5jb21Ac2FmZXBheQ=="
-  },
-  {
-   "victim": "grobotics.eu",
-   "group": "safepay",
-   "date": "2026-12-22T20:08:14+00:00",
-   "attack_date": "2026-12-22",
-   "country": "GR",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/Z3JvYm90aWNzLmV1QHNhZmVwYXk="
-  },
-  {
-   "victim": "habitat.org",
-   "group": "safepay",
-   "date": "2026-12-22T20:07:41+00:00",
-   "attack_date": "2026-12-22",
-   "country": "US",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/aGFiaXRhdC5vcmdAc2FmZXBheQ=="
-  },
-  {
-   "victim": "mfrc.org",
-   "group": "safepay",
-   "date": "2026-12-22T20:07:08+00:00",
-   "attack_date": "2026-12-22",
-   "country": "CA",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/bWZyYy5vcmdAc2FmZXBheQ=="
-  },
-  {
-   "victim": "distrihb.com.co",
-   "group": "safepay",
-   "date": "2026-12-22T20:06:36+00:00",
-   "attack_date": "2026-12-22",
-   "country": "CO",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/ZGlzdHJpaGIuY29tLmNvQHNhZmVwYXk="
-  },
-  {
-   "victim": "tsbtrans.com",
-   "group": "safepay",
-   "date": "2026-12-22T20:06:03+00:00",
-   "attack_date": "2026-12-22",
-   "country": "ES",
-   "sector": "Transportation",
-   "url": "https://www.ransomware.live/id/dHNidHJhbnMuY29tQHNhZmVwYXk="
   },
   {
    "victim": "bp-sinopec.com.sg",

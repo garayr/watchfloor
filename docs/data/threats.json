@@ -2,8 +2,8 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1744,
-  "c2_servers": 996,
+  "total_iocs": 1951,
+  "c2_servers": 1164,
   "families": [
    {
     "name": "Unknown Loader",
@@ -12,10 +12,10 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "Mozi",
-    "iocs": 76,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+    "name": "Mirai",
+    "iocs": 88,
+    "c2": 21,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "Phorpiex",
@@ -24,27 +24,33 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.phorpiex"
    },
    {
+    "name": "Mozi",
+    "iocs": 72,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 64,
+    "iocs": 62,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Mirai",
-    "iocs": 57,
-    "c2": 16,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+    "name": "Unknown RAT",
+    "iocs": 53,
+    "c2": 15,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    },
    {
     "name": "AMOS",
-    "iocs": 54,
-    "c2": 1,
+    "iocs": 49,
+    "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
     "name": "Vidar",
-    "iocs": 50,
-    "c2": 50,
+    "iocs": 49,
+    "c2": 49,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
@@ -54,54 +60,48 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
-    "name": "Unknown RAT",
-    "iocs": 29,
-    "c2": 13,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
-   },
-   {
-    "name": "NetWire RC",
+    "name": "Cobalt Strike",
     "iocs": 21,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.netwire"
+    "c2": 18,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 997,
+  "online": 974,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 954
-   },
-   {
-    "name": "github",
-    "count": 857
+    "count": 924
    },
    {
     "name": "PolinRider",
-    "count": 856
+    "count": 898
+   },
+   {
+    "name": "github",
+    "count": 898
    },
    {
     "name": "js",
-    "count": 821
+    "count": 869
    },
    {
     "name": "TxDataHiding",
-    "count": 726
+    "count": 711
    },
    {
     "name": "VSCode",
-    "count": 130
-   },
-   {
-    "name": "py",
-    "count": 35
+    "count": 187
    },
    {
     "name": "elf",
-    "count": 33
+    "count": 60
+   },
+   {
+    "name": "arm",
+    "count": 44
    }
   ]
  },
@@ -109,76 +109,81 @@
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 1269750,
-   "targets": 283,
-   "sources": 9746
+   "records": 464376,
+   "targets": 257,
+   "sources": 7115
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 401522,
-   "targets": 284,
-   "sources": 8623
+   "records": 138730,
+   "targets": 246,
+   "sources": 4800
   },
   {
    "port": 22,
    "service": "SSH",
-   "records": 362416,
-   "targets": 297,
-   "sources": 9898
-  },
-  {
-   "port": 23,
-   "service": "Telnet",
-   "records": 354887,
-   "targets": 289,
-   "sources": 8537
+   "records": 119993,
+   "targets": 270,
+   "sources": 4964
   },
   {
    "port": 2222,
    "service": null,
-   "records": 331394,
-   "targets": 282,
-   "sources": 8580
+   "records": 109110,
+   "targets": 244,
+   "sources": 5121
   },
   {
-   "port": 7680,
+   "port": 23,
+   "service": "Telnet",
+   "records": 100441,
+   "targets": 270,
+   "sources": 3491
+  },
+  {
+   "port": 16881,
    "service": null,
-   "records": 119296,
-   "targets": 40,
-   "sources": 2751
+   "records": 63891,
+   "targets": 22,
+   "sources": 1690
   },
   {
    "port": 16767,
    "service": null,
-   "records": 103279,
-   "targets": 51,
-   "sources": 3536
-  },
-  {
-   "port": 6881,
-   "service": null,
-   "records": 91373,
-   "targets": 246,
-   "sources": 3277
+   "records": 41767,
+   "targets": 10,
+   "sources": 1921
   },
   {
    "port": 8080,
    "service": "Web proxy",
-   "records": 87895,
-   "targets": 285,
-   "sources": 5047
+   "records": 38259,
+   "targets": 261,
+   "sources": 2432
   },
   {
-   "port": 137,
+   "port": 7680,
    "service": null,
-   "records": 73327,
-   "targets": 222,
-   "sources": 813
+   "records": 30913,
+   "targets": 19,
+   "sources": 1449
+  },
+  {
+   "port": 2323,
+   "service": "Telnet (alt)",
+   "records": 30835,
+   "targets": 203,
+   "sources": 456
   }
  ],
- "ports_date": "2026-12-24",
+ "ports_date": "2026-12-25",
  "diary": [
+  {
+   "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
+   "url": "https://isc.sans.edu/diary/rss/33654",
+   "date": "2026-12-25T10:15:10+00:00"
+  },
   {
    "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
    "url": "https://isc.sans.edu/diary/rss/33650",
@@ -203,11 +208,6 @@
    "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
    "url": "https://isc.sans.edu/diary/rss/33644",
    "date": "2026-12-21T12:07:47+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
-   "url": "https://isc.sans.edu/diary/rss/33642",
-   "date": "2026-12-21T02:05:17+00:00"
   }
  ],
  "pulses": [
@@ -497,10 +497,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-25T06:58:01+00:00",
-  "sans": "2026-12-25T06:58:01+00:00",
-  "otx": "2026-12-25T06:58:01+00:00",
-  "urlhaus": "2026-12-25T06:58:01+00:00"
+  "threatfox": "2026-12-25T14:32:09+00:00",
+  "sans": "2026-12-25T14:32:09+00:00",
+  "otx": "2026-12-25T14:32:09+00:00",
+  "urlhaus": "2026-12-25T14:32:09+00:00"
  },
- "generated_at": "2026-12-25T06:58:01+00:00"
+ "generated_at": "2026-12-25T14:32:09+00:00"
 }

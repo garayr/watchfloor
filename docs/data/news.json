@@ -4,6 +4,14 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+     "summary": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research…",
+     "source": "SecurityWeek",
+     "date": "2026-12-25T12:33:46+00:00",
+     "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four…",
      "source": "The Hacker News",
@@ -82,28 +90,28 @@
      "date": "2026-12-23T11:49:58+00:00",
      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
      "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Financial services giant Voya discloses data breach affecting advisors",
-     "summary": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-23T10:40:05+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-     "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the…",
-     "source": "The Hacker News",
-     "date": "2026-12-23T10:00:46+00:00",
-     "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+     "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this…",
+     "source": "The Hacker News",
+     "date": "2026-12-25T09:15:38+00:00",
+     "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+     "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday…",
+     "source": "The Hacker News",
+     "date": "2026-12-25T06:53:34+00:00",
+     "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+     "group": "Exploited right now"
+    },
     {
      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence…",
@@ -247,31 +255,20 @@
      "date": "2026-12-23T12:16:48+00:00",
      "url": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-     "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times…",
-     "source": "The Hacker News",
-     "date": "2026-12-23T11:41:17+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-     "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-23T09:34:17+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-     "group": "Exploited right now",
-     "alerts": [
-      "CVE-2026-138442"
-     ]
     }
    ]
   },
   {
    "group": "Malware and campaigns",
    "items": [
+    {
+     "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+     "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November…",
+     "source": "The Hacker News",
+     "date": "2026-12-25T10:01:01+00:00",
+     "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+     "group": "Malware and campaigns"
+    },
     {
      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in…",
