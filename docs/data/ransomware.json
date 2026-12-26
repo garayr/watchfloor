@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:51:09+00:00",
+ "generated_at": "2026-12-26T20:36:03+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -9,11 +9,11 @@
    "count": 17
   },
   {
-   "name": "qilin",
-   "count": 9
+   "name": "lockbit5",
+   "count": 8
   },
   {
-   "name": "lockbit5",
+   "name": "qilin",
    "count": 8
   },
   {
@@ -39,12 +39,12 @@
  ],
  "by_sector": [
   {
-   "name": "Manufacturing",
+   "name": "Healthcare",
    "count": 17
   },
   {
-   "name": "Healthcare",
-   "count": 16
+   "name": "Manufacturing",
+   "count": 15
   },
   {
    "name": "Professional Services",
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 40,
+   "count": 39,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -99,6 +99,12 @@
    "count": 2,
    "lat": -6.2,
    "lon": 106.8
+  },
+  {
+   "code": "MX",
+   "count": 2,
+   "lat": 19.4,
+   "lon": -99.1
   },
   {
    "code": "NL",
@@ -167,12 +173,6 @@
    "lon": 35.9
   },
   {
-   "code": "KR",
-   "count": 1,
-   "lat": 37.6,
-   "lon": 127.0
-  },
-  {
    "code": "LU",
    "count": 1,
    "lat": 49.6,
@@ -228,6 +228,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "firstmethodistplano",
+   "group": "qilin",
+   "date": "2026-12-26T14:13:16+00:00",
+   "attack_date": "2026-12-26",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Zmlyc3RtZXRob2Rpc3RwbGFub0BxaWxpbg=="
+  },
+  {
+   "victim": "aguakan",
+   "group": "Exodus",
+   "date": "2026-12-26T13:36:47+00:00",
+   "attack_date": "2026-12-23",
+   "country": "MX",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/YWd1YWthbkBFeG9kdXM="
+  },
+  {
+   "victim": "Poder Judicial de baja california",
+   "group": "Exodus",
+   "date": "2026-12-26T13:36:08+00:00",
+   "attack_date": "2026-12-24",
+   "country": "MX",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/UG9kZXIgSnVkaWNpYWwgZGUgYmFqYSBjYWxpZm9ybmlhQEV4b2R1cw=="
+  },
   {
    "victim": "Cognex Corporation",
    "group": "takahashi",
@@ -769,15 +796,6 @@
    "url": "https://www.ransomware.live/id/Q29tbXVuaXR5IFJlc291cmNlIFByb2plY3RAYWJ5c3M="
   },
   {
-   "victim": "Company #10",
-   "group": "OBSOFT",
-   "date": "2026-12-24T08:53:07+00:00",
-   "attack_date": "2026-12-24",
-   "country": "KR",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Q29tcGFueSAjMTBAT0JTT0ZU"
-  },
-  {
    "victim": "Lancer Insurance",
    "group": "everest",
    "date": "2026-12-24T03:35:28+00:00",
@@ -922,15 +940,6 @@
    "url": "https://www.ransomware.live/id/UmFpbmVzIEZlbGRtYW4gTGl0dHJlbGwgTExQQGV2ZXJlc3Q="
   },
   {
-   "victim": "SUN Automation Group",
-   "group": "qilin",
-   "date": "2026-12-24T00:46:09+00:00",
-   "attack_date": "2026-12-23",
-   "country": "US",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/U1VOIEF1dG9tYXRpb24gR3JvdXBAcWlsaW4="
-  },
-  {
    "victim": "ISCC / JAROUDI GROUP",
    "group": "Sanguis",
    "date": "2026-12-23T22:56:03+00:00",
@@ -1073,15 +1082,6 @@
    "country": null,
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/bmgqKioqKmMuY29tQGV2ZXJzdGFrZQ=="
-  },
-  {
-   "victim": "Barry Roofing, Inc.",
-   "group": "qilin",
-   "date": "2026-12-23T14:39:50+00:00",
-   "attack_date": "2026-12-23",
-   "country": "US",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/QmFycnkgUm9vZmluZywgSW5jLkBxaWxpbg=="
   },
   {
    "victim": "Chesterfield Township Police Department",

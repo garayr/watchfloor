@@ -2,20 +2,20 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 3263,
-  "c2_servers": 1775,
+  "total_iocs": 3908,
+  "c2_servers": 2196,
   "families": [
+   {
+    "name": "Unknown Loader",
+    "iocs": 58,
+    "c2": 8,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
    {
     "name": "magecart",
     "iocs": 54,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.magecart"
-   },
-   {
-    "name": "Unknown Loader",
-    "iocs": 51,
-    "c2": 8,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Unknown Stealer",
@@ -24,15 +24,21 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
+    "name": "VShell",
+    "iocs": 38,
+    "c2": 17,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 35,
+    "iocs": 37,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Mirai",
-    "iocs": 30,
-    "c2": 8,
+    "iocs": 35,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
@@ -42,66 +48,60 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
+    "name": "NjRAT",
+    "iocs": 26,
+    "c2": 3,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat"
+   },
+   {
     "name": "Mozi",
-    "iocs": 19,
+    "iocs": 25,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
-    "name": "VShell",
-    "iocs": 15,
-    "c2": 15,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
-   },
-   {
-    "name": "Cobalt Strike",
-    "iocs": 14,
-    "c2": 14,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
-    "name": "Unknown RAT",
-    "iocs": 14,
-    "c2": 5,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
+    "name": "stealler",
+    "iocs": 24,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/py.stealler"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 999,
+  "online": 987,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 876
+    "count": 920
    },
    {
     "name": "PolinRider",
-    "count": 339
+    "count": 887
    },
    {
     "name": "github",
-    "count": 339
+    "count": 887
    },
    {
     "name": "js",
-    "count": 335
+    "count": 449
    },
    {
     "name": "TxDataHiding",
-    "count": 315
+    "count": 280
    },
    {
-    "name": "sync-localhost",
-    "count": 76
+    "name": "VSCode",
+    "count": 179
    },
    {
-    "name": "RevStealer",
-    "count": 54
+    "name": "Mozi",
+    "count": 40
    },
    {
     "name": "elf",
-    "count": 31
+    "count": 33
    }
   ]
  },
@@ -475,32 +475,39 @@
    "url": "https://otx.alienvault.com/pulse/6b2b98bd90b4a9370a412b86"
   },
   {
-   "name": "Supply Chain Attack Targeting PyMilvus Python SDK Introduces Credential Stealer",
-   "summary": "A supply chain attack compromised PyMilvus version 3.0.6, the official Python SDK for the Milvus vector database, introducing a credential stealer. The malicious release was detected within minutes of publication to…",
-   "date": "2026-12-23T09:33:11+00:00",
+   "name": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
+   "summary": "An exposed development folder revealed the operations of Godfather Tech, a Telegram-based seller distributing Android remote-access trojans derived from the Flying Eagle codebase. The toolkit targets 182 banks across 56…",
+   "date": "2026-11-26T18:54:41+00:00",
    "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
+   "adversary": "Godfather Tech",
+   "malware": [
+    "Flying Eagle",
+    "Octopus Goes Overseas",
+    "Galaxy V6",
+    "FinFisher - S0182",
+    "FinSpy",
+    "PandaV7"
+   ],
    "countries": [],
    "industries": [
-    "Technology"
+    "Finance"
    ],
    "tags": [
-    "supply-chain-attack",
-    "ai-tools",
-    "python-sdk",
-    "credential-stealer",
-    "pymilvus",
-    "vector-database"
+    "octopus goes overseas",
+    "galaxy v6",
+    "chinese-speaking threat",
+    "banking trojan",
+    "pandav7",
+    "telegram distribution"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b2b9557c1ddcdc6ad7b8619"
+   "url": "https://otx.alienvault.com/pulse/6b0880718d39da854175cfda"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-26T16:51:09+00:00",
-  "sans": "2026-12-26T16:51:09+00:00",
-  "otx": "2026-12-26T16:51:09+00:00",
-  "urlhaus": "2026-12-26T16:51:09+00:00"
+  "threatfox": "2026-12-26T20:36:03+00:00",
+  "sans": "2026-12-26T20:36:03+00:00",
+  "otx": "2026-12-26T20:36:03+00:00",
+  "urlhaus": "2026-12-26T20:36:03+00:00"
  },
- "generated_at": "2026-12-26T16:51:09+00:00"
+ "generated_at": "2026-12-26T20:36:03+00:00"
 }
