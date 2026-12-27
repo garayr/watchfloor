@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:00:59+00:00",
+ "generated_at": "2026-12-27T22:10:44+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -508,8 +508,8 @@
    "description": null,
    "aliases": [],
    "first_seen": "2026-08-10",
-   "last_seen": "2026-12-15",
-   "victims_total": 77,
+   "last_seen": "2026-12-27",
+   "victims_total": 84,
    "cves": [
     {
      "id": "CVE-2026-50751",
@@ -544,7 +544,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 14
+      "count": 17
      },
      {
       "name": "IT",
@@ -574,22 +574,22 @@
      },
      {
       "name": "Transportation",
-      "count": 12
+      "count": 13
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 11
+      "count": 12
+     },
+     {
+      "name": "Technology",
+      "count": 8
      },
      {
       "name": "Government & Defense",
       "count": 7
      },
      {
-      "name": "Technology",
-      "count": 7
-     },
-     {
-      "name": "Professional Services",
+      "name": "Energy & Utilities",
       "count": 5
      }
     ]
@@ -641,11 +641,11 @@
     },
     {
      "month": "2026-12",
-     "count": 15
+     "count": 22
     }
    ],
-   "history_size": 77,
-   "updated": "2026-12-15T15:44:29+00:00"
+   "history_size": 84,
+   "updated": "2026-12-27T22:10:44+00:00"
   },
   "rhysida": {
    "name": "rhysida",
@@ -5316,17 +5316,36 @@
    "description": "M3rx is a small ransomware group first observed in 2025, using AES-CTR/AES-GCM encryption and targeting organizations in England, the US, Australia, Germany, Italy, and Switzerland, with around eight claimed victims including a Sydney-based property firm.",
    "aliases": [],
    "first_seen": "2026-04-29",
-   "last_seen": "2026-12-04",
-   "victims_total": 76,
+   "last_seen": "2026-12-27",
+   "victims_total": 80,
    "cves": [],
    "tools": [],
-   "techniques": [],
+   "techniques": [
+    "Windows Management Instrumentation",
+    "Command and Scripting Interpreter: PowerShell",
+    "Native API",
+    "Obfuscated Files or Information",
+    "Obfuscated Files or Information: Dynamic API Resolution",
+    "Obfuscated Files or Information: Command Obfuscation",
+    "Process Injection",
+    "Indicator Removal",
+    "Indicator Removal: File Deletion",
+    "Deobfuscate/Decode Files or Information",
+    "Execution Guardrails",
+    "Hide Artifacts: Hidden Window",
+    "System Information Discovery",
+    "File and Directory Discovery",
+    "Data Destruction",
+    "Data Encrypted for Impact",
+    "Inhibit System Recovery",
+    "Financial Theft"
+   ],
    "links": [],
    "targets": {
     "countries": [
      {
       "name": "US",
-      "count": 14
+      "count": 16
      },
      {
       "name": "BR",
@@ -5352,11 +5371,11 @@
     "sectors": [
      {
       "name": "Professional Services",
-      "count": 21
+      "count": 23
      },
      {
       "name": "Technology",
-      "count": 14
+      "count": 15
      },
      {
       "name": "Retail & E-Commerce",
@@ -5367,11 +5386,11 @@
       "count": 8
      },
      {
-      "name": "Agriculture and Food Production",
-      "count": 3
+      "name": "Manufacturing",
+      "count": 4
      },
      {
-      "name": "Energy & Utilities",
+      "name": "Agriculture and Food Production",
       "count": 3
      }
     ]
@@ -5423,11 +5442,11 @@
     },
     {
      "month": "2026-12",
-     "count": 32
+     "count": 36
     }
    ],
-   "history_size": 76,
-   "updated": "2026-12-04T07:11:54+00:00"
+   "history_size": 80,
+   "updated": "2026-12-27T22:10:44+00:00"
   },
   "lamashtu": {
    "name": "lamashtu",

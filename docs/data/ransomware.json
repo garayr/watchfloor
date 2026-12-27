@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T18:00:59+00:00",
+ "generated_at": "2026-12-27T22:10:44+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -18,14 +18,14 @@
   },
   {
    "name": "lockbit5",
-   "count": 8
-  },
-  {
-   "name": "Redwire",
-   "count": 6
+   "count": 7
   },
   {
    "name": "rhysida",
+   "count": 7
+  },
+  {
+   "name": "Redwire",
    "count": 6
   },
   {
@@ -40,7 +40,7 @@
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 21
+   "count": 20
   },
   {
    "name": "Manufacturing",
@@ -56,7 +56,7 @@
   },
   {
    "name": "Technology",
-   "count": 8
+   "count": 9
   },
   {
    "name": "Retail & E-Commerce",
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 39,
+   "count": 40,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -95,6 +95,12 @@
    "lon": 121.5
   },
   {
+   "code": "GB",
+   "count": 3,
+   "lat": 51.5,
+   "lon": -0.1
+  },
+  {
    "code": "IN",
    "count": 3,
    "lat": 19.1,
@@ -113,18 +119,6 @@
    "lon": 151.2
   },
   {
-   "code": "FR",
-   "count": 2,
-   "lat": 48.9,
-   "lon": 2.35
-  },
-  {
-   "code": "GB",
-   "count": 2,
-   "lat": 51.5,
-   "lon": -0.1
-  },
-  {
    "code": "HK",
    "count": 2,
    "lat": 22.3,
@@ -135,6 +129,12 @@
    "count": 2,
    "lat": -6.2,
    "lon": 106.8
+  },
+  {
+   "code": "NG",
+   "count": 2,
+   "lat": 6.5,
+   "lon": 3.4
   },
   {
    "code": "AE",
@@ -161,6 +161,12 @@
    "lon": 14.4
   },
   {
+   "code": "FR",
+   "count": 1,
+   "lat": 48.9,
+   "lon": 2.35
+  },
+  {
    "code": "IL",
    "count": 1,
    "lat": 32.1,
@@ -177,12 +183,6 @@
    "count": 1,
    "lat": -25.9,
    "lon": 32.6
-  },
-  {
-   "code": "NG",
-   "count": 1,
-   "lat": 6.5,
-   "lon": 3.4
   },
   {
    "code": "NO",
@@ -234,6 +234,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Bedford Swan Hotel and Thermal Spa",
+   "group": "rhysida",
+   "date": "2026-12-27T16:13:24+00:00",
+   "attack_date": "2026-12-27",
+   "country": "GB",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/QmVkZm9yZCBTd2FuIEhvdGVsIGFuZCBUaGVybWFsIFNwYUByaHlzaWRh"
+  },
+  {
+   "victim": "DBESL",
+   "group": "emperador",
+   "date": "2026-12-27T15:21:40+00:00",
+   "attack_date": "2026-12-27",
+   "country": "NG",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/REJFU0xAZW1wZXJhZG9y"
+  },
+  {
+   "victim": "aeonsemi.com",
+   "group": "m3rx",
+   "date": "2026-12-27T14:08:10+00:00",
+   "attack_date": "2026-12-27",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng="
+  },
   {
    "victim": "Carlisle High School",
    "group": "rhysida",
@@ -982,15 +1009,6 @@
    "url": "https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg=="
   },
   {
-   "victim": "Regard Caméra",
-   "group": "Vexy Ransomware",
-   "date": "2026-12-24T18:32:02+00:00",
-   "attack_date": "2026-12-24",
-   "country": "FR",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/UmVnYXJkIENhbcOpcmFAVmV4eSBSYW5zb213YXJl"
-  },
-  {
    "victim": "TUS Network",
    "group": "Vexy Ransomware",
    "date": "2026-12-24T18:31:41+00:00",
@@ -1108,15 +1126,6 @@
    "url": "https://www.ransomware.live/id/TGlld2VuIERvYmF1c3NlbkBCb29iYSBQcm9qZWN0"
   },
   {
-   "victim": "boad.org",
-   "group": "lockbit5",
-   "date": "2026-12-24T14:08:08+00:00",
-   "attack_date": "2026-12-24",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Ym9hZC5vcmdAbG9ja2JpdDU="
-  },
-  {
    "victim": "University Hospitals Health System",
    "group": "rhysida",
    "date": "2026-12-24T13:12:26+00:00",
@@ -1124,15 +1133,6 @@
    "country": "US",
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh"
-  },
-  {
-   "victim": "Community Resource Project",
-   "group": "abyss",
-   "date": "2026-12-24T10:27:59+00:00",
-   "attack_date": "2026-12-24",
-   "country": null,
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/Q29tbXVuaXR5IFJlc291cmNlIFByb2plY3RAYWJ5c3M="
   }
  ]
 }
