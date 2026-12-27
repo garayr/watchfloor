@@ -2,14 +2,20 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 4078,
-  "c2_servers": 2310,
+  "total_iocs": 4063,
+  "c2_servers": 2192,
   "families": [
    {
     "name": "Unknown Loader",
-    "iocs": 64,
-    "c2": 8,
+    "iocs": 71,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
+    "name": "Mirai",
+    "iocs": 58,
+    "c2": 9,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "magecart",
@@ -24,84 +30,78 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    },
    {
-    "name": "Mirai",
-    "iocs": 38,
-    "c2": 9,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+    "name": "Mozi",
+    "iocs": 42,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "ClearFake",
-    "iocs": 37,
+    "iocs": 41,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "VShell",
-    "iocs": 37,
-    "c2": 16,
+    "iocs": 39,
+    "c2": 18,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
-    "name": "Mozi",
-    "iocs": 34,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
     "name": "Unknown RAT",
-    "iocs": 30,
-    "c2": 12,
+    "iocs": 37,
+    "c2": 13,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    },
    {
-    "name": "AMOS",
-    "iocs": 26,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+    "name": "Cobalt Strike",
+    "iocs": 27,
+    "c2": 24,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
     "name": "NjRAT",
-    "iocs": 26,
-    "c2": 3,
+    "iocs": 27,
+    "c2": 4,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 989,
+  "online": 914,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 853
+    "count": 705
    },
    {
     "name": "PolinRider",
-    "count": 782
+    "count": 624
    },
    {
     "name": "github",
-    "count": 782
+    "count": 624
    },
    {
     "name": "js",
-    "count": 671
+    "count": 621
    },
    {
     "name": "TxDataHiding",
-    "count": 431
+    "count": 459
    },
    {
-    "name": "VSCode",
-    "count": 252
+    "name": "USA",
+    "count": 225
    },
    {
-    "name": "elf",
-    "count": 76
+    "name": "geofenced",
+    "count": 225
    },
    {
-    "name": "Mozi",
-    "count": 59
+    "name": "ua-wget",
+    "count": 221
    }
   ]
  },
@@ -504,10 +504,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-27T00:01:58+00:00",
-  "sans": "2026-12-27T00:01:58+00:00",
-  "otx": "2026-12-27T00:01:58+00:00",
-  "urlhaus": "2026-12-27T00:01:58+00:00"
+  "threatfox": "2026-12-27T05:37:05+00:00",
+  "sans": "2026-12-27T05:37:05+00:00",
+  "otx": "2026-12-27T05:37:05+00:00",
+  "urlhaus": "2026-12-27T05:37:05+00:00"
  },
- "generated_at": "2026-12-27T00:01:58+00:00"
+ "generated_at": "2026-12-27T05:37:05+00:00"
 }

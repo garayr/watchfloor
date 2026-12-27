@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T00:01:58+00:00",
+ "generated_at": "2026-12-27T05:37:05+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -10,7 +10,7 @@
   },
   {
    "name": "thegentlemen",
-   "count": 13
+   "count": 12
   },
   {
    "name": "qilin",
@@ -21,6 +21,10 @@
    "count": 8
   },
   {
+   "name": "Redwire",
+   "count": 6
+  },
+  {
    "name": "Eclipse",
    "count": 5
   },
@@ -29,44 +33,40 @@
    "count": 4
   },
   {
-   "name": "incransom",
-   "count": 4
-  },
-  {
-   "name": "play",
+   "name": "Team13",
    "count": 4
   }
  ],
  "by_sector": [
   {
-   "name": "Manufacturing",
-   "count": 16
+   "name": "Healthcare",
+   "count": 20
   },
   {
-   "name": "Healthcare",
-   "count": 15
+   "name": "Manufacturing",
+   "count": 16
   },
   {
    "name": "Professional Services",
    "count": 13
   },
   {
-   "name": "Financial Services",
-   "count": 10
-  },
-  {
    "name": "Education",
    "count": 8
   },
   {
+   "name": "Financial Services",
+   "count": 8
+  },
+  {
    "name": "Retail & E-Commerce",
-   "count": 7
+   "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 34,
+   "count": 35,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -77,16 +77,10 @@
    "lon": 8.7
   },
   {
-   "code": "CA",
-   "count": 5,
-   "lat": 43.7,
-   "lon": -79.4
-  },
-  {
-   "code": "GB",
-   "count": 3,
-   "lat": 51.5,
-   "lon": -0.1
+   "code": "CN",
+   "count": 4,
+   "lat": 39.9,
+   "lon": 116.4
   },
   {
    "code": "TW",
@@ -99,6 +93,18 @@
    "count": 2,
    "lat": -33.9,
    "lon": 151.2
+  },
+  {
+   "code": "CA",
+   "count": 2,
+   "lat": 43.7,
+   "lon": -79.4
+  },
+  {
+   "code": "GB",
+   "count": 2,
+   "lat": 51.5,
+   "lon": -0.1
   },
   {
    "code": "ID",
@@ -125,18 +131,6 @@
    "lon": -46.6
   },
   {
-   "code": "CN",
-   "count": 1,
-   "lat": 39.9,
-   "lon": 116.4
-  },
-  {
-   "code": "ES",
-   "count": 1,
-   "lat": 40.4,
-   "lon": -3.7
-  },
-  {
    "code": "FI",
    "count": 1,
    "lat": 60.2,
@@ -147,6 +141,12 @@
    "count": 1,
    "lat": 48.9,
    "lon": 2.35
+  },
+  {
+   "code": "HK",
+   "count": 1,
+   "lat": 22.3,
+   "lon": 114.2
   },
   {
    "code": "IL",
@@ -161,10 +161,10 @@
    "lon": 72.9
   },
   {
-   "code": "JO",
+   "code": "KR",
    "count": 1,
-   "lat": 31.9,
-   "lon": 35.9
+   "lat": 37.6,
+   "lon": 127.0
   },
   {
    "code": "LU",
@@ -246,6 +246,87 @@
   }
  ],
  "victims": [
+  {
+   "victim": "ORIX Asia Capital Limited",
+   "group": "Team13",
+   "date": "2026-12-27T01:14:53+00:00",
+   "attack_date": "2026-12-27",
+   "country": "HK",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM="
+  },
+  {
+   "victim": "Shanghai EZI Information System",
+   "group": "Team13",
+   "date": "2026-12-27T01:14:16+00:00",
+   "attack_date": "2026-12-27",
+   "country": "CN",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM="
+  },
+  {
+   "victim": "HBN",
+   "group": "Team13",
+   "date": "2026-12-27T01:13:38+00:00",
+   "attack_date": "2026-12-27",
+   "country": "CN",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/SEJOQFRlYW0xMw=="
+  },
+  {
+   "victim": "ChemPartner",
+   "group": "Team13",
+   "date": "2026-12-27T01:13:03+00:00",
+   "attack_date": "2026-12-27",
+   "country": "CN",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz"
+  },
+  {
+   "victim": "Dosher Memorial Hospital",
+   "group": "osiris",
+   "date": "2026-12-26T21:17:12+00:00",
+   "attack_date": "2026-12-26",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/RG9zaGVyIE1lbW9yaWFsIEhvc3BpdGFsQG9zaXJpcw=="
+  },
+  {
+   "victim": "Blue Cross Blue Shield of North Dakota",
+   "group": "Redwire",
+   "date": "2026-12-26T20:29:19+00:00",
+   "attack_date": "2026-12-26",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBCbHVlIFNoaWVsZCBvZiBOb3J0aCBEYWtvdGFAUmVkd2lyZQ=="
+  },
+  {
+   "victim": "Eating Recovery Center",
+   "group": "Redwire",
+   "date": "2026-12-26T20:28:43+00:00",
+   "attack_date": "2026-12-26",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/RWF0aW5nIFJlY292ZXJ5IENlbnRlckBSZWR3aXJl"
+  },
+  {
+   "victim": "Blue KC",
+   "group": "Redwire",
+   "date": "2026-12-26T20:28:08+00:00",
+   "attack_date": "2026-12-26",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Qmx1ZSBLQ0BSZWR3aXJl"
+  },
+  {
+   "victim": "Yonsei University",
+   "group": "OBSOFT",
+   "date": "2026-12-26T20:22:55+00:00",
+   "attack_date": "2026-12-24",
+   "country": "KR",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU"
+  },
   {
    "victim": "mantiscan",
    "group": "qilin",
@@ -623,15 +704,6 @@
    "country": "TW",
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/R1NLIEluVGVrIENvLiwgTHRkQHFpbGlu"
-  },
-  {
-   "victim": "Rexel USA",
-   "group": "thegentlemen",
-   "date": "2026-12-25T14:01:58+00:00",
-   "attack_date": "2026-12-23",
-   "country": "US",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/UmV4ZWwgVVNBQHRoZWdlbnRsZW1lbg=="
   },
   {
    "victim": "Comcast",
@@ -1073,78 +1145,6 @@
    "country": null,
    "sector": "Manufacturing",
    "url": "https://www.ransomware.live/id/SVNDQyAvIEpBUk9VREkgR1JPVVBAU2FuZ3Vpcw=="
-  },
-  {
-   "victim": "Audio-Digest Foundation",
-   "group": "direwolf",
-   "date": "2026-12-23T21:36:03+00:00",
-   "attack_date": "2026-12-23",
-   "country": "US",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/QXVkaW8tRGlnZXN0IEZvdW5kYXRpb25AZGlyZXdvbGY="
-  },
-  {
-   "victim": "Ivandafish",
-   "group": "play",
-   "date": "2026-12-23T20:31:33+00:00",
-   "attack_date": "2026-12-23",
-   "country": "CA",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/SXZhbmRhZmlzaEBwbGF5"
-  },
-  {
-   "victim": "Green Newton Jamison",
-   "group": "play",
-   "date": "2026-12-23T20:30:59+00:00",
-   "attack_date": "2026-12-23",
-   "country": "GB",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/R3JlZW4gTmV3dG9uIEphbWlzb25AcGxheQ=="
-  },
-  {
-   "victim": "EZ Pay Buildings",
-   "group": "play",
-   "date": "2026-12-23T20:30:22+00:00",
-   "attack_date": "2026-12-23",
-   "country": "US",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/RVogUGF5IEJ1aWxkaW5nc0BwbGF5"
-  },
-  {
-   "victim": "CARSTAR",
-   "group": "play",
-   "date": "2026-12-23T20:29:48+00:00",
-   "attack_date": "2026-12-23",
-   "country": "CA",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/Q0FSU1RBUkBwbGF5"
-  },
-  {
-   "victim": "Pelayo Seguros",
-   "group": "TakeOver",
-   "date": "2026-12-23T20:18:26+00:00",
-   "attack_date": "2026-12-23",
-   "country": "ES",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/UGVsYXlvIFNlZ3Vyb3NAVGFrZU92ZXI="
-  },
-  {
-   "victim": "ATICO-Fakhreldin Group",
-   "group": "interlock",
-   "date": "2026-12-23T19:32:27+00:00",
-   "attack_date": "2026-12-23",
-   "country": "JO",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/QVRJQ08tRmFraHJlbGRpbiBHcm91cEBpbnRlcmxvY2s="
-  },
-  {
-   "victim": "Fowler Financial Group",
-   "group": "N0n",
-   "date": "2026-12-23T18:34:44+00:00",
-   "attack_date": "2026-12-23",
-   "country": "CA",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/Rm93bGVyIEZpbmFuY2lhbCBHcm91cEBOMG4="
   }
  ]
 }
