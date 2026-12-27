@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T12:05:20+00:00",
+ "generated_at": "2026-12-27T18:00:59+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -2872,8 +2872,8 @@
    "description": "LockBit 5.0 (\"ChuongDong\") emerged in September 2025 as the group's resurgence following the February 2024 law enforcement takedown, introducing cross-platform payloads targeting Windows, Linux, and VMware ESXi with enhanced evasion capabilities and continuing the RaaS affiliate model of its predecessors.",
    "aliases": [],
    "first_seen": "2023-04-17",
-   "last_seen": "2026-12-20",
-   "victims_total": 421,
+   "last_seen": "2026-12-26",
+   "victims_total": 429,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -2882,11 +2882,11 @@
     "countries": [
      {
       "name": "US",
-      "count": 78
+      "count": 80
      },
      {
       "name": "BR",
-      "count": 32
+      "count": 33
      },
      {
       "name": "IT",
@@ -2908,11 +2908,11 @@
     "sectors": [
      {
       "name": "Manufacturing",
-      "count": 68
+      "count": 70
      },
      {
       "name": "Professional Services",
-      "count": 68
+      "count": 69
      },
      {
       "name": "Technology",
@@ -2920,11 +2920,11 @@
      },
      {
       "name": "Healthcare",
-      "count": 39
+      "count": 40
      },
      {
       "name": "Retail & E-Commerce",
-      "count": 31
+      "count": 32
      },
      {
       "name": "Agriculture and Food Production",
@@ -2979,11 +2979,11 @@
     },
     {
      "month": "2026-12",
-     "count": 13
+     "count": 21
     }
    ],
-   "history_size": 421,
-   "updated": "2026-12-20T17:38:09+00:00"
+   "history_size": 429,
+   "updated": "2026-12-27T18:00:59+00:00"
   },
   "Scarlettgroup": {
    "name": "Scarlettgroup",
@@ -5078,92 +5078,6 @@
    ],
    "history_size": 8,
    "updated": "2026-12-15T15:44:29+00:00"
-  },
-  "Puppeteer": {
-   "name": "Puppeteer",
-   "description": null,
-   "aliases": [],
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-11-27",
-   "victims_total": 2,
-   "cves": [],
-   "tools": [],
-   "techniques": [],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "ES",
-      "count": 1
-     },
-     {
-      "name": "US",
-      "count": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "count": 1
-     },
-     {
-      "name": "Technology",
-      "count": 1
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2025-12",
-     "count": 0
-    },
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 0
-    },
-    {
-     "month": "2026-03",
-     "count": 0
-    },
-    {
-     "month": "2026-04",
-     "count": 0
-    },
-    {
-     "month": "2026-05",
-     "count": 0
-    },
-    {
-     "month": "2026-06",
-     "count": 0
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 0
-    },
-    {
-     "month": "2026-09",
-     "count": 0
-    },
-    {
-     "month": "2026-10",
-     "count": 0
-    },
-    {
-     "month": "2026-11",
-     "count": 2
-    }
-   ],
-   "history_size": 2,
-   "updated": "2026-11-27T14:06:02+00:00"
   },
   "apt73": {
    "name": "apt73",
@@ -9382,6 +9296,210 @@
    ],
    "history_size": 1,
    "updated": "2026-12-27T12:05:20+00:00"
+  },
+  "gunra": {
+   "name": "gunra",
+   "description": "Gunra is a financially motivated ransomware group that emerged in April 2025, using double-extortion tactics against real estate, pharmaceuticals, and manufacturing sectors across Japan, Egypt, Panama, Italy, and Argentina, deploying separate Windows and Linux variants with a strict five-day payment deadline.",
+   "aliases": [],
+   "first_seen": "2025-04-07",
+   "last_seen": "2026-12-27",
+   "victims_total": 62,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "KR",
+      "count": 9
+     },
+     {
+      "name": "BR",
+      "count": 6
+     },
+     {
+      "name": "ES",
+      "count": 4
+     },
+     {
+      "name": "HK",
+      "count": 4
+     },
+     {
+      "name": "TH",
+      "count": 3
+     },
+     {
+      "name": "UY",
+      "count": 3
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "count": 17
+     },
+     {
+      "name": "Professional Services",
+      "count": 10
+     },
+     {
+      "name": "Healthcare",
+      "count": 8
+     },
+     {
+      "name": "Technology",
+      "count": 6
+     },
+     {
+      "name": "Transportation",
+      "count": 5
+     },
+     {
+      "name": "Financial Services",
+      "count": 4
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 16
+    },
+    {
+     "month": "2026-05",
+     "count": 3
+    },
+    {
+     "month": "2026-06",
+     "count": 6
+    },
+    {
+     "month": "2026-07",
+     "count": 4
+    },
+    {
+     "month": "2026-08",
+     "count": 3
+    },
+    {
+     "month": "2026-09",
+     "count": 2
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 8
+    }
+   ],
+   "history_size": 62,
+   "updated": "2026-12-27T18:00:59+00:00"
+  },
+  "Ammit": {
+   "name": "Ammit",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-23",
+   "last_seen": "2026-12-27",
+   "victims_total": 2,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "CL",
+      "count": 1
+     },
+     {
+      "name": "IN",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "count": 1
+     },
+     {
+      "name": "Technology",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 2
+    }
+   ],
+   "history_size": 2,
+   "updated": "2026-12-27T18:00:59+00:00"
   }
  }
 }
