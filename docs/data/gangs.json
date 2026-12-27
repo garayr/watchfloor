@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T20:36:03+00:00",
+ "generated_at": "2026-12-27T00:01:58+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -8992,6 +8992,142 @@
    ],
    "history_size": 7,
    "updated": "2026-12-26T20:36:03+00:00"
+  },
+  "payload": {
+   "name": "payload",
+   "description": "Payload is a ransomware group that emerged in early 2026, using Babuk-derived source code targeting both Windows and ESXi systems with cross-platform double-extortion attacks against healthcare, energy, real estate, and agriculture sectors, claiming 12 victims across seven countries within hours of launching its leak site.",
+   "aliases": [],
+   "first_seen": "2026-02-17",
+   "last_seen": "2026-12-26",
+   "victims_total": 100,
+   "cves": [
+    {
+     "id": "CVE-2026-19118",
+     "cvss": null,
+     "label": null
+    }
+   ],
+   "tools": [],
+   "techniques": [
+    "Native API",
+    "Obfuscated Files or Information",
+    "File Deletion",
+    "Execution Guardrails",
+    "Process Discovery",
+    "System Information Discovery",
+    "File and Directory Discovery",
+    "Data Encrypted for Impact",
+    "Service Stop",
+    "Inhibit System Recovery",
+    "Disable or Modify Tools"
+   ],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "DE",
+      "count": 23
+     },
+     {
+      "name": "CH",
+      "count": 7
+     },
+     {
+      "name": "US",
+      "count": 5
+     },
+     {
+      "name": "PH",
+      "count": 4
+     },
+     {
+      "name": "SG",
+      "count": 4
+     },
+     {
+      "name": "EG",
+      "count": 3
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Manufacturing",
+      "count": 28
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "count": 12
+     },
+     {
+      "name": "Professional Services",
+      "count": 11
+     },
+     {
+      "name": "Financial Services",
+      "count": 6
+     },
+     {
+      "name": "Hospitality",
+      "count": 6
+     },
+     {
+      "name": "Education",
+      "count": 5
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 2
+    },
+    {
+     "month": "2026-03",
+     "count": 21
+    },
+    {
+     "month": "2026-04",
+     "count": 18
+    },
+    {
+     "month": "2026-05",
+     "count": 9
+    },
+    {
+     "month": "2026-06",
+     "count": 12
+    },
+    {
+     "month": "2026-07",
+     "count": 6
+    },
+    {
+     "month": "2026-08",
+     "count": 6
+    },
+    {
+     "month": "2026-09",
+     "count": 1
+    },
+    {
+     "month": "2026-10",
+     "count": 11
+    },
+    {
+     "month": "2026-11",
+     "count": 7
+    },
+    {
+     "month": "2026-12",
+     "count": 7
+    }
+   ],
+   "history_size": 100,
+   "updated": "2026-12-27T00:01:58+00:00"
   }
  }
 }
