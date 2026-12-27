@@ -2,19 +2,19 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 4063,
-  "c2_servers": 2192,
+  "total_iocs": 3706,
+  "c2_servers": 1906,
   "families": [
    {
     "name": "Unknown Loader",
-    "iocs": 71,
+    "iocs": 61,
     "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Mirai",
-    "iocs": 58,
-    "c2": 9,
+    "iocs": 54,
+    "c2": 6,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
@@ -24,84 +24,84 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.magecart"
    },
    {
-    "name": "Unknown Stealer",
-    "iocs": 45,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
-   },
-   {
-    "name": "Mozi",
-    "iocs": 42,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 41,
+    "iocs": 39,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "VShell",
+    "name": "Mozi",
     "iocs": 39,
-    "c2": 18,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
+    "name": "VShell",
+    "iocs": 35,
+    "c2": 14,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
    },
    {
     "name": "Unknown RAT",
-    "iocs": 37,
-    "c2": 13,
+    "iocs": 32,
+    "c2": 9,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
-   },
-   {
-    "name": "Cobalt Strike",
-    "iocs": 27,
-    "c2": 24,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
     "name": "NjRAT",
     "iocs": 27,
     "c2": 4,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat"
+   },
+   {
+    "name": "stealler",
+    "iocs": 24,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/py.stealler"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 21,
+    "c2": 18,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 914,
+  "online": 905,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 705
+    "count": 658
    },
    {
     "name": "PolinRider",
-    "count": 624
+    "count": 465
    },
    {
     "name": "github",
-    "count": 624
+    "count": 465
    },
    {
     "name": "js",
-    "count": 621
+    "count": 445
    },
    {
     "name": "TxDataHiding",
-    "count": 459
+    "count": 326
    },
    {
-    "name": "USA",
-    "count": 225
+    "name": "elf",
+    "count": 163
    },
    {
-    "name": "geofenced",
-    "count": 225
+    "name": "VSCode",
+    "count": 81
    },
    {
-    "name": "ua-wget",
-    "count": 221
+    "name": "arm",
+    "count": 63
    }
   ]
  },
@@ -109,76 +109,81 @@
   {
    "port": 443,
    "service": "Web (HTTPS)",
-   "records": 753850,
-   "targets": 269,
-   "sources": 8001
+   "records": 23057,
+   "targets": 177,
+   "sources": 569
   },
   {
    "port": 2222,
    "service": null,
-   "records": 287017,
-   "targets": 258,
-   "sources": 6067
+   "records": 11517,
+   "targets": 153,
+   "sources": 952
   },
   {
    "port": 80,
    "service": "Web (HTTP)",
-   "records": 286133,
-   "targets": 254,
-   "sources": 5593
+   "records": 11100,
+   "targets": 173,
+   "sources": 1379
   },
   {
    "port": 22,
    "service": "SSH",
-   "records": 233681,
-   "targets": 285,
-   "sources": 6476
+   "records": 7380,
+   "targets": 200,
+   "sources": 912
   },
   {
    "port": 23,
    "service": "Telnet",
-   "records": 188994,
-   "targets": 273,
-   "sources": 4570
+   "records": 6364,
+   "targets": 182,
+   "sources": 474
   },
   {
-   "port": 34863,
+   "port": 51413,
    "service": null,
-   "records": 65983,
-   "targets": 5,
-   "sources": 8838
+   "records": 2351,
+   "targets": 6,
+   "sources": 181
   },
   {
-   "port": 16767,
+   "port": 7680,
    "service": null,
-   "records": 57673,
-   "targets": 23,
-   "sources": 2164
-  },
-  {
-   "port": 8080,
-   "service": "Web proxy",
-   "records": 53710,
-   "targets": 276,
-   "sources": 3177
+   "records": 1959,
+   "targets": 6,
+   "sources": 277
   },
   {
    "port": 6881,
    "service": null,
-   "records": 48751,
-   "targets": 204,
-   "sources": 1438
+   "records": 1606,
+   "targets": 31,
+   "sources": 122
   },
   {
    "port": 137,
    "service": null,
-   "records": 43123,
-   "targets": 190,
-   "sources": 346
+   "records": 1536,
+   "targets": 35,
+   "sources": 52
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 1253,
+   "targets": 143,
+   "sources": 357
   }
  ],
- "ports_date": "2026-12-26",
+ "ports_date": "2026-12-27",
  "diary": [
+  {
+   "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
+   "url": "https://isc.sans.edu/diary/rss/33656",
+   "date": "2026-12-27T09:37:43+00:00"
+  },
   {
    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
    "url": "https://isc.sans.edu/diary/rss/33654",
@@ -203,11 +208,6 @@
    "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
    "url": "https://isc.sans.edu/diary/rss/33646",
    "date": "2026-12-22T02:00:02+00:00"
-  },
-  {
-   "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations [Guest Diary], (Mon, Dec 21st)",
-   "url": "https://isc.sans.edu/diary/rss/33644",
-   "date": "2026-12-21T12:07:47+00:00"
   }
  ],
  "pulses": [
@@ -504,10 +504,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-27T05:37:05+00:00",
-  "sans": "2026-12-27T05:37:05+00:00",
-  "otx": "2026-12-27T05:37:05+00:00",
-  "urlhaus": "2026-12-27T05:37:05+00:00"
+  "threatfox": "2026-12-27T12:05:20+00:00",
+  "sans": "2026-12-27T12:05:20+00:00",
+  "otx": "2026-12-27T12:05:20+00:00",
+  "urlhaus": "2026-12-27T12:05:20+00:00"
  },
- "generated_at": "2026-12-27T05:37:05+00:00"
+ "generated_at": "2026-12-27T12:05:20+00:00"
 }
