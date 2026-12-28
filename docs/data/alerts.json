@@ -1,6 +1,69 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-152654",
+   "date": "2026-12-28",
+   "src": "CISA",
+   "vendor": "SonicWall SMA1000 Appliances",
+   "vendor_name": "SonicWall",
+   "product": "SMA1000 Appliances",
+   "title": "SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "detail": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance configuration and modify security-relevant settings; when SSH is reachable, exploitation may enable takeover of the underlying operating system.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-152654"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
+   "kev": true,
+   "epss": 0.0199,
+   "cvss": 9.8,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-139968",
+   "date": "2026-12-28",
+   "src": "CISA",
+   "vendor": "Six Apart Movable Type",
+   "vendor_name": "Six Apart",
+   "product": "Movable Type",
+   "title": "Six Apart Movable Type Code Injection Vulnerability",
+   "detail": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-139968"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
+   "kev": true,
+   "epss": 0.0223,
+   "cvss": 9.3,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-155261",
+   "date": "2026-12-28",
+   "src": "CISA",
+   "vendor": "Rocket Software Rocket Terminal Emulator",
+   "vendor_name": "Rocket Software",
+   "product": "Rocket Terminal Emulator",
+   "title": "Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+   "detail": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establish TCP connections via WebSocket to any address accessible by the application, including otherwise unreachable networks and hosts.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2026-12-31",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-155261"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
+   "kev": true,
+   "epss": 0.0058,
+   "cvss": 6.9,
+   "sev": "high"
+  },
+  {
    "id": "CVE-2026-156441",
    "date": "2026-12-23",
    "src": "CISA",
@@ -17,17 +80,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156441",
    "kev": true,
-   "epss": 0.0162,
+   "epss": 0.0303,
    "cvss": 9.1,
-   "sev": "critical",
-   "news": [
-    {
-     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-     "source": "SecurityWeek",
-     "date": "2026-12-24T12:34:14+00:00"
-    }
-   ]
+   "sev": "critical"
   },
   {
    "id": "CVE-2026-125615",
@@ -67,17 +122,9 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-156442",
    "kev": true,
-   "epss": 0.0114,
+   "epss": 0.0217,
    "cvss": 7.7,
-   "sev": "high",
-   "news": [
-    {
-     "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
-     "url": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
-     "source": "SecurityWeek",
-     "date": "2026-12-24T12:34:14+00:00"
-    }
-   ]
+   "sev": "high"
   },
   {
    "id": "CVE-2026-144980",
@@ -1183,7 +1230,15 @@
    "kev": true,
    "epss": 0.3738,
    "cvss": 9.3,
-   "sev": "critical"
+   "sev": "critical",
+   "news": [
+    {
+     "title": "Microsoft to disable Exchange Online basic auth by default in January",
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+     "source": "BleepingComputer",
+     "date": "2026-12-28T14:39:18+00:00"
+    }
+   ]
   },
   {
    "id": "CVE-2026-139934",
