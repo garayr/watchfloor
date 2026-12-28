@@ -2,19 +2,25 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2010,
-  "c2_servers": 1109,
+  "total_iocs": 1682,
+  "c2_servers": 669,
   "families": [
    {
     "name": "Mirai",
-    "iocs": 120,
-    "c2": 11,
+    "iocs": 180,
+    "c2": 14,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
+    "name": "Vidar",
+    "iocs": 98,
+    "c2": 98,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
     "name": "Unknown Loader",
-    "iocs": 101,
-    "c2": 13,
+    "iocs": 91,
+    "c2": 12,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
@@ -25,13 +31,13 @@
    },
    {
     "name": "Mozi",
-    "iocs": 53,
+    "iocs": 58,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "ClearFake",
-    "iocs": 45,
+    "iocs": 47,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
@@ -42,66 +48,60 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
    },
    {
+    "name": "Remcos",
+    "iocs": 28,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.remcos"
+   },
+   {
     "name": "AMOS",
-    "iocs": 21,
+    "iocs": 27,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
-    "name": "Vidar",
-    "iocs": 12,
-    "c2": 12,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "VShell",
-    "iocs": 11,
-    "c2": 11,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
-   },
-   {
-    "name": "Cobalt Strike",
-    "iocs": 10,
-    "c2": 10,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+    "name": "Unknown Stealer",
+    "iocs": 15,
+    "c2": 1,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 983,
+  "online": 914,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 837
+    "count": 737
    },
    {
     "name": "github",
-    "count": 730
+    "count": 675
    },
    {
     "name": "PolinRider",
-    "count": 691
+    "count": 643
    },
    {
     "name": "js",
-    "count": 685
+    "count": 634
    },
    {
     "name": "TxDataHiding",
-    "count": 568
+    "count": 456
    },
    {
     "name": "VSCode",
-    "count": 123
+    "count": 187
    },
    {
     "name": "elf",
-    "count": 77
+    "count": 123
    },
    {
-    "name": "arm",
-    "count": 58
+    "name": "Mozi",
+    "count": 53
    }
   ]
  },
@@ -212,6 +212,206 @@
  ],
  "pulses": [
   {
+   "name": "Coruna iPhone Exploit Kit Found on Website Delivering ClickFix Windows Malware",
+   "summary": "A compromised website simultaneously hosted the Coruna iPhone exploit kit and a fake Cloudflare verification page targeting Windows systems. The iPhone exploit can compromise vulnerable iOS devices running versions 13.0…",
+   "date": "2026-12-28T08:42:10+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Coruna"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "coruna",
+    "powershell infection",
+    "ios",
+    "process injection",
+    "iphone exploit",
+    "clickfix"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b3220e24a6908f65714b7e4"
+  },
+  {
+   "name": "An almost complete Lazarus attack chain: new Sideloading, rewritten BLINDINGCAN, & Plugins",
+   "summary": "In November 2026, a Lazarus intrusion on a machine in Japan revealed an extensive operational toolchain including service-hosted stagers, an entirely rewritten BLINDINGCAN backdoor, proxy-DLL loaders, and collection…",
+   "date": "2026-12-28T08:39:45+00:00",
+   "author": "AlienVault",
+   "adversary": "Lazarus",
+   "malware": [
+    "BLINDINGCAN - S0520",
+    "ChromElevator"
+   ],
+   "countries": [
+    "Japan",
+    "Philippines"
+   ],
+   "industries": [],
+   "tags": [
+    "blindingcan",
+    "keylogger",
+    "browser-credential-theft",
+    "indirect-system-calls",
+    "chromelevator",
+    "chacha20-encryption"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b3220516c9de152452d65ac"
+  },
+  {
+   "name": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
+   "summary": "Between March and June 2026, UAC-0184 consistently deployed Remcos RAT through HijackLoader. Two campaigns in December 2026 introduced a new Rust-based remote access tool dubbed ZR Agent, featuring 36 commands including…",
+   "date": "2026-12-28T08:37:46+00:00",
+   "author": "AlienVault",
+   "adversary": "UAC-0184",
+   "malware": [
+    "Remcos",
+    "HijackLoader",
+    "ZR Agent"
+   ],
+   "countries": [
+    "Ukraine"
+   ],
+   "industries": [
+    "Government",
+    "Defense"
+   ],
+   "tags": [
+    "ukraine targeting",
+    "zr agent",
+    "uac-0184",
+    "rust rat",
+    "hijackloader",
+    "qt sideloading"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b321fdaa14489b19e278308"
+  },
+  {
+   "name": "PartyLine – The card-skimming crew behind PaperCut",
+   "summary": "A sophisticated card-skimming operation compromised over 300 payment pages across eight countries, targeting portals for parking fines, utility bills, property taxes, social security, and retail platforms. The…",
+   "date": "2026-12-28T08:36:16+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "PaperCut",
+    "ChatSDK"
+   ],
+   "countries": [
+    "United States of America",
+    "Australia",
+    "Canada",
+    "Colombia",
+    "Costa Rica",
+    "El Salvador"
+   ],
+   "industries": [
+    "Government",
+    "Media",
+    "Retail",
+    "Transportation",
+    "Hospitality"
+   ],
+   "tags": [
+    "papercut",
+    "jsdelivr",
+    "chatsdk",
+    "government-portals",
+    "webrtc",
+    "payment-pages"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b321f8003c57ed328003c0d"
+  },
+  {
+   "name": "One Exploit, Many Actors: Inside the First 34 Hours of CVE-2026-142748 Attacks on IIS",
+   "summary": "CVE-2026-142748 enables unauthenticated remote code execution on IIS servers hosting ASP.NET Framework applications through a cookieless session token combined with path traversal. Microsoft patched the vulnerability on…",
+   "date": "2026-12-25T14:32:47+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "NemesIIS",
+    "IISniper",
+    "FleetAgent V8",
+    "FinalNimAgent",
+    "S4BI",
+    "SweetPotato"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "cve-2026-142748",
+    "artex platform",
+    "machinekey harvesting",
+    "privilege escalation",
+    "iisniper",
+    "fleetagent v8"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2e7e8fd12a4d200da6e12c"
+  },
+  {
+   "name": "How attackers use AI in attacks on Russian companies",
+   "summary": "This analysis examines the growing use of artificial intelligence by threat actors targeting Russian organizations. Attackers leverage large language models and autonomous AI agents to automate reconnaissance…",
+   "date": "2026-12-25T14:29:58+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "ARTEX",
+    "Cairn",
+    "BusySnake Stealer",
+    "Amnesia HVNC",
+    "AmnesiaGoRAT",
+    "HealthModule"
+   ],
+   "countries": [],
+   "industries": [
+    "Transportation",
+    "Education",
+    "Retail",
+    "Technology",
+    "Manufacturing",
+    "Media"
+   ],
+   "tags": [
+    "nemesiis vulnerability",
+    "cve-2026-142748",
+    "cairn",
+    "autonomous agents",
+    "busysnake stealer",
+    "amnesiagorat"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2e7de6878d809ed0c2ce0e"
+  },
+  {
+   "name": "Cargo Hijack: Three-Pronged Attack on European Logistics",
+   "summary": "An active campaign targets European freight and logistics organizations through three parallel attack vectors: Android spyware, Windows malware, and live phishing. The operation distributes CorpMDM Android spyware via…",
+   "date": "2026-12-24T20:29:21+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "CorpMDM",
+    "PavinLoader",
+    "GGOL"
+   ],
+   "countries": [
+    "Bosnia and Herzegovina",
+    "Croatia",
+    "Hungary",
+    "Russian Federation",
+    "Serbia",
+    "Slovenia"
+   ],
+   "industries": [
+    "Transportation"
+   ],
+   "tags": [
+    "logistics targeting",
+    "call forwarding",
+    "pavinloader",
+    "european freight",
+    "android spyware",
+    "ggol"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2d80a1a59087de17962aaf"
+  },
+  {
    "name": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
    "summary": "Two malicious releases of the PyPI package pyxcp were published in December 2026, compromising a Python implementation of the Universal Measurement and Calibration Protocol used in automotive and embedded systems. The…",
    "date": "2026-12-24T12:08:40+00:00",
@@ -303,25 +503,6 @@
    "url": "https://otx.alienvault.com/pulse/6b2ce4f5356dad5041c09200"
   },
   {
-   "name": "6 Malicious Chrome Extensions Pose as Rust Game Companions to Steal Steam Sessions",
-   "summary": "Socket's Threat Research Team discovered six malicious Chrome extensions targeting players of the popular Steam game Rust. These extensions masquerade as companion tools for the game but actually steal Steam session…",
-   "date": "2026-12-24T03:13:18+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [
-    "Technology"
-   ],
-   "tags": [
-    "credential harvesting",
-    "rust game",
-    "browser extension",
-    "cookie stealing"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2c8dce26d670e714341255"
-  },
-  {
    "name": "AI Offensive Frameworks Target SE Asia Payments",
    "summary": "Analysis identified 72 servers hosting AI-driven offensive framework files with exposed directory listings on the internet. Twenty-seven distinct framework labels were found, with Hermes Agent appearing most frequently…",
    "date": "2026-12-23T22:44:28+00:00",
@@ -354,160 +535,13 @@
     "reconnaissance"
    ],
    "url": "https://otx.alienvault.com/pulse/6b2c4eccee8b799231bde797"
-  },
-  {
-   "name": "One iPhone Exploit Service, Many Customers: Active Victims by Channel (AH-GL-2026-008)",
-   "summary": "An iPhone exploit kit delivery service has been identified operating across 1,167 websites. The service allows customers to embed a single line of code on websites that checks if visitors use vulnerable iPhone iOS…",
-   "date": "2026-12-23T18:31:57+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [
-    "United States of America",
-    "Brazil",
-    "British Indian Ocean Territory",
-    "China",
-    "Denmark",
-    "France"
-   ],
-   "industries": [
-    "Government",
-    "Healthcare",
-    "Manufacturing",
-    "Media",
-    "Energy",
-    "Technology"
-   ],
-   "tags": [
-    "exploit kit",
-    "channel-based tracking",
-    "website compromise",
-    "iphone exploit",
-    "ios 18 vulnerability"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2c139d5913b8900abf60d9"
-  },
-  {
-   "name": "Anatomy of a Linux Kill-Chain: Phantom Droppers, Rootkits, and the Criticality of Ecosystem-Wide Incident Response",
-   "summary": "Following the remediation of a noisy XMRig cryptomining operation, threat actors pivoted to launch a sophisticated second-wave attack through a trusted third-party ecosystem. The attackers deployed a multi-stage…",
-   "date": "2026-12-23T14:09:50+00:00",
-   "author": "AlienVault",
-   "adversary": "TeamTNT",
-   "malware": [
-    "XMRig",
-    "Phantom Dropper"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "fileless execution",
-    "ssh credential theft",
-    "process injection",
-    "pam hooking",
-    "xmrig",
-    "timestomping"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2bd62ef3e54746f9fd1347"
-  },
-  {
-   "name": "Game Download Malware: Russian-language operator leverages Agentic Offensive Framework to swap downloads on ROM, game-mod, and software sites for malware",
-   "summary": "A Russian-language operator exploited the Agentic Offensive Framework, specifically PentestCode AI penetration-testing agent, to compromise five public download sites between October and December 2026. The attacker…",
-   "date": "2026-12-23T14:04:38+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "setup-instaler.exe",
-    "RuntimeBroker.exe"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "agentic offensive framework",
-    "russian operator",
-    "game rom sites",
-    "setup-instaler.exe",
-    "cve-2026-125812",
-    "sql injection"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2bd4f6849d2ae59c84a6a7"
-  },
-  {
-   "name": "Inside the Verus-Ethereum bridge exploit",
-   "summary": "On 23 July 2026, the Verus-Ethereum bridge lost approximately $7.32-$7.54 million through a cross-chain exploit exploiting parser inconsistencies between implementations. The attacker leveraged how Verus and Ethereum…",
-   "date": "2026-12-23T14:03:37+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "notarization attack",
-    "cross-chain bridge",
-    "state root mismatch",
-    "parser inconsistency",
-    "verus-ethereum",
-    "smart contract exploit"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2bd4b9e820918fe91df81a"
-  },
-  {
-   "name": "Inside Demon Cookies, a New Microsoft 365 AiTM Phishing Kit",
-   "summary": "A Microsoft 365 phishing campaign disguised as an Adobe Sign request led to the discovery of Demon Cookies, a previously unreported adversary-in-the-middle phishing kit version 3.5.9. The attack began with emails…",
-   "date": "2026-12-23T09:47:41+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Demon Cookies",
-    "DEBULL",
-    "JIVS",
-    "Greatness"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "browser-based verification",
-    "greatness",
-    "microsoft 365",
-    "adobe sign lure",
-    "credential harvesting",
-    "demon cookies"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2b98bd90b4a9370a412b86"
-  },
-  {
-   "name": "182 Banks, 38 Crypto Platforms, One Toolkit: The Godfather Tech Android Fraud Arsenal",
-   "summary": "An exposed development folder revealed the operations of Godfather Tech, a Telegram-based seller distributing Android remote-access trojans derived from the Flying Eagle codebase. The toolkit targets 182 banks across 56…",
-   "date": "2026-11-26T18:54:41+00:00",
-   "author": "AlienVault",
-   "adversary": "Godfather Tech",
-   "malware": [
-    "Flying Eagle",
-    "Octopus Goes Overseas",
-    "Galaxy V6",
-    "FinFisher - S0182",
-    "FinSpy",
-    "PandaV7"
-   ],
-   "countries": [],
-   "industries": [
-    "Finance"
-   ],
-   "tags": [
-    "octopus goes overseas",
-    "galaxy v6",
-    "chinese-speaking threat",
-    "banking trojan",
-    "pandav7",
-    "telegram distribution"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b0880718d39da854175cfda"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-28T02:06:52+00:00",
-  "sans": "2026-12-28T02:06:52+00:00",
-  "otx": "2026-12-28T02:06:52+00:00",
-  "urlhaus": "2026-12-28T02:06:52+00:00"
+  "threatfox": "2026-12-28T09:43:51+00:00",
+  "sans": "2026-12-28T09:43:51+00:00",
+  "otx": "2026-12-28T09:43:51+00:00",
+  "urlhaus": "2026-12-28T09:43:51+00:00"
  },
- "generated_at": "2026-12-28T02:06:52+00:00"
+ "generated_at": "2026-12-28T09:43:51+00:00"
 }

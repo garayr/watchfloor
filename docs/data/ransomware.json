@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T02:06:52+00:00",
+ "generated_at": "2026-12-28T09:43:51+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -10,15 +10,19 @@
   },
   {
    "name": "thegentlemen",
-   "count": 12
-  },
-  {
-   "name": "qilin",
    "count": 11
   },
   {
    "name": "gunra",
    "count": 8
+  },
+  {
+   "name": "qilin",
+   "count": 8
+  },
+  {
+   "name": "N0n",
+   "count": 7
   },
   {
    "name": "lockbit5",
@@ -31,20 +35,16 @@
   {
    "name": "Team13",
    "count": 4
-  },
-  {
-   "name": "EXFS",
-   "count": 3
   }
  ],
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 18
+   "count": 25
   },
   {
    "name": "Manufacturing",
-   "count": 18
+   "count": 17
   },
   {
    "name": "Professional Services",
@@ -52,23 +52,29 @@
   },
   {
    "name": "Education",
-   "count": 10
+   "count": 8
   },
   {
    "name": "Government & Defense",
-   "count": 8
+   "count": 7
   },
   {
    "name": "Technology",
-   "count": 8
+   "count": 7
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 40,
+   "count": 43,
    "lat": 39.0,
    "lon": -77.5
+  },
+  {
+   "code": "KR",
+   "count": 7,
+   "lat": 37.6,
+   "lon": 127.0
   },
   {
    "code": "DE",
@@ -77,28 +83,16 @@
    "lon": 8.7
   },
   {
-   "code": "KR",
-   "count": 6,
-   "lat": 37.6,
-   "lon": 127.0
-  },
-  {
-   "code": "CN",
-   "count": 4,
-   "lat": 39.9,
-   "lon": 116.4
-  },
-  {
-   "code": "TW",
-   "count": 4,
-   "lat": 25.0,
-   "lon": 121.5
-  },
-  {
    "code": "CA",
    "count": 3,
    "lat": 43.7,
    "lon": -79.4
+  },
+  {
+   "code": "CN",
+   "count": 3,
+   "lat": 39.9,
+   "lon": 116.4
   },
   {
    "code": "GB",
@@ -143,6 +137,12 @@
    "lon": 4.9
   },
   {
+   "code": "TW",
+   "count": 2,
+   "lat": 25.0,
+   "lon": 121.5
+  },
+  {
    "code": "AE",
    "count": 1,
    "lat": 24.5,
@@ -183,12 +183,6 @@
    "count": 1,
    "lat": -25.9,
    "lon": 32.6
-  },
-  {
-   "code": "NO",
-   "count": 1,
-   "lat": 59.9,
-   "lon": 10.8
   },
   {
    "code": "PH",
@@ -234,6 +228,78 @@
   }
  ],
  "victims": [
+  {
+   "victim": "GC Biopharma",
+   "group": "incransom",
+   "date": "2026-12-28T02:06:37+00:00",
+   "attack_date": "2026-12-28",
+   "country": "KR",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ=="
+  },
+  {
+   "victim": "St. Elizabeth Healthcare",
+   "group": "N0n",
+   "date": "2026-12-28T01:29:37+00:00",
+   "attack_date": "2026-12-28",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/U3QuIEVsaXphYmV0aCBIZWFsdGhjYXJlQE4wbg=="
+  },
+  {
+   "victim": "Med Center Health",
+   "group": "N0n",
+   "date": "2026-12-28T01:28:59+00:00",
+   "attack_date": "2026-12-28",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/TWVkIENlbnRlciBIZWFsdGhATjBu"
+  },
+  {
+   "victim": "CentraState Healthcare System",
+   "group": "N0n",
+   "date": "2026-12-28T01:28:21+00:00",
+   "attack_date": "2026-12-28",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2VudHJhU3RhdGUgSGVhbHRoY2FyZSBTeXN0ZW1ATjBu"
+  },
+  {
+   "victim": "Antidote Health Plan of Arizona",
+   "group": "N0n",
+   "date": "2026-12-28T01:27:43+00:00",
+   "attack_date": "2026-12-28",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QW50aWRvdGUgSGVhbHRoIFBsYW4gb2YgQXJpem9uYUBOMG4="
+  },
+  {
+   "victim": "Abbott Northwestern Hospital",
+   "group": "N0n",
+   "date": "2026-12-28T01:27:05+00:00",
+   "attack_date": "2026-12-28",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QWJib3R0IE5vcnRod2VzdGVybiBIb3NwaXRhbEBOMG4="
+  },
+  {
+   "victim": "AvMed",
+   "group": "N0n",
+   "date": "2026-12-28T01:26:25+00:00",
+   "attack_date": "2026-12-28",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QXZNZWRATjBu"
+  },
+  {
+   "victim": "Alliant Health Plans",
+   "group": "N0n",
+   "date": "2026-12-28T01:25:47+00:00",
+   "attack_date": "2026-12-28",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QWxsaWFudCBIZWFsdGggUGxhbnNATjBu"
+  },
   {
    "victim": "Craig Hospital",
    "group": "Wasp",
@@ -955,15 +1021,6 @@
    "url": "https://www.ransomware.live/id/SGFtaWx0b24gSW5zdXJhbmNlIEdyb3VwQGV2ZXJlc3Q="
   },
   {
-   "victim": "ESMT (https://www.esmt.com.tw/en)",
-   "group": "qilin",
-   "date": "2026-12-25T21:08:02+00:00",
-   "attack_date": "2026-12-25",
-   "country": "TW",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/RVNNVCAoaHR0cHM6Ly93d3cuZXNtdC5jb20udHcvZW4pQHFpbGlu"
-  },
-  {
    "victim": "Krypton Chemists",
    "group": "rhysida",
    "date": "2026-12-25T18:32:39+00:00",
@@ -1027,33 +1084,6 @@
    "url": "https://www.ransomware.live/id/QWx1bWludW0gQmxhbmtpbmcgQ29tcGFueUBxaWxpbg=="
   },
   {
-   "victim": "Avantia Labs, Inc.",
-   "group": "qilin",
-   "date": "2026-12-25T14:10:14+00:00",
-   "attack_date": "2026-12-25",
-   "country": "US",
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/QXZhbnRpYSBMYWJzLCBJbmMuQHFpbGlu"
-  },
-  {
-   "victim": "GSK InTek Co., Ltd",
-   "group": "qilin",
-   "date": "2026-12-25T14:09:19+00:00",
-   "attack_date": "2026-12-25",
-   "country": "TW",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/R1NLIEluVGVrIENvLiwgTHRkQHFpbGlu"
-  },
-  {
-   "victim": "Comcast",
-   "group": "TheCabal",
-   "date": "2026-12-25T08:29:21+00:00",
-   "attack_date": "2026-12-25",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/Q29tY2FzdEBUaGVDYWJhbA=="
-  },
-  {
    "victim": "L** T**** L**************",
    "group": "Doommageddon",
    "date": "2026-12-25T08:21:55+00:00",
@@ -1097,42 +1127,6 @@
    "country": "US",
    "sector": "Transportation",
    "url": "https://www.ransomware.live/id/Q1NYIEdyb3VwQFdoaXRlYXJtb3I="
-  },
-  {
-   "victim": "YONGLI Belting",
-   "group": "thegentlemen",
-   "date": "2026-12-25T00:00:00+00:00",
-   "attack_date": "2026-12-25",
-   "country": "CN",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/WU9OR0xJIEJlbHRpbmdAdGhlZ2VudGxlbWVu"
-  },
-  {
-   "victim": "AAR CORP",
-   "group": "Falcon",
-   "date": "2026-12-24T23:22:42+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/QUFSIENPUlBARmFsY29u"
-  },
-  {
-   "victim": "Erotikk1.no",
-   "group": "Whitearmor",
-   "date": "2026-12-24T21:04:01+00:00",
-   "attack_date": "2026-12-24",
-   "country": "NO",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg=="
-  },
-  {
-   "victim": "DeQueen Public School",
-   "group": "interlock",
-   "date": "2026-12-24T18:10:58+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/RGVRdWVlbiBQdWJsaWMgU2Nob29sQGludGVybG9jaw=="
   }
  ]
 }
