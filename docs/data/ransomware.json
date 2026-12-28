@@ -1,12 +1,16 @@
 {
- "generated_at": "2026-12-27T22:10:44+00:00",
+ "generated_at": "2026-12-28T02:06:52+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
  "by_group": [
   {
+   "name": "Wasp",
+   "count": 14
+  },
+  {
    "name": "thegentlemen",
-   "count": 13
+   "count": 12
   },
   {
    "name": "qilin",
@@ -22,45 +26,41 @@
   },
   {
    "name": "rhysida",
-   "count": 7
-  },
-  {
-   "name": "Redwire",
    "count": 6
-  },
-  {
-   "name": "Booba Project",
-   "count": 4
   },
   {
    "name": "Team13",
    "count": 4
+  },
+  {
+   "name": "EXFS",
+   "count": 3
   }
  ],
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 20
+   "count": 18
   },
   {
    "name": "Manufacturing",
-   "count": 19
+   "count": 18
   },
   {
    "name": "Professional Services",
-   "count": 11
+   "count": 12
   },
   {
    "name": "Education",
    "count": 10
   },
   {
-   "name": "Technology",
-   "count": 9
+   "name": "Government & Defense",
+   "count": 8
   },
   {
-   "name": "Retail & E-Commerce",
-   "count": 6
+   "name": "Technology",
+   "count": 8
   }
  ],
  "by_country": [
@@ -95,6 +95,12 @@
    "lon": 121.5
   },
   {
+   "code": "CA",
+   "count": 3,
+   "lat": 43.7,
+   "lon": -79.4
+  },
+  {
    "code": "GB",
    "count": 3,
    "lat": 51.5,
@@ -107,16 +113,16 @@
    "lon": 72.9
   },
   {
-   "code": "NL",
-   "count": 3,
-   "lat": 52.4,
-   "lon": 4.9
-  },
-  {
    "code": "AU",
    "count": 2,
    "lat": -33.9,
    "lon": 151.2
+  },
+  {
+   "code": "FR",
+   "count": 2,
+   "lat": 48.9,
+   "lon": 2.35
   },
   {
    "code": "HK",
@@ -125,16 +131,16 @@
    "lon": 114.2
   },
   {
-   "code": "ID",
-   "count": 2,
-   "lat": -6.2,
-   "lon": 106.8
-  },
-  {
    "code": "NG",
    "count": 2,
    "lat": 6.5,
    "lon": 3.4
+  },
+  {
+   "code": "NL",
+   "count": 2,
+   "lat": 52.4,
+   "lon": 4.9
   },
   {
    "code": "AE",
@@ -149,10 +155,10 @@
    "lon": -46.6
   },
   {
-   "code": "CA",
+   "code": "CH",
    "count": 1,
-   "lat": 43.7,
-   "lon": -79.4
+   "lat": 46.9,
+   "lon": 7.4
   },
   {
    "code": "CZ",
@@ -161,22 +167,16 @@
    "lon": 14.4
   },
   {
-   "code": "FR",
-   "count": 1,
-   "lat": 48.9,
-   "lon": 2.35
-  },
-  {
    "code": "IL",
    "count": 1,
    "lat": 32.1,
    "lon": 34.8
   },
   {
-   "code": "LU",
+   "code": "IT",
    "count": 1,
-   "lat": 49.6,
-   "lon": 6.1
+   "lat": 41.9,
+   "lon": 12.5
   },
   {
    "code": "MZ",
@@ -234,6 +234,141 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Craig Hospital",
+   "group": "Wasp",
+   "date": "2026-12-27T21:11:52+00:00",
+   "attack_date": "2026-12-25",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q3JhaWcgSG9zcGl0YWxAV2FzcA=="
+  },
+  {
+   "victim": "Spectrum Insurance Group",
+   "group": "Wasp",
+   "date": "2026-12-27T21:11:29+00:00",
+   "attack_date": "2026-12-25",
+   "country": "US",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/U3BlY3RydW0gSW5zdXJhbmNlIEdyb3VwQFdhc3A="
+  },
+  {
+   "victim": "Care New England Health System",
+   "group": "Wasp",
+   "date": "2026-12-27T21:11:06+00:00",
+   "attack_date": "2026-12-25",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2FyZSBOZXcgRW5nbGFuZCBIZWFsdGggU3lzdGVtQFdhc3A="
+  },
+  {
+   "victim": "Franklin County Municipal Court Clerk",
+   "group": "Wasp",
+   "date": "2026-12-27T21:10:43+00:00",
+   "attack_date": "2026-12-25",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/RnJhbmtsaW4gQ291bnR5IE11bmljaXBhbCBDb3VydCBDbGVya0BXYXNw"
+  },
+  {
+   "victim": "City of Waterloo",
+   "group": "Wasp",
+   "date": "2026-12-27T21:10:21+00:00",
+   "attack_date": "2026-12-25",
+   "country": "CA",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/Q2l0eSBvZiBXYXRlcmxvb0BXYXNw"
+  },
+  {
+   "victim": "Washoe County",
+   "group": "Wasp",
+   "date": "2026-12-27T21:09:58+00:00",
+   "attack_date": "2026-12-25",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/V2FzaG9lIENvdW50eUBXYXNw"
+  },
+  {
+   "victim": "XEFI Grand Lyon SAS",
+   "group": "Wasp",
+   "date": "2026-12-27T21:09:36+00:00",
+   "attack_date": "2026-12-26",
+   "country": "FR",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/WEVGSSBHcmFuZCBMeW9uIFNBU0BXYXNw"
+  },
+  {
+   "victim": "Montgomery County",
+   "group": "Wasp",
+   "date": "2026-12-27T21:09:01+00:00",
+   "attack_date": "2026-12-26",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/TW9udGdvbWVyeSBDb3VudHlAV2FzcA=="
+  },
+  {
+   "victim": "Circle Health Group",
+   "group": "Wasp",
+   "date": "2026-12-27T21:08:26+00:00",
+   "attack_date": "2026-12-26",
+   "country": "GB",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2lyY2xlIEhlYWx0aCBHcm91cEBXYXNw"
+  },
+  {
+   "victim": "Il Sole 24 Ore",
+   "group": "Wasp",
+   "date": "2026-12-27T21:07:51+00:00",
+   "attack_date": "2026-12-27",
+   "country": "IT",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/SWwgU29sZSAyNCBPcmVAV2FzcA=="
+  },
+  {
+   "victim": "Tennessee Aquarium",
+   "group": "Wasp",
+   "date": "2026-12-27T21:07:14+00:00",
+   "attack_date": "2026-12-27",
+   "country": "US",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/VGVubmVzc2VlIEFxdWFyaXVtQFdhc3A="
+  },
+  {
+   "victim": "Workers Compensation Board of Manitoba",
+   "group": "Wasp",
+   "date": "2026-12-27T21:06:37+00:00",
+   "attack_date": "2026-12-27",
+   "country": "CA",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA=="
+  },
+  {
+   "victim": "Planned Parenthood of Indiana and Kentucky",
+   "group": "Wasp",
+   "date": "2026-12-27T21:06:01+00:00",
+   "attack_date": "2026-12-27",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/UGxhbm5lZCBQYXJlbnRob29kIG9mIEluZGlhbmEgYW5kIEtlbnR1Y2t5QFdhc3A="
+  },
+  {
+   "victim": "Ville de Lausanne",
+   "group": "Wasp",
+   "date": "2026-12-27T21:05:25+00:00",
+   "attack_date": "2026-12-27",
+   "country": "CH",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/VmlsbGUgZGUgTGF1c2FubmVAV2FzcA=="
+  },
+  {
+   "victim": "All K Dental Group of Menifee",
+   "group": "bravox",
+   "date": "2026-12-27T18:45:00+00:00",
+   "attack_date": "2026-12-27",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QWxsIEsgRGVudGFsIEdyb3VwIG9mIE1lbmlmZWVAYnJhdm94"
+  },
   {
    "victim": "Bedford Swan Hotel and Thermal Spa",
    "group": "rhysida",
@@ -892,15 +1027,6 @@
    "url": "https://www.ransomware.live/id/QWx1bWludW0gQmxhbmtpbmcgQ29tcGFueUBxaWxpbg=="
   },
   {
-   "victim": "DA Services",
-   "group": "thegentlemen",
-   "date": "2026-12-25T14:10:24+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/REEgU2VydmljZXNAdGhlZ2VudGxlbWVu"
-  },
-  {
    "victim": "Avantia Labs, Inc.",
    "group": "qilin",
    "date": "2026-12-25T14:10:14+00:00",
@@ -982,15 +1108,6 @@
    "url": "https://www.ransomware.live/id/WU9OR0xJIEJlbHRpbmdAdGhlZ2VudGxlbWVu"
   },
   {
-   "victim": "UniNet",
-   "group": "Vexy Ransomware",
-   "date": "2026-12-24T23:29:25+00:00",
-   "attack_date": "2026-12-24",
-   "country": "ID",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/VW5pTmV0QFZleHkgUmFuc29td2FyZQ=="
-  },
-  {
    "victim": "AAR CORP",
    "group": "Falcon",
    "date": "2026-12-24T23:22:42+00:00",
@@ -1009,15 +1126,6 @@
    "url": "https://www.ransomware.live/id/RXJvdGlrazEubm9AV2hpdGVhcm1vcg=="
   },
   {
-   "victim": "TUS Network",
-   "group": "Vexy Ransomware",
-   "date": "2026-12-24T18:31:41+00:00",
-   "attack_date": "2026-12-24",
-   "country": "ID",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/VFVTIE5ldHdvcmtAVmV4eSBSYW5zb213YXJl"
-  },
-  {
    "victim": "DeQueen Public School",
    "group": "interlock",
    "date": "2026-12-24T18:10:58+00:00",
@@ -1025,114 +1133,6 @@
    "country": "US",
    "sector": "Education",
    "url": "https://www.ransomware.live/id/RGVRdWVlbiBQdWJsaWMgU2Nob29sQGludGVybG9jaw=="
-  },
-  {
-   "victim": "Conduent Incorporated",
-   "group": "Falcon",
-   "date": "2026-12-24T17:22:03+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Q29uZHVlbnQgSW5jb3Jwb3JhdGVkQEZhbGNvbg=="
-  },
-  {
-   "victim": "R...",
-   "group": "SilentRansomGroup",
-   "date": "2026-12-24T16:48:21+00:00",
-   "attack_date": "2026-12-24",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/Ui4uLkBTaWxlbnRSYW5zb21Hcm91cA=="
-  },
-  {
-   "victim": "Premier Inc",
-   "group": "Redwire",
-   "date": "2026-12-24T16:32:57+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/UHJlbWllciBJbmNAUmVkd2lyZQ=="
-  },
-  {
-   "victim": "Regence",
-   "group": "Redwire",
-   "date": "2026-12-24T16:32:13+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/UmVnZW5jZUBSZWR3aXJl"
-  },
-  {
-   "victim": "Intermountain Health",
-   "group": "Redwire",
-   "date": "2026-12-24T16:31:28+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/SW50ZXJtb3VudGFpbiBIZWFsdGhAUmVkd2lyZQ=="
-  },
-  {
-   "victim": "GKSS Limited",
-   "group": "interlock",
-   "date": "2026-12-24T15:10:29+00:00",
-   "attack_date": "2026-12-24",
-   "country": "GB",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/R0tTUyBMaW1pdGVkQGludGVybG9jaw=="
-  },
-  {
-   "victim": "Event USA",
-   "group": "incransom",
-   "date": "2026-12-24T15:09:50+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Hospitality",
-   "url": "https://www.ransomware.live/id/RXZlbnQgVVNBQGluY3JhbnNvbQ=="
-  },
-  {
-   "victim": "Access Health Louisiana",
-   "group": "Booba Project",
-   "date": "2026-12-24T14:52:09+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/QWNjZXNzIEhlYWx0aCBMb3Vpc2lhbmFAQm9vYmEgUHJvamVjdA=="
-  },
-  {
-   "victim": "Eye Associates",
-   "group": "Booba Project",
-   "date": "2026-12-24T14:51:28+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/RXllIEFzc29jaWF0ZXNAQm9vYmEgUHJvamVjdA=="
-  },
-  {
-   "victim": "Lelie zorggroep",
-   "group": "Booba Project",
-   "date": "2026-12-24T14:51:07+00:00",
-   "attack_date": "2026-12-24",
-   "country": "NL",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/TGVsaWUgem9yZ2dyb2VwQEJvb2JhIFByb2plY3Q="
-  },
-  {
-   "victim": "Liewen Dobaussen",
-   "group": "Booba Project",
-   "date": "2026-12-24T14:50:46+00:00",
-   "attack_date": "2026-12-24",
-   "country": "LU",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/TGlld2VuIERvYmF1c3NlbkBCb29iYSBQcm9qZWN0"
-  },
-  {
-   "victim": "University Hospitals Health System",
-   "group": "rhysida",
-   "date": "2026-12-24T13:12:26+00:00",
-   "attack_date": "2026-12-24",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/VW5pdmVyc2l0eSBIb3NwaXRhbHMgSGVhbHRoIFN5c3RlbUByaHlzaWRh"
   }
  ]
 }
