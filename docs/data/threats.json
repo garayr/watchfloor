@@ -2,50 +2,44 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1332,
-  "c2_servers": 570,
+  "total_iocs": 1008,
+  "c2_servers": 431,
   "families": [
    {
     "name": "Mozi",
-    "iocs": 88,
-    "c2": 2,
+    "iocs": 84,
+    "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
-    "name": "Unknown Loader",
-    "iocs": 88,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
-   },
-   {
     "name": "Mirai",
-    "iocs": 68,
-    "c2": 6,
+    "iocs": 52,
+    "c2": 10,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
-    "name": "AdaptixC2",
-    "iocs": 65,
-    "c2": 59,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.adaptix_c2"
-   },
-   {
     "name": "ClearFake",
-    "iocs": 48,
+    "iocs": 47,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
     "name": "Vidar",
-    "iocs": 45,
-    "c2": 44,
+    "iocs": 46,
+    "c2": 45,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
-    "name": "Cobalt Strike",
+    "name": "Unknown Loader",
+    "iocs": 37,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+   },
+   {
+    "name": "magecart",
     "iocs": 28,
-    "c2": 28,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.magecart"
    },
    {
     "name": "PureRAT",
@@ -54,68 +48,147 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat"
    },
    {
+    "name": "Unknown Stealer",
+    "iocs": 26,
+    "c2": 9,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
+   {
     "name": "AMOS",
     "iocs": 25,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
-    "name": "Unknown Stealer",
-    "iocs": 23,
-    "c2": 8,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+    "name": "Cobalt Strike",
+    "iocs": 21,
+    "c2": 21,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 895,
+  "online": 989,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 558
-   },
-   {
-    "name": "github",
-    "count": 530
+    "count": 926
    },
    {
     "name": "PolinRider",
-    "count": 528
+    "count": 895
    },
    {
-    "name": "TxDataHiding",
-    "count": 528
+    "name": "github",
+    "count": 895
    },
    {
     "name": "js",
-    "count": 528
+    "count": 877
    },
    {
-    "name": "CoinMiner",
-    "count": 213
+    "name": "TxDataHiding",
+    "count": 761
    },
    {
-    "name": "lnk",
-    "count": 174
+    "name": "VSCode",
+    "count": 134
    },
    {
     "name": "elf",
-    "count": 94
+    "count": 39
+   },
+   {
+    "name": "ua-wget",
+    "count": 22
    }
   ]
  },
  "ports": [
   {
-   "port": 0,
+   "port": 443,
+   "service": "Web (HTTPS)",
+   "records": 480328,
+   "targets": 271,
+   "sources": 9744
+  },
+  {
+   "port": 2222,
    "service": null,
-   "records": 53,
-   "targets": 2,
-   "sources": 45
+   "records": 230905,
+   "targets": 261,
+   "sources": 5883
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 205885,
+   "targets": 275,
+   "sources": 4296
+  },
+  {
+   "port": 22,
+   "service": "SSH",
+   "records": 172538,
+   "targets": 285,
+   "sources": 6903
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 145245,
+   "targets": 275,
+   "sources": 5534
+  },
+  {
+   "port": 16767,
+   "service": null,
+   "records": 58802,
+   "targets": 18,
+   "sources": 2573
+  },
+  {
+   "port": 53055,
+   "service": null,
+   "records": 54302,
+   "targets": 15,
+   "sources": 987
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 37817,
+   "targets": 275,
+   "sources": 3587
+  },
+  {
+   "port": 137,
+   "service": null,
+   "records": 35170,
+   "targets": 188,
+   "sources": 308
+  },
+  {
+   "port": 2323,
+   "service": "Telnet (alt)",
+   "records": 34274,
+   "targets": 239,
+   "sources": 845
   }
  ],
  "ports_date": "2026-12-29",
  "diary": [
+  {
+   "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33660",
+   "date": "2026-12-29T15:39:31+00:00"
+  },
+  {
+   "title": "Scan or Attack? 51 ToolShell Requests Hit My Honeypot [Guest Diary], (Tue, Dec 29th)",
+   "url": "https://isc.sans.edu/diary/rss/33658",
+   "date": "2026-12-29T11:22:43+00:00"
+  },
   {
    "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
    "url": "https://isc.sans.edu/diary/rss/33656",
@@ -135,19 +208,77 @@
    "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
    "url": "https://isc.sans.edu/diary/rss/33652",
    "date": "2026-12-23T02:00:02+00:00"
-  },
-  {
-   "title": "1.1.1.1 Leaves Belgium: What About Your IoT Devices?, (Tue, Dec 22nd)",
-   "url": "https://isc.sans.edu/diary/rss/33648",
-   "date": "2026-12-22T06:48:16+00:00"
-  },
-  {
-   "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
-   "url": "https://isc.sans.edu/diary/rss/33646",
-   "date": "2026-12-22T02:00:02+00:00"
   }
  ],
  "pulses": [
+  {
+   "name": "Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure",
+   "summary": "On 28 December 2026, a security incident was confirmed affecting Ansible Galaxy, the public registry for Ansible collections and roles. The platform has been offline since 26 December following attack activity that…",
+   "date": "2026-12-29T11:17:17+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Technology"
+   ],
+   "tags": [
+    "ansible galaxy",
+    "credential theft",
+    "code execution",
+    "registry compromise",
+    "import worker exploitation",
+    "oauth tokens"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b3396bdb1e307c424443130"
+  },
+  {
+   "name": "Abuse With RMMs: The Needle in a Haystack",
+   "summary": "Attackers across financially motivated cybercrime and espionage campaigns are deploying legitimate remote monitoring and management (RMM) clients to gain control equivalent to remote access trojans. These signed…",
+   "date": "2026-12-28T17:24:15+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Digger",
+    "Godzilla"
+   ],
+   "countries": [],
+   "industries": [
+    "Government"
+   ],
+   "tags": [
+    "godzilla",
+    "living-off-the-land",
+    "digger",
+    "digger rat",
+    "web shells",
+    "screenconnect"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b329b3f2f81a0597a0a56fe"
+  },
+  {
+   "name": "How we traced an AWS intrusion to three hosts",
+   "summary": "Elastic Threat Command investigated a CyberStrikeAI-assisted intrusion into AWS originating from IP address 43.240.29.11, a SonderCloud VPS in Hong Kong. Through analysis of historical service banners, SSH host keys…",
+   "date": "2026-12-28T17:22:00+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "CyberStrikeAI",
+    "ARTEX",
+    "PentAGI"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "ec2 enumeration",
+    "cloud infrastructure",
+    "pentagi",
+    "ai offensive security",
+    "aws intrusion",
+    "hong kong vps"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b329ab85377c542af2dc3f3"
+  },
   {
    "name": "AmcaStealer Analysis: Chrome App-Bound Encryption Bypass",
    "summary": "AmcaStealer is a Windows information stealer first observed in December 2026, built on Electron and disguised as a Microsoft system service. Developed by a Turkish-speaking actor using the alias Jayoraxed, it employs a…",
@@ -381,96 +512,13 @@
     "amnesiagorat"
    ],
    "url": "https://otx.alienvault.com/pulse/6b2e7de6878d809ed0c2ce0e"
-  },
-  {
-   "name": "Cargo Hijack: Three-Pronged Attack on European Logistics",
-   "summary": "An active campaign targets European freight and logistics organizations through three parallel attack vectors: Android spyware, Windows malware, and live phishing. The operation distributes CorpMDM Android spyware via…",
-   "date": "2026-12-24T20:29:21+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "CorpMDM",
-    "PavinLoader",
-    "GGOL"
-   ],
-   "countries": [
-    "Bosnia and Herzegovina",
-    "Croatia",
-    "Hungary",
-    "Russian Federation",
-    "Serbia",
-    "Slovenia"
-   ],
-   "industries": [
-    "Transportation"
-   ],
-   "tags": [
-    "logistics targeting",
-    "call forwarding",
-    "pavinloader",
-    "european freight",
-    "android spyware",
-    "ggol"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2d80a1a59087de17962aaf"
-  },
-  {
-   "name": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
-   "summary": "Two malicious releases of the PyPI package pyxcp were published in December 2026, compromising a Python implementation of the Universal Measurement and Calibration Protocol used in automotive and embedded systems. The…",
-   "date": "2026-12-24T12:08:40+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "UCX",
-    "MimoSplice"
-   ],
-   "countries": [],
-   "industries": [
-    "Automotive"
-   ],
-   "tags": [
-    "ucx loader",
-    "pypi poisoning",
-    "oidc abuse",
-    "mimosplice",
-    "supply chain attack",
-    "ci/cd abuse"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2d0b48932fb210cdecf8a4"
-  },
-  {
-   "name": "Operator mass-exploits WordPress file-upload plugins from a university firewall",
-   "summary": "An operator conducted a mass WordPress exploitation campaign from December 12-23, 2026, using a compromised Indonesian university firewall (OPNsense on FreeBSD). The attacker deployed an extensive toolkit containing…",
-   "date": "2026-12-24T12:01:45+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Alfa Team webshell"
-   ],
-   "countries": [
-    "Ukraine"
-   ],
-   "industries": [
-    "Healthcare",
-    "Technology",
-    "Education"
-   ],
-   "tags": [
-    "opnsense firewall",
-    "indonesian university",
-    "wordpress exploitation",
-    "university firewall compromise",
-    "webshell deployment",
-    "mass scanning"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b2d09a946b7ae3a82a4d944"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-29T10:51:11+00:00",
-  "sans": "2026-12-29T10:51:11+00:00",
-  "otx": "2026-12-29T10:51:11+00:00",
-  "urlhaus": "2026-12-29T10:51:11+00:00"
+  "threatfox": "2026-12-29T18:26:41+00:00",
+  "sans": "2026-12-29T18:26:41+00:00",
+  "otx": "2026-12-29T18:26:41+00:00",
+  "urlhaus": "2026-12-29T18:26:41+00:00"
  },
- "generated_at": "2026-12-29T10:51:11+00:00"
+ "generated_at": "2026-12-29T18:26:41+00:00"
 }
