@@ -4,6 +4,14 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-29T20:36:45+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
      "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
      "source": "SecurityWeek",
@@ -128,6 +136,14 @@
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+     "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-29T19:17:32+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+     "group": "Exploited right now"
+    },
     {
      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow…",
@@ -327,25 +343,6 @@
      "date": "2026-12-28T15:47:05+00:00",
      "url": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
      "group": "Other news"
-    },
-    {
-     "title": "Anthropic removes Claude app system scanner after privacy backlash",
-     "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-28T15:23:54+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
-     "group": "Other news"
-    },
-    {
-     "title": "Microsoft to disable Exchange Online basic auth by default in January",
-     "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-28T14:39:18+00:00",
-     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-     "group": "Other news",
-     "alerts": [
-      "CVE-2026-145693"
-     ]
     }
    ]
   }

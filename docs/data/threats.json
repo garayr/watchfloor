@@ -2,106 +2,106 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1008,
-  "c2_servers": 431,
+  "total_iocs": 1659,
+  "c2_servers": 805,
   "families": [
    {
     "name": "Mozi",
-    "iocs": 84,
+    "iocs": 110,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
+    "name": "Unknown Stealer",
+    "iocs": 92,
+    "c2": 36,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+   },
+   {
     "name": "Mirai",
-    "iocs": 52,
-    "c2": 10,
+    "iocs": 59,
+    "c2": 16,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
+    "name": "Vidar",
+    "iocs": 54,
+    "c2": 50,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 47,
+    "iocs": 52,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Vidar",
-    "iocs": 46,
-    "c2": 45,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
     "name": "Unknown Loader",
-    "iocs": 37,
+    "iocs": 50,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
-    "name": "magecart",
-    "iocs": 28,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.magecart"
-   },
-   {
-    "name": "PureRAT",
-    "iocs": 27,
-    "c2": 27,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat"
-   },
-   {
-    "name": "Unknown Stealer",
-    "iocs": 26,
-    "c2": 9,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
-   },
-   {
-    "name": "AMOS",
-    "iocs": 25,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+    "name": "SNOWLIGHT",
+    "iocs": 49,
+    "c2": 49,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.snowlight"
    },
    {
     "name": "Cobalt Strike",
-    "iocs": 21,
-    "c2": 21,
+    "iocs": 46,
+    "c2": 46,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
+   },
+   {
+    "name": "SoWaT",
+    "iocs": 33,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.sowat"
+   },
+   {
+    "name": "AMOS",
+    "iocs": 27,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 989,
+  "online": 983,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 926
-   },
-   {
-    "name": "PolinRider",
-    "count": 895
+    "count": 897
    },
    {
     "name": "github",
-    "count": 895
+    "count": 894
+   },
+   {
+    "name": "PolinRider",
+    "count": 890
    },
    {
     "name": "js",
-    "count": 877
+    "count": 828
    },
    {
     "name": "TxDataHiding",
-    "count": 761
+    "count": 774
    },
    {
     "name": "VSCode",
-    "count": 134
+    "count": 116
    },
    {
-    "name": "elf",
-    "count": 39
+    "name": "py",
+    "count": 62
    },
    {
-    "name": "ua-wget",
-    "count": 22
+    "name": "Mozi",
+    "count": 52
    }
   ]
  },
@@ -515,10 +515,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-29T18:26:41+00:00",
-  "sans": "2026-12-29T18:26:41+00:00",
-  "otx": "2026-12-29T18:26:41+00:00",
-  "urlhaus": "2026-12-29T18:26:41+00:00"
+  "threatfox": "2026-12-29T23:50:45+00:00",
+  "sans": "2026-12-29T23:50:45+00:00",
+  "otx": "2026-12-29T23:50:45+00:00",
+  "urlhaus": "2026-12-29T23:50:45+00:00"
  },
- "generated_at": "2026-12-29T18:26:41+00:00"
+ "generated_at": "2026-12-29T23:50:45+00:00"
 }
