@@ -1,6 +1,190 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-107105",
+   "date": "2026-12-30",
+   "src": "CISA",
+   "vendor": "Trellix Trellix HX Console",
+   "vendor_name": "Trellix",
+   "product": "Trellix HX Console",
+   "title": "Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "detail": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-107105"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107105",
+   "kev": true,
+   "epss": 0.008,
+   "cvss": 9.2,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-13403",
+   "date": "2026-12-30",
+   "src": "CISA",
+   "vendor": "Trellix Trellix HX Console",
+   "vendor_name": "Trellix",
+   "product": "Trellix HX Console",
+   "title": "Trellix HX Console Server-Side Request Forgery Vulnerability",
+   "detail": "Trellix HX Console contains a server-side request forgery vulnerability in an unauthenticated PDF generation endpoint. An unauthenticated remote attacker can supply an arbitrary code query parameter that causes server-side requests and permits arbitrary command execution. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-107105.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-13403"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-13403",
+   "kev": true,
+   "epss": 0.0068,
+   "cvss": 10.0,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-107101",
+   "date": "2026-12-30",
+   "src": "CISA",
+   "vendor": "Trellix Trellix HX Console",
+   "vendor_name": "Trellix",
+   "product": "Trellix HX Console",
+   "title": "Trellix HX Console Authentication Bypass by Spoofing Vulnerability",
+   "detail": "Trellix HX Console contains an authentication bypass by spoofing vulnerability caused by improper Host header validation. An unauthenticated remote attacker can inject a crafted Host header to bypass authentication and gain access to protected information. This vulnerability can be chained with CVE-2026-107105 and CVE-2026-13403.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-107101"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-107101",
+   "kev": true,
+   "epss": 0.0081,
+   "cvss": 9.2,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-94182",
+   "date": "2026-12-30",
+   "src": "CISA",
+   "vendor": "PaperCut PaperCut NG/MF",
+   "vendor_name": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "title": "PaperCut NG/MF Weak Authentication Vulnerability",
+   "detail": "PaperCut NG/MF contains a weak authentication vulnerability in its Release Station XML-RPC functionality that can allow an unauthenticated remote attacker to obtain a valid authentication token and access protected application functionality.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-94182"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-94182",
+   "kev": true,
+   "epss": 0.0076,
+   "cvss": 9.3,
+   "sev": "critical",
+   "news": [
+    {
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-29T20:36:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-160619",
+   "date": "2026-12-30",
+   "src": "CISA",
+   "vendor": "PaperCut MF",
+   "vendor_name": "PaperCut",
+   "product": "MF",
+   "title": "PaperCut MF Deserialization of Untrusted Data Vulnerability",
+   "detail": "PaperCut MF contains a deserialization of untrusted data vulnerability that can allow an attacker able to place a crafted file in a sensitive location to execute arbitrary code with Application Server privileges.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-160619"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "kev": true,
+   "epss": 0.0148,
+   "cvss": 9.2,
+   "sev": "critical"
+  },
+  {
+   "id": "CVE-2026-149566",
+   "date": "2026-12-30",
+   "src": "CISA",
+   "vendor": "Broadcom VMware vCenter",
+   "vendor_name": "Broadcom",
+   "product": "VMware vCenter",
+   "title": "Broadcom VMware vCenter OS Command Injection Vulnerability",
+   "detail": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-02",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-149566"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-149566",
+   "kev": true,
+   "epss": 0.0126,
+   "cvss": 7.2,
+   "sev": "high"
+  },
+  {
+   "id": "CVE-2026-160616",
+   "date": "2026-12-30",
+   "src": "CISA",
+   "vendor": "PaperCut PaperCut NG/MF",
+   "vendor_name": "PaperCut",
+   "product": "PaperCut NG/MF",
+   "title": "PaperCut NG/MF Insufficient Granularity of Access Control Vulnerability",
+   "detail": "PaperCut NG/MF contains an insufficient granularity of access control vulnerability in an external API that allows an authenticated nonprivileged attacker to modify restricted configuration and security settings.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-160616"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160616",
+   "kev": true,
+   "epss": 0.0054,
+   "cvss": 7.1,
+   "sev": "high",
+   "news": [
+    {
+     "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+     "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+     "source": "BleepingComputer",
+     "date": "2026-12-29T20:36:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "CVE-2026-160618",
+   "date": "2026-12-30",
+   "src": "CISA",
+   "vendor": "PaperCut NG/MF",
+   "vendor_name": "PaperCut",
+   "product": "NG/MF",
+   "title": "PaperCut MF External Control of File Name or Path Vulnerability",
+   "detail": "PaperCut MF contains an external control of file name or path vulnerability that can allow a privileged attacker to write attacker-controlled content to locations writable by the Application Server account.",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-13",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-160618"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160618",
+   "kev": true,
+   "epss": 0.0061,
+   "cvss": 5.9,
+   "sev": "high"
+  },
+  {
    "id": "CVE-2026-161211",
    "date": "2026-12-29",
    "src": "CISA",
@@ -17,10 +201,16 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-161211",
    "kev": true,
-   "epss": 0.0295,
+   "epss": 0.0626,
    "cvss": 9.8,
    "sev": "critical",
    "news": [
+    {
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+     "source": "SecurityWeek",
+     "date": "2026-12-30T17:34:33+00:00"
+    },
     {
      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
@@ -46,7 +236,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-15175",
    "kev": true,
-   "epss": 0.6986,
+   "epss": 0.6975,
    "cvss": 7.4,
    "sev": "critical",
    "news": [
@@ -75,7 +265,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-52728",
    "kev": true,
-   "epss": 0.0069,
+   "epss": 0.0211,
    "cvss": 8.9,
    "sev": "high"
   },
@@ -98,6 +288,12 @@
    "kev": true,
    "sev": "high",
    "news": [
+    {
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+     "source": "SecurityWeek",
+     "date": "2026-12-30T17:34:33+00:00"
+    },
     {
      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
@@ -123,7 +319,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-152654",
    "kev": true,
-   "epss": 0.0267,
+   "epss": 0.027,
    "cvss": 9.8,
    "sev": "critical"
   },
@@ -144,7 +340,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-139968",
    "kev": true,
-   "epss": 0.0881,
+   "epss": 0.0936,
    "cvss": 9.3,
    "sev": "critical",
    "news": [
@@ -173,7 +369,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261",
    "kev": true,
-   "epss": 0.014,
+   "epss": 0.016,
    "cvss": 6.9,
    "sev": "high",
    "news": [
@@ -953,7 +1149,7 @@
    ],
    "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-41225",
    "kev": true,
-   "epss": 0.0086,
+   "epss": 0.0088,
    "cvss": 8.6,
    "sev": "high"
   },

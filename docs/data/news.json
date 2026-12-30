@@ -4,6 +4,14 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Apache Software Foundation discloses breach, resets credentials",
+     "summary": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-30T13:58:29+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat…",
      "source": "The Hacker News",
@@ -70,7 +78,11 @@
      "source": "BleepingComputer",
      "date": "2026-12-29T20:36:45+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
-     "group": "Breaches and ransomware"
+     "group": "Breaches and ransomware",
+     "alerts": [
+      "CVE-2026-94182",
+      "CVE-2026-160616"
+     ]
     },
     {
      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
@@ -113,43 +125,11 @@
      "group": "Breaches and ransomware"
     },
     {
-     "title": "Citrix discloses breach, urges customers to rotate credentials",
-     "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-29T08:14:58+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-     "group": "Breaches and ransomware"
-    },
-    {
      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that…",
      "source": "The Hacker News",
      "date": "2026-12-29T04:07:44+00:00",
      "url": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
-     "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers…",
-     "source": "The Hacker News",
-     "date": "2026-12-29T03:48:40+00:00",
-     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
-     "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and…",
-     "source": "The Hacker News",
-     "date": "2026-12-29T03:18:00+00:00",
-     "url": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
-     "summary": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity…",
-     "source": "The Hacker News",
-     "date": "2026-12-29T03:17:05+00:00",
-     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
      "group": "Breaches and ransomware"
     }
    ]
@@ -157,6 +137,42 @@
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+     "summary": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared…",
+     "source": "SecurityWeek",
+     "date": "2026-12-30T17:34:33+00:00",
+     "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-161211",
+      "CVE-2026-149358"
+     ]
+    },
+    {
+     "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+     "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on…",
+     "source": "The Hacker News",
+     "date": "2026-12-30T15:18:58+00:00",
+     "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+     "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and…",
+     "source": "The Hacker News",
+     "date": "2026-12-30T15:07:26+00:00",
+     "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+     "group": "Exploited right now"
+    },
+    {
+     "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+     "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-30T12:51:52+00:00",
+     "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+     "group": "Exploited right now"
+    },
     {
      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
      "summary": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek.",
@@ -244,14 +260,6 @@
      "group": "Exploited right now"
     },
     {
-     "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-     "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-29T08:42:00+00:00",
-     "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-     "group": "Exploited right now"
-    },
-    {
      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score…",
      "source": "The Hacker News",
@@ -266,22 +274,27 @@
      "date": "2026-12-29T04:18:04+00:00",
      "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
      "group": "Exploited right now"
+    }
+   ]
+  },
+  {
+   "group": "Malware and campaigns",
+   "items": [
+    {
+     "title": "Princess Cruises phishing emails use real customer booking data",
+     "summary": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-30T16:31:42+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+     "group": "Malware and campaigns"
     },
     {
-     "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
-     "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates…",
-     "source": "The Hacker News",
-     "date": "2026-12-29T03:36:54+00:00",
-     "url": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
-     "group": "Exploited right now"
-    },
-    {
-     "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
-     "summary": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets…",
-     "source": "The Hacker News",
-     "date": "2026-12-29T03:01:25+00:00",
-     "url": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
-     "group": "Exploited right now"
+     "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+     "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+     "source": "BleepingComputer",
+     "date": "2026-12-30T15:26:18+00:00",
+     "url": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+     "group": "Malware and campaigns"
     }
    ]
   },

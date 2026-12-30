@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T12:06:16+00:00",
+ "generated_at": "2026-12-30T19:27:40+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -13,8 +13,8 @@
    "count": 12
   },
   {
-   "name": "gunra",
-   "count": 8
+   "name": "Red John",
+   "count": 9
   },
   {
    "name": "Wasp",
@@ -29,44 +29,44 @@
    "count": 6
   },
   {
-   "name": "rhysida",
-   "count": 6
+   "name": "payload",
+   "count": 5
   },
   {
-   "name": "payload",
+   "name": "play",
    "count": 5
   }
  ],
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 17
-  },
-  {
-   "name": "Manufacturing",
-   "count": 15
+   "count": 21
   },
   {
    "name": "Professional Services",
-   "count": 14
+   "count": 13
   },
   {
-   "name": "Technology",
-   "count": 9
+   "name": "Manufacturing",
+   "count": 11
   },
   {
    "name": "Financial Services",
-   "count": 7
+   "count": 8
   },
   {
    "name": "Other",
-   "count": 7
+   "count": 8
+  },
+  {
+   "name": "Technology",
+   "count": 8
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 47,
+   "count": 44,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -77,22 +77,10 @@
    "lon": -3.7
   },
   {
-   "code": "IN",
+   "code": "IT",
    "count": 4,
-   "lat": 19.1,
-   "lon": 72.9
-  },
-  {
-   "code": "KR",
-   "count": 4,
-   "lat": 37.6,
-   "lon": 127.0
-  },
-  {
-   "code": "TW",
-   "count": 4,
-   "lat": 25.0,
-   "lon": 121.5
+   "lat": 41.9,
+   "lon": 12.5
   },
   {
    "code": "CA",
@@ -101,16 +89,16 @@
    "lon": -79.4
   },
   {
-   "code": "DE",
+   "code": "FR",
    "count": 3,
-   "lat": 50.1,
-   "lon": 8.7
+   "lat": 48.9,
+   "lon": 2.35
   },
   {
-   "code": "IT",
+   "code": "TW",
    "count": 3,
-   "lat": 41.9,
-   "lon": 12.5
+   "lat": 25.0,
+   "lon": 121.5
   },
   {
    "code": "AT",
@@ -119,16 +107,46 @@
    "lon": 16.4
   },
   {
-   "code": "FR",
+   "code": "DE",
    "count": 2,
-   "lat": 48.9,
-   "lon": 2.35
+   "lat": 50.1,
+   "lon": 8.7
+  },
+  {
+   "code": "GB",
+   "count": 2,
+   "lat": 51.5,
+   "lon": -0.1
+  },
+  {
+   "code": "IN",
+   "count": 2,
+   "lat": 19.1,
+   "lon": 72.9
+  },
+  {
+   "code": "JP",
+   "count": 2,
+   "lat": 35.7,
+   "lon": 139.7
+  },
+  {
+   "code": "KH",
+   "count": 2,
+   "lat": 11.6,
+   "lon": 104.9
   },
   {
    "code": "AU",
    "count": 1,
    "lat": -33.9,
    "lon": 151.2
+  },
+  {
+   "code": "BR",
+   "count": 1,
+   "lat": -23.5,
+   "lon": -46.6
   },
   {
    "code": "CL",
@@ -167,28 +185,22 @@
    "lon": 31.2
   },
   {
-   "code": "GB",
-   "count": 1,
-   "lat": 51.5,
-   "lon": -0.1
-  },
-  {
    "code": "GR",
    "count": 1,
    "lat": 38.0,
    "lon": 23.7
   },
   {
-   "code": "HK",
+   "code": "KR",
    "count": 1,
-   "lat": 22.3,
-   "lon": 114.2
+   "lat": 37.6,
+   "lon": 127.0
   },
   {
-   "code": "JP",
+   "code": "MM",
    "count": 1,
-   "lat": 35.7,
-   "lon": 139.7
+   "lat": 16.8,
+   "lon": 96.2
   },
   {
    "code": "MX",
@@ -201,12 +213,6 @@
    "count": 1,
    "lat": 6.5,
    "lon": 3.4
-  },
-  {
-   "code": "NL",
-   "count": 1,
-   "lat": 52.4,
-   "lon": 4.9
   },
   {
    "code": "NO",
@@ -234,6 +240,132 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Waller County Sheriff Office",
+   "group": "rhysida",
+   "date": "2026-12-30T15:03:25+00:00",
+   "attack_date": "2026-12-30",
+   "country": "US",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh"
+  },
+  {
+   "victim": "moveciti.com",
+   "group": "Kodot",
+   "date": "2026-12-30T10:55:53+00:00",
+   "attack_date": "2026-12-28",
+   "country": "BR",
+   "sector": "Transportation",
+   "url": "https://www.ransomware.live/id/bW92ZWNpdGkuY29tQEtvZG90"
+  },
+  {
+   "victim": "interior.gov.kh",
+   "group": "Kodot",
+   "date": "2026-12-30T10:55:33+00:00",
+   "attack_date": "2026-12-28",
+   "country": "KH",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90"
+  },
+  {
+   "victim": "mpwt.gov.kh",
+   "group": "Kodot",
+   "date": "2026-12-30T10:55:13+00:00",
+   "attack_date": "2026-12-28",
+   "country": "KH",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/bXB3dC5nb3Yua2hAS29kb3Q="
+  },
+  {
+   "victim": "RJ-007 Redacted",
+   "group": "Red John",
+   "date": "2026-12-30T10:03:17+00:00",
+   "attack_date": "2026-12-28",
+   "country": null,
+   "sector": "Other",
+   "url": "https://www.ransomware.live/id/UkotMDA3IFJlZGFjdGVkQFJlZCBKb2hu"
+  },
+  {
+   "victim": "RJ-013 Redacted",
+   "group": "Red John",
+   "date": "2026-12-30T10:02:44+00:00",
+   "attack_date": "2026-12-29",
+   "country": null,
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/UkotMDEzIFJlZGFjdGVkQFJlZCBKb2hu"
+  },
+  {
+   "victim": "RJ-014 Redacted",
+   "group": "Red John",
+   "date": "2026-12-30T10:02:12+00:00",
+   "attack_date": "2026-12-29",
+   "country": null,
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/UkotMDE0IFJlZGFjdGVkQFJlZCBKb2hu"
+  },
+  {
+   "victim": "RJ-015 Redacted",
+   "group": "Red John",
+   "date": "2026-12-30T10:01:39+00:00",
+   "attack_date": "2026-12-29",
+   "country": null,
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/UkotMDE1IFJlZGFjdGVkQFJlZCBKb2hu"
+  },
+  {
+   "victim": "Profex",
+   "group": "Red John",
+   "date": "2026-12-30T10:01:07+00:00",
+   "attack_date": "2026-12-29",
+   "country": null,
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/UHJvZmV4QFJlZCBKb2hu"
+  },
+  {
+   "victim": "Chiesi",
+   "group": "Red John",
+   "date": "2026-12-30T10:00:32+00:00",
+   "attack_date": "2026-12-29",
+   "country": "IT",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2hpZXNpQFJlZCBKb2hu"
+  },
+  {
+   "victim": "AstraZeneca",
+   "group": "Red John",
+   "date": "2026-12-30T09:59:57+00:00",
+   "attack_date": "2026-12-29",
+   "country": "GB",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4="
+  },
+  {
+   "victim": "Takeda",
+   "group": "Red John",
+   "date": "2026-12-30T09:59:23+00:00",
+   "attack_date": "2026-12-29",
+   "country": "JP",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu"
+  },
+  {
+   "victim": "Sanofi",
+   "group": "Red John",
+   "date": "2026-12-30T09:58:48+00:00",
+   "attack_date": "2026-12-29",
+   "country": "FR",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu"
+  },
+  {
+   "victim": "MIBA College",
+   "group": "Nothing",
+   "date": "2026-12-30T09:38:03+00:00",
+   "attack_date": "2026-12-30",
+   "country": "MM",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/TUlCQSBDb2xsZWdlQE5vdGhpbmc="
+  },
   {
    "victim": "Softok2",
    "group": "Exodus",
@@ -1007,132 +1139,6 @@
    "country": "NG",
    "sector": "Energy & Utilities",
    "url": "https://www.ransomware.live/id/REJFU0xAZW1wZXJhZG9y"
-  },
-  {
-   "victim": "aeonsemi.com",
-   "group": "m3rx",
-   "date": "2026-12-27T14:08:10+00:00",
-   "attack_date": "2026-12-27",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/YWVvbnNlbWkuY29tQG0zcng="
-  },
-  {
-   "victim": "Carlisle High School",
-   "group": "rhysida",
-   "date": "2026-12-27T13:19:47+00:00",
-   "attack_date": "2026-12-27",
-   "country": "US",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ=="
-  },
-  {
-   "victim": "aliribio.com",
-   "group": "everstake",
-   "date": "2026-12-27T11:36:59+00:00",
-   "attack_date": "2026-12-27",
-   "country": null,
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/YWxpcmliaW8uY29tQGV2ZXJzdGFrZQ=="
-  },
-  {
-   "victim": "Ventura Securities Limited",
-   "group": "Ammit",
-   "date": "2026-12-27T11:17:26+00:00",
-   "attack_date": "2026-12-27",
-   "country": "IN",
-   "sector": "Financial Services",
-   "url": "https://www.ransomware.live/id/VmVudHVyYSBTZWN1cml0aWVzIExpbWl0ZWRAQW1taXQ="
-  },
-  {
-   "victim": "Lucinova",
-   "group": "gunra",
-   "date": "2026-12-27T10:57:28+00:00",
-   "attack_date": "2026-12-27",
-   "country": "KR",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/THVjaW5vdmFAZ3VucmE="
-  },
-  {
-   "victim": "Careernet",
-   "group": "gunra",
-   "date": "2026-12-27T10:57:25+00:00",
-   "attack_date": "2026-12-27",
-   "country": "KR",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Q2FyZWVybmV0QGd1bnJh"
-  },
-  {
-   "victim": "Winnitex",
-   "group": "gunra",
-   "date": "2026-12-27T10:57:19+00:00",
-   "attack_date": "2026-12-27",
-   "country": "HK",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/V2lubml0ZXhAZ3VucmE="
-  },
-  {
-   "victim": "Uknowbooks",
-   "group": "gunra",
-   "date": "2026-12-27T10:57:18+00:00",
-   "attack_date": "2026-12-27",
-   "country": "KR",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/VWtub3dib29rc0BndW5yYQ=="
-  },
-  {
-   "victim": "Teuto Bauelemente GmbH",
-   "group": "gunra",
-   "date": "2026-12-27T10:56:58+00:00",
-   "attack_date": "2026-12-27",
-   "country": "DE",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/VGV1dG8gQmF1ZWxlbWVudGUgR21iSEBndW5yYQ=="
-  },
-  {
-   "victim": "Blokland Coldstores",
-   "group": "gunra",
-   "date": "2026-12-27T10:56:58+00:00",
-   "attack_date": "2026-12-27",
-   "country": "NL",
-   "sector": "Transportation",
-   "url": "https://www.ransomware.live/id/Qmxva2xhbmQgQ29sZHN0b3Jlc0BndW5yYQ=="
-  },
-  {
-   "victim": "AMBASSADOR TOURS & TRAVELS",
-   "group": "gunra",
-   "date": "2026-12-27T10:56:58+00:00",
-   "attack_date": "2026-12-27",
-   "country": "IN",
-   "sector": "Transportation",
-   "url": "https://www.ransomware.live/id/QU1CQVNTQURPUiBUT1VSUyAmIFRSQVZFTFNAZ3VucmE="
-  },
-  {
-   "victim": "W&B Technology Ltd.",
-   "group": "gunra",
-   "date": "2026-12-27T10:56:58+00:00",
-   "attack_date": "2026-12-27",
-   "country": "TW",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/VyZCIFRlY2hub2xvZ3kgTHRkLkBndW5yYQ=="
-  },
-  {
-   "victim": "St Cecelia Interparochial Catholic School",
-   "group": "rhysida",
-   "date": "2026-12-27T10:41:37+00:00",
-   "attack_date": "2026-12-27",
-   "country": "US",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/U3QgQ2VjZWxpYSBJbnRlcnBhcm9jaGlhbCBDYXRob2xpYyBTY2hvb2xAcmh5c2lkYQ=="
-  },
-  {
-   "victim": "Conrad, Burnett, Norris, & Gordon, LLC",
-   "group": "anubis",
-   "date": "2026-12-27T09:40:06+00:00",
-   "attack_date": "2026-12-27",
-   "country": "US",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/Q29ucmFkLCBCdXJuZXR0LCBOb3JyaXMsICYgR29yZG9uLCBMTENAYW51Ymlz"
   }
  ]
 }
