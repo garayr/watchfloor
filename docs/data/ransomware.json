@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T23:50:45+00:00",
+ "generated_at": "2026-12-30T04:26:15+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -10,15 +10,15 @@
   },
   {
    "name": "thegentlemen",
-   "count": 13
-  },
-  {
-   "name": "Wasp",
-   "count": 10
+   "count": 12
   },
   {
    "name": "gunra",
    "count": 8
+  },
+  {
+   "name": "Wasp",
+   "count": 7
   },
   {
    "name": "Booba Project",
@@ -29,33 +29,33 @@
    "count": 6
   },
   {
-   "name": "payload",
-   "count": 5
+   "name": "rhysida",
+   "count": 6
   },
   {
-   "name": "play",
+   "name": "payload",
    "count": 5
   }
  ],
  "by_sector": [
   {
    "name": "Professional Services",
+   "count": 17
+  },
+  {
+   "name": "Manufacturing",
    "count": 16
   },
   {
    "name": "Healthcare",
-   "count": 15
-  },
-  {
-   "name": "Manufacturing",
-   "count": 14
-  },
-  {
-   "name": "Technology",
-   "count": 9
+   "count": 13
   },
   {
    "name": "Financial Services",
+   "count": 8
+  },
+  {
+   "name": "Technology",
    "count": 8
   },
   {
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 39,
+   "count": 43,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -78,21 +78,9 @@
   },
   {
    "code": "ES",
-   "count": 5,
+   "count": 4,
    "lat": 40.4,
    "lon": -3.7
-  },
-  {
-   "code": "CA",
-   "count": 4,
-   "lat": 43.7,
-   "lon": -79.4
-  },
-  {
-   "code": "CN",
-   "count": 4,
-   "lat": 39.9,
-   "lon": 116.4
   },
   {
    "code": "IN",
@@ -105,6 +93,12 @@
    "count": 4,
    "lat": 25.0,
    "lon": 121.5
+  },
+  {
+   "code": "CA",
+   "count": 3,
+   "lat": 43.7,
+   "lon": -79.4
   },
   {
    "code": "DE",
@@ -149,6 +143,12 @@
    "lon": -70.6
   },
   {
+   "code": "CN",
+   "count": 1,
+   "lat": 39.9,
+   "lon": 116.4
+  },
+  {
    "code": "CO",
    "count": 1,
    "lat": 4.7,
@@ -167,6 +167,12 @@
    "lon": 14.4
   },
   {
+   "code": "EG",
+   "count": 1,
+   "lat": 30.0,
+   "lon": 31.2
+  },
+  {
    "code": "GB",
    "count": 1,
    "lat": 51.5,
@@ -177,6 +183,12 @@
    "count": 1,
    "lat": 38.0,
    "lon": 23.7
+  },
+  {
+   "code": "JP",
+   "count": 1,
+   "lat": 35.7,
+   "lon": 139.7
   },
   {
    "code": "NG",
@@ -216,6 +228,87 @@
   }
  ],
  "victims": [
+  {
+   "victim": "studiodechiara.eu",
+   "group": "lockbit5",
+   "date": "2026-12-29T23:52:02+00:00",
+   "attack_date": "2026-12-29",
+   "country": "IT",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/c3R1ZGlvZGVjaGlhcmEuZXVAbG9ja2JpdDU="
+  },
+  {
+   "victim": "Co-op Kyushu",
+   "group": "Wasp",
+   "date": "2026-12-29T23:29:36+00:00",
+   "attack_date": "2026-12-29",
+   "country": "JP",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/Q28tb3AgS3l1c2h1QFdhc3A="
+  },
+  {
+   "victim": "mccabes.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-29T23:20:58+00:00",
+   "attack_date": "2026-12-29",
+   "country": "US",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/bWNjYWJlcy5jb21AMjAyNyBEYXRhbGVha3M="
+  },
+  {
+   "victim": "gpdgroup.com",
+   "group": "2027 Dataleaks",
+   "date": "2026-12-29T23:20:22+00:00",
+   "attack_date": "2026-12-29",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/Z3BkZ3JvdXAuY29tQDIwMjcgRGF0YWxlYWtz"
+  },
+  {
+   "victim": "blendresorts.com",
+   "group": "m3rx",
+   "date": "2026-12-29T22:05:54+00:00",
+   "attack_date": "2026-12-29",
+   "country": "EG",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/YmxlbmRyZXNvcnRzLmNvbUBtM3J4"
+  },
+  {
+   "victim": "Dorsey Trailer",
+   "group": "Dark Project",
+   "date": "2026-12-29T21:21:37+00:00",
+   "attack_date": "2026-12-29",
+   "country": "US",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/RG9yc2V5IFRyYWlsZXJARGFyayBQcm9qZWN0"
+  },
+  {
+   "victim": "Howard McCray",
+   "group": "Dark Project",
+   "date": "2026-12-29T20:22:31+00:00",
+   "attack_date": "2026-12-29",
+   "country": "US",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/SG93YXJkIE1jQ3JheUBEYXJrIFByb2plY3Q="
+  },
+  {
+   "victim": "Greater Miami Convention & Visitors Bureau",
+   "group": "rhysida",
+   "date": "2026-12-29T19:56:31+00:00",
+   "attack_date": "2026-12-29",
+   "country": "US",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE="
+  },
+  {
+   "victim": "Vertex",
+   "group": "qilin",
+   "date": "2026-12-29T19:55:34+00:00",
+   "attack_date": "2026-12-29",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/VmVydGV4QHFpbGlu"
+  },
   {
    "victim": "Company #11",
    "group": "OBSOFT",
@@ -332,15 +425,6 @@
    "country": "US",
    "sector": "Manufacturing",
    "url": "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu"
-  },
-  {
-   "victim": "Sagrada Família",
-   "group": "thegentlemen",
-   "date": "2026-12-29T15:07:10+00:00",
-   "attack_date": "2026-12-27",
-   "country": "ES",
-   "sector": "Hospitality",
-   "url": "https://www.ransomware.live/id/U2FncmFkYSBGYW3DrWxpYUB0aGVnZW50bGVtZW4="
   },
   {
    "victim": "Abaco Systems",
@@ -829,42 +913,6 @@
    "url": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ=="
   },
   {
-   "victim": "Il Sole 24 Ore",
-   "group": "Wasp",
-   "date": "2026-12-27T21:07:51+00:00",
-   "attack_date": "2026-12-27",
-   "country": "IT",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/SWwgU29sZSAyNCBPcmVAV2FzcA=="
-  },
-  {
-   "victim": "Tennessee Aquarium",
-   "group": "Wasp",
-   "date": "2026-12-27T21:07:14+00:00",
-   "attack_date": "2026-12-27",
-   "country": "US",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/VGVubmVzc2VlIEFxdWFyaXVtQFdhc3A="
-  },
-  {
-   "victim": "Workers Compensation Board of Manitoba",
-   "group": "Wasp",
-   "date": "2026-12-27T21:06:37+00:00",
-   "attack_date": "2026-12-27",
-   "country": "CA",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/V29ya2VycyBDb21wZW5zYXRpb24gQm9hcmQgb2YgTWFuaXRvYmFAV2FzcA=="
-  },
-  {
-   "victim": "Planned Parenthood of Indiana and Kentucky",
-   "group": "Wasp",
-   "date": "2026-12-27T21:06:01+00:00",
-   "attack_date": "2026-12-27",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/UGxhbm5lZCBQYXJlbnRob29kIG9mIEluZGlhbmEgYW5kIEtlbnR1Y2t5QFdhc3A="
-  },
-  {
    "victim": "All K Dental Group of Menifee",
    "group": "bravox",
    "date": "2026-12-27T18:45:00+00:00",
@@ -908,15 +956,6 @@
    "country": "US",
    "sector": "Education",
    "url": "https://www.ransomware.live/id/Q2FybGlzbGUgSGlnaCBTY2hvb2xAcmh5c2lkYQ=="
-  },
-  {
-   "victim": "Onefield",
-   "group": "qilin",
-   "date": "2026-12-27T13:18:56+00:00",
-   "attack_date": "2026-12-27",
-   "country": null,
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/T25lZmllbGRAcWlsaW4="
   },
   {
    "victim": "aliribio.com",
@@ -1088,33 +1127,6 @@
    "country": "HK",
    "sector": "Financial Services",
    "url": "https://www.ransomware.live/id/T1JJWCBBc2lhIENhcGl0YWwgTGltaXRlZEBUZWFtMTM="
-  },
-  {
-   "victim": "Shanghai EZI Information System",
-   "group": "Team13",
-   "date": "2026-12-27T01:14:16+00:00",
-   "attack_date": "2026-12-27",
-   "country": "CN",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/U2hhbmdoYWkgRVpJIEluZm9ybWF0aW9uIFN5c3RlbUBUZWFtMTM="
-  },
-  {
-   "victim": "HBN",
-   "group": "Team13",
-   "date": "2026-12-27T01:13:38+00:00",
-   "attack_date": "2026-12-27",
-   "country": "CN",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/SEJOQFRlYW0xMw=="
-  },
-  {
-   "victim": "ChemPartner",
-   "group": "Team13",
-   "date": "2026-12-27T01:13:03+00:00",
-   "attack_date": "2026-12-27",
-   "country": "CN",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/Q2hlbVBhcnRuZXJAVGVhbTEz"
   }
  ]
 }

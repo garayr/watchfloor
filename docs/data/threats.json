@@ -2,12 +2,12 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1659,
-  "c2_servers": 805,
+  "total_iocs": 1939,
+  "c2_servers": 1010,
   "families": [
    {
     "name": "Mozi",
-    "iocs": 110,
+    "iocs": 129,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
@@ -19,21 +19,27 @@
    },
    {
     "name": "Mirai",
-    "iocs": 59,
+    "iocs": 56,
     "c2": 16,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "Vidar",
-    "iocs": 54,
-    "c2": 50,
+    "iocs": 55,
+    "c2": 51,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "ClearFake",
-    "iocs": 52,
+    "iocs": 53,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
+    "name": "Cobalt Strike",
+    "iocs": 51,
+    "c2": 51,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    },
    {
     "name": "Unknown Loader",
@@ -48,12 +54,6 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.snowlight"
    },
    {
-    "name": "Cobalt Strike",
-    "iocs": 46,
-    "c2": 46,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
-   },
-   {
     "name": "SoWaT",
     "iocs": 33,
     "c2": 0,
@@ -61,7 +61,7 @@
    },
    {
     "name": "AMOS",
-    "iocs": 27,
+    "iocs": 29,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    }
@@ -72,36 +72,36 @@
   "online": 983,
   "top_tags": [
    {
-    "name": "DEVPOPPER",
-    "count": 897
-   },
-   {
     "name": "github",
-    "count": 894
+    "count": 645
    },
    {
-    "name": "PolinRider",
-    "count": 890
+    "name": "DEVPOPPER",
+    "count": 634
    },
    {
     "name": "js",
-    "count": 828
+    "count": 620
+   },
+   {
+    "name": "PolinRider",
+    "count": 619
    },
    {
     "name": "TxDataHiding",
-    "count": 774
+    "count": 617
    },
    {
-    "name": "VSCode",
-    "count": 116
+    "name": "elf",
+    "count": 304
    },
    {
-    "name": "py",
-    "count": 62
+    "name": "USA",
+    "count": 263
    },
    {
-    "name": "Mozi",
-    "count": 52
+    "name": "geofenced",
+    "count": 263
    }
   ]
  },
@@ -515,10 +515,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-29T23:50:45+00:00",
-  "sans": "2026-12-29T23:50:45+00:00",
-  "otx": "2026-12-29T23:50:45+00:00",
-  "urlhaus": "2026-12-29T23:50:45+00:00"
+  "threatfox": "2026-12-30T04:26:15+00:00",
+  "sans": "2026-12-30T04:26:15+00:00",
+  "otx": "2026-12-30T04:26:15+00:00",
+  "urlhaus": "2026-12-30T04:26:15+00:00"
  },
- "generated_at": "2026-12-29T23:50:45+00:00"
+ "generated_at": "2026-12-30T04:26:15+00:00"
 }
