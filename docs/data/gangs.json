@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T00:34:52+00:00",
+ "generated_at": "2026-12-31T07:21:13+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -384,8 +384,8 @@
    "description": "Brain Cipher emerged in July 2024. Both Windows and Linux variants are available. Brain Cipher using the leaked build of LockBit Black for their operations. The group suspected to have exploited CVE-2023-28252 (Microsoft Windows CLFS Driver Privilege Escalation Vulnerability). The Ransom demand ranges from $150,000 to $1,00,0000. Demand to be paid with Monero (XMR) cryptocurrency. In 2025, they have shifted their new Negotiation portal to new server with vanity TOR Domain starting with 'brain'.",
    "aliases": [],
    "first_seen": "2024-07-01",
-   "last_seen": "2026-12-22",
-   "victims_total": 164,
+   "last_seen": "2026-12-30",
+   "victims_total": 167,
    "cves": [],
    "tools": [],
    "techniques": [
@@ -400,11 +400,11 @@
     "countries": [
      {
       "name": "US",
-      "count": 67
+      "count": 68
      },
      {
       "name": "CA",
-      "count": 20
+      "count": 21
      },
      {
       "name": "GB",
@@ -426,7 +426,7 @@
     "sectors": [
      {
       "name": "Professional Services",
-      "count": 44
+      "count": 46
      },
      {
       "name": "Healthcare",
@@ -437,12 +437,12 @@
       "count": 21
      },
      {
-      "name": "Manufacturing",
+      "name": "Financial Services",
       "count": 13
      },
      {
-      "name": "Financial Services",
-      "count": 12
+      "name": "Manufacturing",
+      "count": 13
      },
      {
       "name": "Other",
@@ -497,11 +497,11 @@
     },
     {
      "month": "2026-12",
-     "count": 49
+     "count": 52
     }
    ],
-   "history_size": 164,
-   "updated": "2026-12-23T07:53:12+00:00"
+   "history_size": 167,
+   "updated": "2026-12-31T07:21:13+00:00"
   },
   "emperador": {
    "name": "emperador",
@@ -9879,6 +9879,92 @@
    ],
    "history_size": 3,
    "updated": "2026-12-30T19:27:40+00:00"
+  },
+  "CuckLeaks": {
+   "name": "CuckLeaks",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "victims_total": 2,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "GB",
+      "count": 1
+     },
+     {
+      "name": "US",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Financial Services",
+      "count": 1
+     },
+     {
+      "name": "Retail & E-Commerce",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-01",
+     "count": 0
+    },
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 2
+    }
+   ],
+   "history_size": 2,
+   "updated": "2026-12-31T07:21:13+00:00"
   }
  }
 }
