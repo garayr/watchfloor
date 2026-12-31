@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:21:13+00:00",
+ "generated_at": "2026-12-31T15:33:14+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -17,20 +17,20 @@
    "count": 8
   },
   {
-   "name": "thegentlemen",
-   "count": 8
-  },
-  {
-   "name": "Wasp",
+   "name": "payload",
    "count": 7
   },
   {
-   "name": "payload",
+   "name": "thegentlemen",
    "count": 7
   },
   {
    "name": "Booba Project",
    "count": 6
+  },
+  {
+   "name": "Wasp",
+   "count": 5
   },
   {
    "name": "play",
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 45,
+   "count": 44,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -95,10 +95,10 @@
    "lon": 2.35
   },
   {
-   "code": "TW",
+   "code": "JP",
    "count": 3,
-   "lat": 25.0,
-   "lon": 121.5
+   "lat": 35.7,
+   "lon": 139.7
   },
   {
    "code": "BR",
@@ -113,22 +113,16 @@
    "lon": -3.7
   },
   {
-   "code": "IN",
-   "count": 2,
-   "lat": 19.1,
-   "lon": 72.9
-  },
-  {
-   "code": "JP",
-   "count": 2,
-   "lat": 35.7,
-   "lon": 139.7
-  },
-  {
    "code": "KH",
    "count": 2,
    "lat": 11.6,
    "lon": 104.9
+  },
+  {
+   "code": "TW",
+   "count": 2,
+   "lat": 25.0,
+   "lon": 121.5
   },
   {
    "code": "AT",
@@ -141,6 +135,12 @@
    "count": 1,
    "lat": -33.9,
    "lon": 151.2
+  },
+  {
+   "code": "CH",
+   "count": 1,
+   "lat": 46.9,
+   "lon": 7.4
   },
   {
    "code": "CL",
@@ -191,6 +191,12 @@
    "lon": 23.7
   },
   {
+   "code": "IN",
+   "count": 1,
+   "lat": 19.1,
+   "lon": 72.9
+  },
+  {
    "code": "KR",
    "count": 1,
    "lat": 37.6,
@@ -234,6 +240,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "tdk.com",
+   "group": "BrainCipher",
+   "date": "2026-12-31T08:21:19+00:00",
+   "attack_date": "2026-12-31",
+   "country": "JP",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/dGRrLmNvbUBCcmFpbkNpcGhlcg=="
+  },
+  {
+   "victim": "Mr.Hi Smart+",
+   "group": "everest",
+   "date": "2026-12-31T04:05:46+00:00",
+   "attack_date": "2026-12-31",
+   "country": null,
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/TXIuSGkgU21hcnQrQGV2ZXJlc3Q="
+  },
+  {
+   "victim": "health and life AG",
+   "group": "everest",
+   "date": "2026-12-31T03:10:59+00:00",
+   "attack_date": "2026-12-31",
+   "country": "CH",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/aGVhbHRoIGFuZCBsaWZlIEFHQGV2ZXJlc3Q="
+  },
   {
    "victim": "Palm Beach County",
    "group": "Wasp",
@@ -748,15 +781,6 @@
    "url": "https://www.ransomware.live/id/SUJNQHRoZWdlbnRsZW1lbg=="
   },
   {
-   "victim": "TSMC",
-   "group": "thegentlemen",
-   "date": "2026-12-29T15:03:50+00:00",
-   "attack_date": "2026-12-28",
-   "country": "TW",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/VFNNQ0B0aGVnZW50bGVtZW4="
-  },
-  {
    "victim": "First Presbyterian Church",
    "group": "qilin",
    "date": "2026-12-29T13:05:58+00:00",
@@ -991,15 +1015,6 @@
    "url": "https://www.ransomware.live/id/S0tSQFBhcmFkb3g="
   },
   {
-   "victim": "iTalk Global Communications (iTalkBB)",
-   "group": "Wasp",
-   "date": "2026-12-28T23:00:34+00:00",
-   "attack_date": "2026-12-28",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/aVRhbGsgR2xvYmFsIENvbW11bmljYXRpb25zIChpVGFsa0JCKUBXYXNw"
-  },
-  {
    "victim": "Viewit",
    "group": "play",
    "date": "2026-12-28T22:11:19+00:00",
@@ -1043,15 +1058,6 @@
    "country": "CR",
    "sector": "Not Found",
    "url": "https://www.ransomware.live/id/QWR2aXNpb24gRGV2ZWxvcG1lbnRAcGxheQ=="
-  },
-  {
-   "victim": "Krka Pharma India",
-   "group": "Wasp",
-   "date": "2026-12-28T21:49:48+00:00",
-   "attack_date": "2026-12-28",
-   "country": "IN",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/S3JrYSBQaGFybWEgSW5kaWFAV2FzcA=="
   },
   {
    "victim": "Publications",

@@ -2,20 +2,14 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2184,
-  "c2_servers": 1326,
+  "total_iocs": 1724,
+  "c2_servers": 878,
   "families": [
    {
     "name": "Mozi",
-    "iocs": 114,
+    "iocs": 107,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
-    "name": "Unknown RAT",
-    "iocs": 95,
-    "c2": 95,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    },
    {
     "name": "SoWaT",
@@ -24,84 +18,90 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.sowat"
    },
    {
+    "name": "Mirai",
+    "iocs": 60,
+    "c2": 8,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
     "name": "ClearFake",
-    "iocs": 57,
+    "iocs": 55,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
    },
    {
-    "name": "Mirai",
-    "iocs": 48,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+    "name": "Amadey",
+    "iocs": 45,
+    "c2": 45,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.amadey"
    },
    {
     "name": "Vidar",
-    "iocs": 43,
-    "c2": 40,
+    "iocs": 41,
+    "c2": 38,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
-    "name": "Unknown Stealer",
-    "iocs": 23,
-    "c2": 14,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_stealer"
+    "name": "Unknown Loader",
+    "iocs": 26,
+    "c2": 2,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "AMOS",
-    "iocs": 22,
+    "iocs": 21,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    },
    {
-    "name": "VShell",
+    "name": "PureRAT",
     "iocs": 18,
-    "c2": 12,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vshell"
+    "c2": 18,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.pure_rat"
    },
    {
-    "name": "IClickFix",
-    "iocs": 16,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
+    "name": "Jackskid",
+    "iocs": 17,
+    "c2": 17,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.jackskid"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 994,
+  "online": 988,
   "top_tags": [
    {
-    "name": "DEVPOPPER",
-    "count": 912
+    "name": "github",
+    "count": 712
    },
    {
-    "name": "github",
-    "count": 315
+    "name": "DEVPOPPER",
+    "count": 625
    },
    {
     "name": "PolinRider",
-    "count": 250
+    "count": 427
    },
    {
     "name": "js",
-    "count": 246
+    "count": 421
    },
    {
     "name": "TxDataHiding",
-    "count": 213
+    "count": 349
    },
    {
     "name": "SalatStealer",
-    "count": 65
+    "count": 284
    },
    {
     "name": "exe",
-    "count": 50
+    "count": 284
    },
    {
     "name": "VSCode",
-    "count": 37
+    "count": 78
    }
   ]
  },
@@ -180,6 +180,11 @@
  "ports_date": "2026-12-30",
  "diary": [
   {
+   "title": "SANS Wouldn't Fire Me, So I Fired Myself, (Thu, Dec 31st)",
+   "url": "https://isc.sans.edu/diary/rss/33664",
+   "date": "2026-12-31T12:39:55+00:00"
+  },
+  {
    "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
    "url": "https://isc.sans.edu/diary/rss/33662",
    "date": "2026-12-30T15:45:03+00:00"
@@ -203,14 +208,53 @@
    "title": "Wireshark's Distribution Feature, (Fri, Dec 25th)",
    "url": "https://isc.sans.edu/diary/rss/33654",
    "date": "2026-12-25T10:15:10+00:00"
-  },
-  {
-   "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
-   "url": "https://isc.sans.edu/diary/rss/33650",
-   "date": "2026-12-23T08:24:03+00:00"
   }
  ],
  "pulses": [
+  {
+   "name": "A Monero crew turned the PaperCut and Halo2Shell flaws into mining routes within a day",
+   "summary": "A cryptomining operation rapidly exploited vulnerabilities in PaperCut, HaloPSA, and ActiveMQ to deploy XMRig miners within 24 hours of public disclosure. The crew leveraged CVE-2026-160621 in PaperCut through XML-RPC…",
+   "date": "2026-12-31T11:15:25+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "XMRig"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "xmrig",
+    "monero mining",
+    "halo2shell",
+    "activemq compromise",
+    "papercut exploitation"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b36394d728dd873aeac3f19"
+  },
+  {
+   "name": "ClearFake Ninety Minutes of Silence, Then a Hidden Browser",
+   "summary": "An Amatera stealer sample distributed via ClearFake was detonated in a domain-joined Windows 10 environment. Within 57 seconds, the stealer exfiltrated 2.45 MB of data and deployed four additional payloads: an…",
+   "date": "2026-12-31T07:04:28+00:00",
+   "author": "AlienVault",
+   "adversary": null,
+   "malware": [
+    "Amatera",
+    "ACRStealer",
+    "NetSupport",
+    "ThreatNeedle - S0665"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "hidden-browser",
+    "amatera",
+    "netsupport",
+    "acrstealer",
+    "clearfake",
+    "etherhiding"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b35fe7c00034775d6c33be2"
+  },
   {
    "name": "iPhone Stealer Hides Its Server List in Nike and Facebook Logos",
    "summary": "An active campaign tracked as P7 targets iPhone users through a sophisticated data stealer that conceals command-and-control server addresses within pixels of stolen brand logos stored on public cloud platforms. The…",
@@ -422,95 +466,42 @@
    "url": "https://otx.alienvault.com/pulse/6b325b70f024d2c9d9e4b77f"
   },
   {
-   "name": "Coruna iPhone Exploit Kit Found on Website Delivering ClickFix Windows Malware",
-   "summary": "A compromised website simultaneously hosted the Coruna iPhone exploit kit and a fake Cloudflare verification page targeting Windows systems. The iPhone exploit can compromise vulnerable iOS devices running versions 13.0…",
-   "date": "2026-12-28T08:42:10+00:00",
+   "name": "Silent takeover: New Android malware secretly streams screens",
+   "summary": "In September 2026, researchers discovered TZRat, a sophisticated Android Remote Access Trojan targeting financial information in Romania and UAE. The malware exploits Android Debug Bridge to gain shell-level privileges…",
+   "date": "2026-12-01T14:30:36+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "Coruna"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "coruna",
-    "powershell infection",
-    "ios",
-    "process injection",
-    "iphone exploit",
-    "clickfix"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b3220e24a6908f65714b7e4"
-  },
-  {
-   "name": "UAC-0184: Goodbye Remcos, Hello ZR Agent",
-   "summary": "Between March and June 2026, UAC-0184 consistently deployed Remcos RAT through HijackLoader. Two campaigns in December 2026 introduced a new Rust-based remote access tool dubbed ZR Agent, featuring 36 commands including…",
-   "date": "2026-12-28T08:37:46+00:00",
-   "author": "AlienVault",
-   "adversary": "UAC-0184",
-   "malware": [
-    "Remcos",
-    "HijackLoader",
-    "ZR Agent"
+    "TZRat",
+    "ToxicPanda",
+    "RatHat",
+    "THost9",
+    "RedHook",
+    "PromptSpy"
    ],
    "countries": [
-    "Ukraine"
+    "Romania",
+    "United Arab Emirates"
    ],
    "industries": [
-    "Government",
-    "Defense"
+    "Finance"
    ],
    "tags": [
-    "ukraine targeting",
-    "zr agent",
-    "uac-0184",
-    "rust rat",
-    "hijackloader",
-    "qt sideloading"
+    "screen streaming",
+    "accessibility services abuse",
+    "toxicpanda",
+    "adb exploitation",
+    "rathat",
+    "scrcpy"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b321fdaa14489b19e278308"
-  },
-  {
-   "name": "PartyLine – The card-skimming crew behind PaperCut",
-   "summary": "A sophisticated card-skimming operation compromised over 300 payment pages across eight countries, targeting portals for parking fines, utility bills, property taxes, social security, and retail platforms. The…",
-   "date": "2026-12-28T08:36:16+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "PaperCut",
-    "ChatSDK"
-   ],
-   "countries": [
-    "United States of America",
-    "Australia",
-    "Canada",
-    "Colombia",
-    "Costa Rica",
-    "El Salvador"
-   ],
-   "industries": [
-    "Government",
-    "Media",
-    "Retail",
-    "Transportation",
-    "Hospitality"
-   ],
-   "tags": [
-    "papercut",
-    "jsdelivr",
-    "chatsdk",
-    "government-portals",
-    "webrtc",
-    "payment-pages"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b321f8003c57ed328003c0d"
+   "url": "https://otx.alienvault.com/pulse/6b0eda0c01390f21407bcbf1"
   }
  ],
  "updated": {
-  "threatfox": "2026-12-31T07:21:13+00:00",
-  "sans": "2026-12-31T07:21:13+00:00",
-  "otx": "2026-12-31T07:21:13+00:00",
-  "urlhaus": "2026-12-31T07:21:13+00:00"
+  "threatfox": "2026-12-31T15:33:14+00:00",
+  "sans": "2026-12-31T15:33:14+00:00",
+  "otx": "2026-12-31T15:33:14+00:00",
+  "urlhaus": "2026-12-31T15:33:14+00:00"
  },
- "generated_at": "2026-12-31T07:21:13+00:00"
+ "generated_at": "2026-12-31T15:33:14+00:00"
 }
