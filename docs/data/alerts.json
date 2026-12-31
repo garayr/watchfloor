@@ -1,6 +1,27 @@
 {
  "alerts": [
   {
+   "id": "CVE-2026-160777",
+   "date": "2026-12-31",
+   "src": "CISA",
+   "vendor": "Halo Service Solutions HaloPSA",
+   "vendor_name": "Halo Service Solutions",
+   "product": "HaloPSA",
+   "title": "Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+   "detail": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords…",
+   "todo": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or…",
+   "due": "2027-01-03",
+   "ransomware": false,
+   "cves": [
+    "CVE-2026-160777"
+   ],
+   "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-160777",
+   "kev": true,
+   "epss": 0.0145,
+   "cvss": 9.3,
+   "sev": "critical"
+  },
+  {
    "id": "CVE-2026-107105",
    "date": "2026-12-30",
    "src": "CISA",
