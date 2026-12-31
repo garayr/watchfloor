@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T19:27:40+00:00",
+ "generated_at": "2026-12-31T00:34:52+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -10,10 +10,14 @@
   },
   {
    "name": "thegentlemen",
-   "count": 12
+   "count": 11
   },
   {
    "name": "Red John",
+   "count": 10
+  },
+  {
+   "name": "qilin",
    "count": 9
   },
   {
@@ -22,10 +26,6 @@
   },
   {
    "name": "Booba Project",
-   "count": 6
-  },
-  {
-   "name": "qilin",
    "count": 6
   },
   {
@@ -40,7 +40,7 @@
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 21
+   "count": 20
   },
   {
    "name": "Professional Services",
@@ -51,15 +51,15 @@
    "count": 11
   },
   {
+   "name": "Technology",
+   "count": 9
+  },
+  {
    "name": "Financial Services",
    "count": 8
   },
   {
    "name": "Other",
-   "count": 8
-  },
-  {
-   "name": "Technology",
    "count": 8
   }
  ],
@@ -89,6 +89,12 @@
    "lon": -79.4
   },
   {
+   "code": "DE",
+   "count": 3,
+   "lat": 50.1,
+   "lon": 8.7
+  },
+  {
    "code": "FR",
    "count": 3,
    "lat": 48.9,
@@ -105,18 +111,6 @@
    "count": 2,
    "lat": 48.2,
    "lon": 16.4
-  },
-  {
-   "code": "DE",
-   "count": 2,
-   "lat": 50.1,
-   "lon": 8.7
-  },
-  {
-   "code": "GB",
-   "count": 2,
-   "lat": 51.5,
-   "lon": -0.1
   },
   {
    "code": "IN",
@@ -185,6 +179,12 @@
    "lon": 31.2
   },
   {
+   "code": "GB",
+   "count": 1,
+   "lat": 51.5,
+   "lon": -0.1
+  },
+  {
    "code": "GR",
    "count": 1,
    "lat": 38.0,
@@ -207,12 +207,6 @@
    "count": 1,
    "lat": 19.4,
    "lon": -99.1
-  },
-  {
-   "code": "NG",
-   "count": 1,
-   "lat": 6.5,
-   "lon": 3.4
   },
   {
    "code": "NO",
@@ -240,6 +234,42 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Berger Logistik",
+   "group": "qilin",
+   "date": "2026-12-30T18:23:43+00:00",
+   "attack_date": "2026-12-30",
+   "country": "DE",
+   "sector": "Transportation",
+   "url": "https://www.ransomware.live/id/QmVyZ2VyIExvZ2lzdGlrQHFpbGlu"
+  },
+  {
+   "victim": "Amerilodge Group",
+   "group": "qilin",
+   "date": "2026-12-30T18:23:06+00:00",
+   "attack_date": "2026-12-30",
+   "country": "US",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/QW1lcmlsb2RnZSBHcm91cEBxaWxpbg=="
+  },
+  {
+   "victim": "National Beverage",
+   "group": "qilin",
+   "date": "2026-12-30T18:22:27+00:00",
+   "attack_date": "2026-12-30",
+   "country": "US",
+   "sector": "Retail & E-Commerce",
+   "url": "https://www.ransomware.live/id/TmF0aW9uYWwgQmV2ZXJhZ2VAcWlsaW4="
+  },
+  {
+   "victim": "Exodus",
+   "group": "Red John",
+   "date": "2026-12-30T18:07:35+00:00",
+   "attack_date": "2026-12-30",
+   "country": null,
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/RXhvZHVzQFJlZCBKb2hu"
+  },
   {
    "victim": "Waller County Sheriff Office",
    "group": "rhysida",
@@ -626,15 +656,6 @@
    "country": "US",
    "sector": "Manufacturing",
    "url": "https://www.ransomware.live/id/VGVhZGl0IE5vcnRoIEFtZXJpY2FAdGhlZ2VudGxlbWVu"
-  },
-  {
-   "victim": "Abaco Systems",
-   "group": "thegentlemen",
-   "date": "2026-12-29T15:06:49+00:00",
-   "attack_date": "2026-12-27",
-   "country": "US",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/QWJhY28gU3lzdGVtc0B0aGVnZW50bGVtZW4="
   },
   {
    "victim": "ams OSRAM",
@@ -1112,33 +1133,6 @@
    "country": "KR",
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ=="
-  },
-  {
-   "victim": "All K Dental Group of Menifee",
-   "group": "bravox",
-   "date": "2026-12-27T18:45:00+00:00",
-   "attack_date": "2026-12-27",
-   "country": "US",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/QWxsIEsgRGVudGFsIEdyb3VwIG9mIE1lbmlmZWVAYnJhdm94"
-  },
-  {
-   "victim": "Bedford Swan Hotel and Thermal Spa",
-   "group": "rhysida",
-   "date": "2026-12-27T16:13:24+00:00",
-   "attack_date": "2026-12-27",
-   "country": "GB",
-   "sector": "Hospitality",
-   "url": "https://www.ransomware.live/id/QmVkZm9yZCBTd2FuIEhvdGVsIGFuZCBUaGVybWFsIFNwYUByaHlzaWRh"
-  },
-  {
-   "victim": "DBESL",
-   "group": "emperador",
-   "date": "2026-12-27T15:21:40+00:00",
-   "attack_date": "2026-12-27",
-   "country": "NG",
-   "sector": "Energy & Utilities",
-   "url": "https://www.ransomware.live/id/REJFU0xAZW1wZXJhZG9y"
   }
  ]
 }
