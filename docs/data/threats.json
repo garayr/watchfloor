@@ -2,44 +2,44 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2134,
-  "c2_servers": 1080,
+  "total_iocs": 2314,
+  "c2_servers": 1131,
   "families": [
    {
     "name": "Mozi",
-    "iocs": 196,
+    "iocs": 217,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "Mirai",
-    "iocs": 65,
-    "c2": 7,
+    "iocs": 127,
+    "c2": 15,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
    },
    {
     "name": "NjRAT",
-    "iocs": 61,
-    "c2": 4,
+    "iocs": 60,
+    "c2": 3,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat"
    },
    {
     "name": "ClearFake",
-    "iocs": 55,
+    "iocs": 56,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
+    "name": "Vidar",
+    "iocs": 47,
+    "c2": 44,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "Amadey",
     "iocs": 45,
     "c2": 45,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.amadey"
-   },
-   {
-    "name": "Vidar",
-    "iocs": 41,
-    "c2": 38,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "Unknown Loader",
@@ -54,54 +54,54 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.ravenstealer"
    },
    {
+    "name": "WARDENStealer",
+    "iocs": 34,
+    "c2": 34,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
+   },
+   {
     "name": "Venus Stealer",
     "iocs": 33,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/py.venus_stealer"
-   },
-   {
-    "name": "AMOS",
-    "iocs": 21,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 861,
+  "online": 837,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 493
-   },
-   {
-    "name": "github",
-    "count": 455
+    "count": 510
    },
    {
     "name": "js",
-    "count": 281
+    "count": 278
+   },
+   {
+    "name": "github",
+    "count": 277
    },
    {
     "name": "PolinRider",
-    "count": 276
-   },
-   {
-    "name": "exe",
-    "count": 177
-   },
-   {
-    "name": "SalatStealer",
-    "count": 176
+    "count": 274
    },
    {
     "name": "elf",
-    "count": 169
+    "count": 260
    },
    {
     "name": "TxDataHiding",
-    "count": 165
+    "count": 187
+   },
+   {
+    "name": "Mozi",
+    "count": 186
+   },
+   {
+    "name": "arm",
+    "count": 146
    }
   ]
  },
@@ -426,28 +426,6 @@
    "url": "https://otx.alienvault.com/pulse/6b329ab85377c542af2dc3f3"
   },
   {
-   "name": "BlueNoroff Uses ClickFix, Fileless PowerShell, and AI-Generated Fake Zoom Meetings to Target Web3 Sector",
-   "summary": "A sophisticated campaign attributed to BlueNoroff targeted a North American Web3/cryptocurrency company through spear-phishing with typo-squatted Zoom domains. The attack leveraged fake meeting interfaces that…",
-   "date": "2026-12-28T12:53:52+00:00",
-   "author": "AlienVault",
-   "adversary": "Lazarus Group",
-   "malware": [],
-   "countries": [],
-   "industries": [
-    "Finance",
-    "Technology"
-   ],
-   "tags": [
-    "telegram",
-    "web3",
-    "fake-meeting",
-    "cryptocurrency",
-    "deepfake",
-    "credential-theft"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b325be0454b25000bb3d11c"
-  },
-  {
    "name": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
    "summary": "A North Korea-linked APT group compromised over 1,900 victims across more than two dozen countries in a cryptocurrency-focused campaign active since November 2025. Attackers utilized fake Microsoft Teams and Zoom…",
    "date": "2026-12-28T12:52:00+00:00",
@@ -468,6 +446,24 @@
     "cryptocurrency"
    ],
    "url": "https://otx.alienvault.com/pulse/6b325b70f024d2c9d9e4b77f"
+  },
+  {
+   "name": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+   "summary": "Since December 18, 2026, threat actor Storm-3429 exploited compromised credentials from Ivanti IT Service Management cloud environments to access Microsoft Entra ID tenants. The actor used an agentic offensive framework…",
+   "date": "2026-12-24T09:25:09+00:00",
+   "author": "AlienVault",
+   "adversary": "Storm-3429",
+   "malware": [],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "microsoft graph",
+    "azure compromise",
+    "agentic offensive framework",
+    "credential theft",
+    "ivanti itsm"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b2ce4f5356dad5041c09200"
   },
   {
    "name": "Silent takeover: New Android malware secretly streams screens",
@@ -502,10 +498,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2026-12-31T21:31:45+00:00",
-  "sans": "2026-12-31T21:31:45+00:00",
-  "otx": "2026-12-31T21:31:45+00:00",
-  "urlhaus": "2026-12-31T21:31:45+00:00"
+  "threatfox": "2027-01-01T02:08:03+00:00",
+  "sans": "2027-01-01T02:08:03+00:00",
+  "otx": "2027-01-01T02:08:03+00:00",
+  "urlhaus": "2027-01-01T02:08:03+00:00"
  },
- "generated_at": "2026-12-31T21:31:45+00:00"
+ "generated_at": "2027-01-01T02:08:03+00:00"
 }
