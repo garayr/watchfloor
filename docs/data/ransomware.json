@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:41:58+00:00",
+ "generated_at": "2027-01-01T17:44:07+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -13,19 +13,15 @@
    "count": 9
   },
   {
+   "name": "Wasp",
+   "count": 8
+  },
+  {
    "name": "qilin",
    "count": 8
   },
   {
-   "name": "Wasp",
-   "count": 7
-  },
-  {
    "name": "Booba Project",
-   "count": 6
-  },
-  {
-   "name": "payload",
    "count": 6
   },
   {
@@ -35,52 +31,44 @@
   {
    "name": "rhysida",
    "count": 5
+  },
+  {
+   "name": "BrainCipher",
+   "count": 3
   }
  ],
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 21
-  },
-  {
-   "name": "Manufacturing",
-   "count": 13
+   "count": 23
   },
   {
    "name": "Professional Services",
    "count": 13
   },
   {
+   "name": "Manufacturing",
+   "count": 10
+  },
+  {
    "name": "Financial Services",
    "count": 9
   },
   {
-   "name": "Retail & E-Commerce",
+   "name": "Technology",
    "count": 7
   },
   {
-   "name": "Technology",
-   "count": 7
+   "name": "Retail & E-Commerce",
+   "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 45,
+   "count": 48,
    "lat": 39.0,
    "lon": -77.5
-  },
-  {
-   "code": "DE",
-   "count": 4,
-   "lat": 50.1,
-   "lon": 8.7
-  },
-  {
-   "code": "IT",
-   "count": 4,
-   "lat": 41.9,
-   "lon": 12.5
   },
   {
    "code": "AU",
@@ -95,10 +83,10 @@
    "lon": -79.4
   },
   {
-   "code": "ES",
+   "code": "DE",
    "count": 3,
-   "lat": 40.4,
-   "lon": -3.7
+   "lat": 50.1,
+   "lon": 8.7
   },
   {
    "code": "FR",
@@ -119,10 +107,22 @@
    "lon": -46.6
   },
   {
-   "code": "TW",
+   "code": "ES",
    "count": 2,
-   "lat": 25.0,
-   "lon": 121.5
+   "lat": 40.4,
+   "lon": -3.7
+  },
+  {
+   "code": "IN",
+   "count": 2,
+   "lat": 19.1,
+   "lon": 72.9
+  },
+  {
+   "code": "IT",
+   "count": 2,
+   "lat": 41.9,
+   "lon": 12.5
   },
   {
    "code": "AT",
@@ -185,12 +185,6 @@
    "lon": 23.7
   },
   {
-   "code": "IN",
-   "count": 1,
-   "lat": 19.1,
-   "lon": 72.9
-  },
-  {
    "code": "MM",
    "count": 1,
    "lat": 16.8,
@@ -227,6 +221,12 @@
    "lon": -61.5
   },
   {
+   "code": "TW",
+   "count": 1,
+   "lat": 25.0,
+   "lon": 121.5
+  },
+  {
    "code": "ZA",
    "count": 1,
    "lat": -26.2,
@@ -234,6 +234,60 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Rishabh Instruments Pvt",
+   "group": "Eclipse",
+   "date": "2027-01-01T12:23:02+00:00",
+   "attack_date": "2027-01-01",
+   "country": "IN",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/UmlzaGFiaCBJbnN0cnVtZW50cyBQdnRARWNsaXBzZQ=="
+  },
+  {
+   "victim": "YTI",
+   "group": "Eclipse",
+   "date": "2027-01-01T12:22:29+00:00",
+   "attack_date": "2027-01-01",
+   "country": "US",
+   "sector": "Transportation",
+   "url": "https://www.ransomware.live/id/WVRJQEVjbGlwc2U="
+  },
+  {
+   "victim": "T***",
+   "group": "Paradox",
+   "date": "2027-01-01T10:56:49+00:00",
+   "attack_date": "2027-01-01",
+   "country": null,
+   "sector": "Not Found",
+   "url": "https://www.ransomware.live/id/VCoqKkBQYXJhZG94"
+  },
+  {
+   "victim": "Thrustmaster",
+   "group": "Whitearmor",
+   "date": "2027-01-01T10:47:26+00:00",
+   "attack_date": "2026-12-29",
+   "country": "US",
+   "sector": "Technology",
+   "url": "https://www.ransomware.live/id/VGhydXN0bWFzdGVyQFdoaXRlYXJtb3I="
+  },
+  {
+   "victim": "DFD Russell Medical",
+   "group": "incransom",
+   "date": "2027-01-01T09:31:16+00:00",
+   "attack_date": "2027-01-01",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/REZEIFJ1c3NlbGwgTWVkaWNhbEBpbmNyYW5zb20="
+  },
+  {
+   "victim": "API Healthcare (Symplr)",
+   "group": "Wasp",
+   "date": "2027-01-01T09:20:57+00:00",
+   "attack_date": "2027-01-01",
+   "country": "US",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/QVBJIEhlYWx0aGNhcmUgKFN5bXBscilAV2FzcA=="
+  },
   {
    "victim": "Carrington Colleges Group",
    "group": "osiris",
@@ -784,24 +838,6 @@
    "url": "https://www.ransomware.live/id/U2lsaWNvbndhcmUgUHJlY2lzaW9uIEluZHVzdHJpZXNAdGhlZ2VudGxlbWVu"
   },
   {
-   "victim": "ASE Technology Holding",
-   "group": "thegentlemen",
-   "date": "2026-12-29T15:05:26+00:00",
-   "attack_date": "2026-12-28",
-   "country": "TW",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/QVNFIFRlY2hub2xvZ3kgSG9sZGluZ0B0aGVnZW50bGVtZW4="
-  },
-  {
-   "victim": "Amkor Technology",
-   "group": "thegentlemen",
-   "date": "2026-12-29T15:05:05+00:00",
-   "attack_date": "2026-12-28",
-   "country": "US",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/QW1rb3IgVGVjaG5vbG9neUB0aGVnZW50bGVtZW4="
-  },
-  {
    "victim": "First Presbyterian Church",
    "group": "qilin",
    "date": "2026-12-29T13:05:58+00:00",
@@ -1097,42 +1133,6 @@
    "country": "CA",
    "sector": "Financial Services",
    "url": "https://www.ransomware.live/id/c3RvbmVyaWRnZWluc3VyYW5jZS5jYUBCcmFpbkNpcGhlcg=="
-  },
-  {
-   "victim": "REMASA",
-   "group": "payload",
-   "date": "2026-12-28T12:59:27+00:00",
-   "attack_date": "2026-12-28",
-   "country": "ES",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/UkVNQVNBQHBheWxvYWQ="
-  },
-  {
-   "victim": "QS Informatica",
-   "group": "payload",
-   "date": "2026-12-28T11:49:24+00:00",
-   "attack_date": "2026-12-28",
-   "country": "IT",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/UVMgSW5mb3JtYXRpY2FAcGF5bG9hZA=="
-  },
-  {
-   "victim": "BMB Gesellschaft für Materialprüfung mbH",
-   "group": "payload",
-   "date": "2026-12-28T11:48:03+00:00",
-   "attack_date": "2026-12-28",
-   "country": "DE",
-   "sector": "Manufacturing",
-   "url": "https://www.ransomware.live/id/Qk1CIEdlc2VsbHNjaGFmdCBmw7xyIE1hdGVyaWFscHLDvGZ1bmcgbWJIQHBheWxvYWQ="
-  },
-  {
-   "victim": "NIPAL",
-   "group": "payload",
-   "date": "2026-12-28T11:46:40+00:00",
-   "attack_date": "2026-12-28",
-   "country": "IT",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/TklQQUxAcGF5bG9hZA=="
   }
  ]
 }
