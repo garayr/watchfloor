@@ -2,26 +2,32 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 1958,
-  "c2_servers": 639,
+  "total_iocs": 2257,
+  "c2_servers": 775,
   "families": [
    {
     "name": "Mozi",
-    "iocs": 224,
+    "iocs": 240,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
    },
    {
     "name": "Vidar",
-    "iocs": 165,
-    "c2": 45,
+    "iocs": 161,
+    "c2": 41,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
    },
    {
     "name": "Mirai",
-    "iocs": 145,
-    "c2": 16,
+    "iocs": 158,
+    "c2": 20,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
+    "name": "Unknown Loader",
+    "iocs": 64,
+    "c2": 4,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "Coruna",
@@ -30,27 +36,27 @@
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/ios.coruna"
    },
    {
+    "name": "ClearFake",
+    "iocs": 51,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
     "name": "WARDENStealer",
     "iocs": 50,
     "c2": 50,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.warden_stealer"
    },
    {
-    "name": "ClearFake",
-    "iocs": 46,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
-   },
-   {
-    "name": "Unknown Loader",
-    "iocs": 41,
-    "c2": 4,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
+    "name": "Unknown RAT",
+    "iocs": 38,
+    "c2": 12,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_rat"
    },
    {
     "name": "NjRAT",
-    "iocs": 37,
-    "c2": 4,
+    "iocs": 35,
+    "c2": 2,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat"
    },
    {
@@ -58,60 +64,117 @@
     "iocs": 26,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
-   },
-   {
-    "name": "AMOS",
-    "iocs": 21,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 866,
+  "online": 768,
   "top_tags": [
    {
     "name": "DEVPOPPER",
-    "count": 583
+    "count": 390
    },
    {
     "name": "elf",
-    "count": 208
+    "count": 386
    },
    {
     "name": "arm",
-    "count": 177
+    "count": 269
    },
    {
     "name": "honeypot",
-    "count": 166
+    "count": 227
    },
    {
     "name": "hajime",
-    "count": 157
+    "count": 218
    },
    {
     "name": "telnet",
-    "count": 157
-   },
-   {
-    "name": "Mozi",
-    "count": 104
+    "count": 218
    },
    {
     "name": "mirai",
-    "count": 99
+    "count": 147
+   },
+   {
+    "name": "Mozi",
+    "count": 134
    }
   ]
  },
  "ports": [
   {
-   "port": 43,
+   "port": 443,
+   "service": "Web (HTTPS)",
+   "records": 741444,
+   "targets": 276,
+   "sources": 19302
+  },
+  {
+   "port": 2222,
    "service": null,
-   "records": 1385,
-   "targets": 7,
-   "sources": 2
+   "records": 410310,
+   "targets": 276,
+   "sources": 8492
+  },
+  {
+   "port": 23,
+   "service": "Telnet",
+   "records": 353661,
+   "targets": 282,
+   "sources": 6688
+  },
+  {
+   "port": 22,
+   "service": "SSH",
+   "records": 309054,
+   "targets": 295,
+   "sources": 8055
+  },
+  {
+   "port": 80,
+   "service": "Web (HTTP)",
+   "records": 229300,
+   "targets": 262,
+   "sources": 8729
+  },
+  {
+   "port": 6881,
+   "service": null,
+   "records": 87962,
+   "targets": 243,
+   "sources": 2920
+  },
+  {
+   "port": 8080,
+   "service": "Web proxy",
+   "records": 79622,
+   "targets": 284,
+   "sources": 4762
+  },
+  {
+   "port": 16767,
+   "service": null,
+   "records": 77717,
+   "targets": 34,
+   "sources": 3324
+  },
+  {
+   "port": 9000,
+   "service": null,
+   "records": 76214,
+   "targets": 266,
+   "sources": 2936
+  },
+  {
+   "port": 8000,
+   "service": "Web (alt)",
+   "records": 72432,
+   "targets": 270,
+   "sources": 3595
   }
  ],
  "ports_date": "2027-01-01",
@@ -435,10 +498,10 @@
   }
  ],
  "updated": {
-  "threatfox": "2027-01-01T17:44:07+00:00",
-  "sans": "2027-01-01T17:44:07+00:00",
-  "otx": "2027-01-01T17:44:07+00:00",
-  "urlhaus": "2027-01-01T17:44:07+00:00"
+  "threatfox": "2027-01-01T22:54:45+00:00",
+  "sans": "2027-01-01T22:54:45+00:00",
+  "otx": "2027-01-01T22:54:45+00:00",
+  "urlhaus": "2027-01-01T22:54:45+00:00"
  },
- "generated_at": "2027-01-01T17:44:07+00:00"
+ "generated_at": "2027-01-01T22:54:45+00:00"
 }

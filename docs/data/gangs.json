@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:44:07+00:00",
+ "generated_at": "2027-01-01T22:54:45+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -652,8 +652,8 @@
    "description": "Rhysida is a ransomware-as-a-service (RAAS) group that emerged in May 2023. The group utilizes a namesake ransomware through phishing attacks and Cobalt Strike to breach the targets' networks and deploy their payloads. The group threatens to publicly distribute exfiltrated data if the ransom is not paid, and it's worth mentioning that Rhysida is still in the early stages of development. The ransomware leaves PDF notes in the affected folders, instructing victims to contact the group through its portal, and payment is made via Bitcoin. After encryption, the ransomware appends the extension '.ryshida' to encrypted files. Source: https://github.com/crocodyli/ThreatActors-TTPs",
    "aliases": [],
    "first_seen": "2023-06-05",
-   "last_seen": "2026-12-25",
-   "victims_total": 379,
+   "last_seen": "2026-12-30",
+   "victims_total": 387,
    "cves": [
     {
      "id": "CVE-2026-90436",
@@ -723,7 +723,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 153
+      "count": 159
      },
      {
       "name": "CA",
@@ -735,7 +735,7 @@
      },
      {
       "name": "GB",
-      "count": 12
+      "count": 13
      },
      {
       "name": "BR",
@@ -753,7 +753,7 @@
      },
      {
       "name": "Education",
-      "count": 62
+      "count": 64
      },
      {
       "name": "Healthcare",
@@ -761,11 +761,11 @@
      },
      {
       "name": "Manufacturing",
-      "count": 42
+      "count": 43
      },
      {
       "name": "Government & Defense",
-      "count": 39
+      "count": 41
      },
      {
       "name": "Technology",
@@ -774,10 +774,6 @@
     ]
    },
    "monthly": [
-    {
-     "month": "2026-01",
-     "count": 4
-    },
     {
      "month": "2026-02",
      "count": 6
@@ -820,11 +816,15 @@
     },
     {
      "month": "2026-12",
-     "count": 34
+     "count": 42
+    },
+    {
+     "month": "2027-01",
+     "count": 0
     }
    ],
-   "history_size": 379,
-   "updated": "2026-12-25T20:07:08+00:00"
+   "history_size": 387,
+   "updated": "2027-01-01T22:54:45+00:00"
   },
   "Doommageddon": {
    "name": "Doommageddon",
@@ -9965,6 +9965,92 @@
    ],
    "history_size": 2,
    "updated": "2026-12-31T07:21:13+00:00"
+  },
+  "Redpipe": {
+   "name": "Redpipe",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-12-08",
+   "last_seen": "2027-01-01",
+   "victims_total": 13,
+   "cves": [],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "RU",
+      "count": 3
+     },
+     {
+      "name": "IT",
+      "count": 1
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Hospitality",
+      "count": 1
+     },
+     {
+      "name": "Technology",
+      "count": 1
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 0
+    },
+    {
+     "month": "2026-09",
+     "count": 0
+    },
+    {
+     "month": "2026-10",
+     "count": 0
+    },
+    {
+     "month": "2026-11",
+     "count": 0
+    },
+    {
+     "month": "2026-12",
+     "count": 0
+    },
+    {
+     "month": "2027-01",
+     "count": 13
+    }
+   ],
+   "history_size": 13,
+   "updated": "2027-01-01T22:54:45+00:00"
   }
  }
 }
