@@ -4,6 +4,30 @@
    "group": "Breaches and ransomware",
    "items": [
     {
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers…",
+     "source": "The Hacker News",
+     "date": "2027-01-01T07:02:29+00:00",
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+     "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain…",
+     "source": "The Hacker News",
+     "date": "2027-01-01T06:54:38+00:00",
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+     "group": "Breaches and ransomware"
+    },
+    {
+     "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+     "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an…",
+     "source": "The Hacker News",
+     "date": "2027-01-01T02:03:26+00:00",
+     "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+     "group": "Breaches and ransomware"
+    },
+    {
      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
      "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
      "source": "BleepingComputer",
@@ -139,28 +163,23 @@
       "CVE-2026-94182",
       "CVE-2026-160616"
      ]
-    },
-    {
-     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-     "summary": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
-     "source": "SecurityWeek",
-     "date": "2026-12-29T17:58:28+00:00",
-     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-     "group": "Breaches and ransomware"
-    },
-    {
-     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-     "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which…",
-     "source": "The Hacker News",
-     "date": "2026-12-29T16:11:48+00:00",
-     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-     "group": "Breaches and ransomware"
     }
    ]
   },
   {
    "group": "Exploited right now",
    "items": [
+    {
+     "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+     "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added…",
+     "source": "The Hacker News",
+     "date": "2027-01-01T05:47:13+00:00",
+     "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+     "group": "Exploited right now",
+     "alerts": [
+      "CVE-2026-160777"
+     ]
+    },
     {
      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential…",
@@ -253,14 +272,6 @@
      "date": "2026-12-30T08:14:11+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
      "group": "Exploited right now"
-    },
-    {
-     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-     "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-     "source": "BleepingComputer",
-     "date": "2026-12-29T19:17:32+00:00",
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-     "group": "Exploited right now"
     }
    ]
   },
@@ -350,14 +361,6 @@
      "source": "BleepingComputer",
      "date": "2026-12-30T09:16:32+00:00",
      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-     "group": "Other news"
-    },
-    {
-     "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-     "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today…",
-     "source": "The Hacker News",
-     "date": "2026-12-29T16:11:45+00:00",
-     "url": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
      "group": "Other news"
     }
    ]

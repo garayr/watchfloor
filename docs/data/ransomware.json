@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:08:03+00:00",
+ "generated_at": "2027-01-01T09:41:58+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -17,7 +17,7 @@
    "count": 8
   },
   {
-   "name": "payload",
+   "name": "Wasp",
    "count": 7
   },
   {
@@ -25,8 +25,8 @@
    "count": 6
   },
   {
-   "name": "Wasp",
-   "count": 5
+   "name": "payload",
+   "count": 6
   },
   {
    "name": "play",
@@ -48,7 +48,7 @@
   },
   {
    "name": "Professional Services",
-   "count": 12
+   "count": 13
   },
   {
    "name": "Financial Services",
@@ -66,13 +66,13 @@
  "by_country": [
   {
    "code": "US",
-   "count": 43,
+   "count": 45,
    "lat": 39.0,
    "lon": -77.5
   },
   {
    "code": "DE",
-   "count": 5,
+   "count": 4,
    "lat": 50.1,
    "lon": 8.7
   },
@@ -83,16 +83,22 @@
    "lon": 12.5
   },
   {
-   "code": "BR",
+   "code": "AU",
    "count": 3,
-   "lat": -23.5,
-   "lon": -46.6
+   "lat": -33.9,
+   "lon": 151.2
   },
   {
    "code": "CA",
    "count": 3,
    "lat": 43.7,
    "lon": -79.4
+  },
+  {
+   "code": "ES",
+   "count": 3,
+   "lat": 40.4,
+   "lon": -3.7
   },
   {
    "code": "FR",
@@ -107,16 +113,10 @@
    "lon": 139.7
   },
   {
-   "code": "AU",
+   "code": "BR",
    "count": 2,
-   "lat": -33.9,
-   "lon": 151.2
-  },
-  {
-   "code": "ES",
-   "count": 2,
-   "lat": 40.4,
-   "lon": -3.7
+   "lat": -23.5,
+   "lon": -46.6
   },
   {
    "code": "TW",
@@ -191,18 +191,6 @@
    "lon": 72.9
   },
   {
-   "code": "KH",
-   "count": 1,
-   "lat": 11.6,
-   "lon": 104.9
-  },
-  {
-   "code": "KR",
-   "count": 1,
-   "lat": 37.6,
-   "lon": 127.0
-  },
-  {
    "code": "MM",
    "count": 1,
    "lat": 16.8,
@@ -227,6 +215,12 @@
    "lon": -9.1
   },
   {
+   "code": "SE",
+   "count": 1,
+   "lat": 59.3,
+   "lon": 18.1
+  },
+  {
    "code": "TT",
    "count": 1,
    "lat": 10.7,
@@ -240,6 +234,51 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Carrington Colleges Group",
+   "group": "osiris",
+   "date": "2027-01-01T04:39:12+00:00",
+   "attack_date": "2027-01-01",
+   "country": "US",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/Q2FycmluZ3RvbiBDb2xsZWdlcyBHcm91cEBvc2lyaXM="
+  },
+  {
+   "victim": "Yingli Green Energy Spain, S.L.U",
+   "group": "osiris",
+   "date": "2027-01-01T03:10:10+00:00",
+   "attack_date": "2027-01-01",
+   "country": "ES",
+   "sector": "Energy & Utilities",
+   "url": "https://www.ransomware.live/id/WWluZ2xpIEdyZWVuIEVuZXJneSBTcGFpbiwgUy5MLlVAb3Npcmlz"
+  },
+  {
+   "victim": "Carter Ledyard & Milburn",
+   "group": "Paradox",
+   "date": "2027-01-01T01:28:51+00:00",
+   "attack_date": "2027-01-01",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/Q2FydGVyIExlZHlhcmQgJiBNaWxidXJuQFBhcmFkb3g="
+  },
+  {
+   "victim": "Volvo Car Retail Solutions (TACDIS)",
+   "group": "Wasp",
+   "date": "2027-01-01T00:31:36+00:00",
+   "attack_date": "2027-01-01",
+   "country": "SE",
+   "sector": "Transportation",
+   "url": "https://www.ransomware.live/id/Vm9sdm8gQ2FyIFJldGFpbCBTb2x1dGlvbnMgKFRBQ0RJUylAV2FzcA=="
+  },
+  {
+   "victim": "Cabrini Health",
+   "group": "Wasp",
+   "date": "2027-01-01T00:31:02+00:00",
+   "attack_date": "2027-01-01",
+   "country": "AU",
+   "sector": "Healthcare",
+   "url": "https://www.ransomware.live/id/Q2FicmluaSBIZWFsdGhAV2FzcA=="
+  },
   {
    "victim": "freshedgefood",
    "group": "iah6477",
@@ -401,24 +440,6 @@
    "country": "US",
    "sector": "Government & Defense",
    "url": "https://www.ransomware.live/id/V2FsbGVyIENvdW50eSBTaGVyaWZmIE9mZmljZUByaHlzaWRh"
-  },
-  {
-   "victim": "moveciti.com",
-   "group": "Kodot",
-   "date": "2026-12-30T10:55:53+00:00",
-   "attack_date": "2026-12-28",
-   "country": "BR",
-   "sector": "Transportation",
-   "url": "https://www.ransomware.live/id/bW92ZWNpdGkuY29tQEtvZG90"
-  },
-  {
-   "victim": "interior.gov.kh",
-   "group": "Kodot",
-   "date": "2026-12-30T10:55:33+00:00",
-   "attack_date": "2026-12-28",
-   "country": "KH",
-   "sector": "Government & Defense",
-   "url": "https://www.ransomware.live/id/aW50ZXJpb3IuZ292LmtoQEtvZG90"
   },
   {
    "victim": "RJ-013 Redacted",
@@ -1112,33 +1133,6 @@
    "country": "IT",
    "sector": "Retail & E-Commerce",
    "url": "https://www.ransomware.live/id/TklQQUxAcGF5bG9hZA=="
-  },
-  {
-   "victim": "Silbersiepe Immobilien",
-   "group": "payload",
-   "date": "2026-12-28T11:45:18+00:00",
-   "attack_date": "2026-12-28",
-   "country": "DE",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/U2lsYmVyc2llcGUgSW1tb2JpbGllbkBwYXlsb2Fk"
-  },
-  {
-   "victim": "C******* C***********",
-   "group": "Falcon",
-   "date": "2026-12-28T10:53:07+00:00",
-   "attack_date": "2026-12-28",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/QyoqKioqKiogQyoqKioqKioqKioqQEZhbGNvbg=="
-  },
-  {
-   "victim": "GC Biopharma",
-   "group": "incransom",
-   "date": "2026-12-28T02:06:37+00:00",
-   "attack_date": "2026-12-28",
-   "country": "KR",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/R0MgQmlvcGhhcm1hQGluY3JhbnNvbQ=="
   }
  ]
 }
