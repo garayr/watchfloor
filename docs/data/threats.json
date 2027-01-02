@@ -2,44 +2,50 @@
  "infocon": "green",
  "malware": {
   "window": "24h",
-  "total_iocs": 2352,
-  "c2_servers": 755,
+  "total_iocs": 2190,
+  "c2_servers": 636,
   "families": [
    {
-    "name": "Mozi",
-    "iocs": 248,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
-   },
-   {
-    "name": "Vidar",
-    "iocs": 152,
-    "c2": 32,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
-   },
-   {
-    "name": "Mirai",
-    "iocs": 138,
-    "c2": 16,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
-   },
-   {
     "name": "Coruna",
-    "iocs": 84,
+    "iocs": 147,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/ios.coruna"
    },
    {
+    "name": "Vidar",
+    "iocs": 141,
+    "c2": 21,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.vidar"
+   },
+   {
+    "name": "Mozi",
+    "iocs": 134,
+    "c2": 0,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mozi"
+   },
+   {
+    "name": "Mirai",
+    "iocs": 131,
+    "c2": 11,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/elf.mirai"
+   },
+   {
     "name": "Unknown Loader",
-    "iocs": 76,
-    "c2": 4,
+    "iocs": 65,
+    "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/unknown_loader"
    },
    {
     "name": "ClearFake",
-    "iocs": 51,
+    "iocs": 48,
     "c2": 0,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.clearfake"
+   },
+   {
+    "name": "Sliver",
+    "iocs": 38,
+    "c2": 38,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.sliver"
    },
    {
     "name": "Unknown RAT",
@@ -49,59 +55,53 @@
    },
    {
     "name": "NjRAT",
-    "iocs": 36,
-    "c2": 3,
+    "iocs": 34,
+    "c2": 1,
     "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.njrat"
    },
    {
-    "name": "IClickFix",
-    "iocs": 26,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/js.iclickfix"
-   },
-   {
-    "name": "AMOS",
-    "iocs": 22,
-    "c2": 0,
-    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/osx.amos"
+    "name": "Cobalt Strike",
+    "iocs": 24,
+    "c2": 24,
+    "url": "https://malpedia.caad.fkie.fraunhofer.de/details/win.cobalt_strike"
    }
   ]
  },
  "urls": {
   "sample": 1000,
-  "online": 681,
+  "online": 692,
   "top_tags": [
    {
-    "name": "elf",
-    "count": 498
+    "name": "DEVPOPPER",
+    "count": 540
    },
    {
-    "name": "arm",
-    "count": 372
+    "name": "apk ",
+    "count": 193
+   },
+   {
+    "name": "RatHat",
+    "count": 178
+   },
+   {
+    "name": "elf",
+    "count": 146
+   },
+   {
+    "name": "TAJAPPS",
+    "count": 119
    },
    {
     "name": "honeypot",
-    "count": 328
+    "count": 107
+   },
+   {
+    "name": "arm",
+    "count": 101
    },
    {
     "name": "hajime",
-    "count": 319
-   },
-   {
-    "name": "telnet",
-    "count": 319
-   },
-   {
-    "name": "DEVPOPPER",
-    "count": 257
-   },
-   {
-    "name": "Mozi",
-    "count": 166
-   },
-   {
-    "name": "mirai",
-    "count": 135
+    "count": 96
    }
   ]
  },
@@ -358,96 +358,6 @@
    "url": "https://otx.alienvault.com/pulse/6b3449b2ecd4b0a273c5375f"
   },
   {
-   "name": "Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure",
-   "summary": "On 28 December 2026, a security incident was confirmed affecting Ansible Galaxy, the public registry for Ansible collections and roles. The platform has been offline since 26 December following attack activity that…",
-   "date": "2026-12-29T11:17:17+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [],
-   "countries": [],
-   "industries": [
-    "Technology"
-   ],
-   "tags": [
-    "ansible galaxy",
-    "credential theft",
-    "code execution",
-    "registry compromise",
-    "import worker exploitation",
-    "oauth tokens"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b3396bdb1e307c424443130"
-  },
-  {
-   "name": "Abuse With RMMs: The Needle in a Haystack",
-   "summary": "Attackers across financially motivated cybercrime and espionage campaigns are deploying legitimate remote monitoring and management (RMM) clients to gain control equivalent to remote access trojans. These signed…",
-   "date": "2026-12-28T17:24:15+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "Digger",
-    "Godzilla"
-   ],
-   "countries": [],
-   "industries": [
-    "Government"
-   ],
-   "tags": [
-    "godzilla",
-    "living-off-the-land",
-    "digger",
-    "digger rat",
-    "web shells",
-    "screenconnect"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b329b3f2f81a0597a0a56fe"
-  },
-  {
-   "name": "How we traced an AWS intrusion to three hosts",
-   "summary": "Elastic Threat Command investigated a CyberStrikeAI-assisted intrusion into AWS originating from IP address 43.240.29.11, a SonderCloud VPS in Hong Kong. Through analysis of historical service banners, SSH host keys…",
-   "date": "2026-12-28T17:22:00+00:00",
-   "author": "AlienVault",
-   "adversary": null,
-   "malware": [
-    "CyberStrikeAI",
-    "ARTEX",
-    "PentAGI"
-   ],
-   "countries": [],
-   "industries": [],
-   "tags": [
-    "ec2 enumeration",
-    "cloud infrastructure",
-    "pentagi",
-    "ai offensive security",
-    "aws intrusion",
-    "hong kong vps"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b329ab85377c542af2dc3f3"
-  },
-  {
-   "name": "Cloverworm: North Korean APT uses AI to Help Compromise More Than 1,900 Crypto and Financial Victims",
-   "summary": "A North Korea-linked APT group compromised over 1,900 victims across more than two dozen countries in a cryptocurrency-focused campaign active since November 2025. Attackers utilized fake Microsoft Teams and Zoom…",
-   "date": "2026-12-28T12:52:00+00:00",
-   "author": "AlienVault",
-   "adversary": "Cloverworm",
-   "malware": [],
-   "countries": [],
-   "industries": [
-    "Finance",
-    "Technology"
-   ],
-   "tags": [
-    "apt38",
-    "bluenoroff",
-    "cloverworm",
-    "web3",
-    "north korea",
-    "cryptocurrency"
-   ],
-   "url": "https://otx.alienvault.com/pulse/6b325b70f024d2c9d9e4b77f"
-  },
-  {
    "name": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
    "summary": "Since December 18, 2026, threat actor Storm-3429 exploited compromised credentials from Ivanti IT Service Management cloud environments to access Microsoft Entra ID tenants. The actor used an agentic offensive framework…",
    "date": "2026-12-24T09:25:09+00:00",
@@ -466,42 +376,147 @@
    "url": "https://otx.alienvault.com/pulse/6b2ce4f5356dad5041c09200"
   },
   {
-   "name": "Silent takeover: New Android malware secretly streams screens",
-   "summary": "In September 2026, researchers discovered TZRat, a sophisticated Android Remote Access Trojan targeting financial information in Romania and UAE. The malware exploits Android Debug Bridge to gain shell-level privileges…",
-   "date": "2026-12-01T14:30:36+00:00",
+   "name": "PhantomNet backdoor 2026: analysis and links to EAGERBEE, ShadowRelay, and HelloNet",
+   "summary": "Investigation into EAGERBEE backdoor activity revealed a previously undocumented HiveMind plugin supporting over 50 commands, deployed alongside ShadowRelay modular implant across dozens of infected hosts in Russia and…",
+   "date": "2026-12-03T08:42:38+00:00",
+   "author": "AlienVault",
+   "adversary": "CoughingDown",
+   "malware": [
+    "EAGERBEE",
+    "ShadowRelay",
+    "PhantomNet",
+    "HelloBackdoor",
+    "HiveMind",
+    "WasmLoader"
+   ],
+   "countries": [
+    "Belarus",
+    "Russian Federation"
+   ],
+   "industries": [
+    "Government",
+    "Education",
+    "Technology"
+   ],
+   "tags": [
+    "wasmloader",
+    "hellonet campaign",
+    "phantomnet",
+    "shadowrelay",
+    "hellobackdoor",
+    "typhoon loader"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b112b7e6353e7184ddf2083"
+  },
+  {
+   "name": "Redact Ransomware Group: Victims, Leak Site, TTPs & IOCs",
+   "summary": "Redact is a cybercrime group that emerged in May 2026, specializing in non-encrypting data extortion tactics after BlackFile ceased operations. The group targets high-value corporate entities primarily in healthcare…",
+   "date": "2026-12-03T08:24:13+00:00",
+   "author": "AlienVault",
+   "adversary": "Redact",
+   "malware": [],
+   "countries": [
+    "United States of America"
+   ],
+   "industries": [
+    "Healthcare",
+    "Finance",
+    "Hospitality",
+    "Manufacturing",
+    "Energy"
+   ],
+   "tags": [
+    "data extortion",
+    "vishing",
+    "mfa bypass",
+    "voice phishing",
+    "insurance sector"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b11272dd5aa86edc50f33d8"
+  },
+  {
+   "name": "Fake GTA VI Malware Exposes MoggyDay Hub",
+   "summary": "The launch of Grand Theft Auto VI provided cybercriminals an opportunity to distribute malware through fake game clients. Researchers uncovered a broader operation named MoggyDay Hub, active since September 2026…",
+   "date": "2026-12-03T08:19:39+00:00",
    "author": "AlienVault",
    "adversary": null,
    "malware": [
-    "TZRat",
-    "ToxicPanda",
-    "RatHat",
-    "THost9",
-    "RedHook",
-    "PromptSpy"
+    "PhotoCache",
+    "Chaos - S0220"
+   ],
+   "countries": [],
+   "industries": [],
+   "tags": [
+    "gaming lure",
+    "gta vi",
+    "clickfix",
+    "moggyday hub"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b11261b612407d871a4306a"
+  },
+  {
+   "name": "ShinyHunters Decoded: Imposters Vs. Returning Operators",
+   "summary": "ShinyHunters is a financially motivated data-theft and extortion group active since 2020, specializing in large-scale breaches and supply chain attacks. Following recent arrests, including member Rey in Jordan and…",
+   "date": "2026-12-03T08:13:48+00:00",
+   "author": "AlienVault",
+   "adversary": "ShinyHunters",
+   "malware": [
+    "FROSTBITE"
    ],
    "countries": [
-    "Romania",
-    "United Arab Emirates"
+    "United States of America",
+    "British Indian Ocean Territory",
+    "France",
+    "Germany",
+    "India",
+    "Kuwait"
    ],
    "industries": [
+    "Government",
+    "Finance",
+    "Telecommunications",
+    "Transportation",
+    "Healthcare",
+    "Technology"
+   ],
+   "tags": [
+    "data-breach",
+    "shinyhunters",
+    "voice-phishing",
+    "extortion",
+    "supply-chain-attacks",
+    "frostbite"
+   ],
+   "url": "https://otx.alienvault.com/pulse/6b1124bc0a825d34d3354a8a"
+  },
+  {
+   "name": "Optimizely Supply Chain Breach Highlights the Importance of Preemptive DNS",
+   "summary": "On November 16, 2026, an attacker exploited a vulnerability in Optimizely Web Experimentation to inject malicious JavaScript into approximately 178 customer websites, including major brands like BBC, CNN, Zoom…",
+   "date": "2026-12-03T04:04:01+00:00",
+   "author": "AlienVault",
+   "adversary": "BIBIL0DAY",
+   "malware": [],
+   "countries": [],
+   "industries": [
+    "Media",
+    "Technology",
     "Finance"
    ],
    "tags": [
-    "screen streaming",
-    "accessibility services abuse",
-    "toxicpanda",
-    "adb exploitation",
-    "rathat",
-    "scrcpy"
+    "ios exploits",
+    "supply chain attack",
+    "cryptocurrency theft",
+    "dns blocking",
+    "payment card theft"
    ],
-   "url": "https://otx.alienvault.com/pulse/6b0eda0c01390f21407bcbf1"
+   "url": "https://otx.alienvault.com/pulse/6b10ea311d1ff6e445ad1733"
   }
  ],
  "updated": {
-  "threatfox": "2027-01-02T03:01:21+00:00",
-  "sans": "2027-01-02T03:01:21+00:00",
-  "otx": "2027-01-02T03:01:21+00:00",
-  "urlhaus": "2027-01-02T03:01:21+00:00"
+  "threatfox": "2027-01-02T10:14:34+00:00",
+  "sans": "2027-01-02T10:14:34+00:00",
+  "otx": "2027-01-02T10:14:34+00:00",
+  "urlhaus": "2027-01-02T10:14:34+00:00"
  },
- "generated_at": "2027-01-02T03:01:21+00:00"
+ "generated_at": "2027-01-02T10:14:34+00:00"
 }

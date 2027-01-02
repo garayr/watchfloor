@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T03:01:21+00:00",
+ "generated_at": "2027-01-02T10:14:34+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -7,10 +7,6 @@
   {
    "name": "N0n",
    "count": 18
-  },
-  {
-   "name": "Red John",
-   "count": 8
   },
   {
    "name": "Redpipe",
@@ -22,6 +18,10 @@
   },
   {
    "name": "Paradox",
+   "count": 5
+  },
+  {
+   "name": "Red John",
    "count": 5
   },
   {
@@ -40,19 +40,19 @@
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 22
+   "count": 19
   },
   {
    "name": "Professional Services",
-   "count": 10
+   "count": 11
   },
   {
    "name": "Manufacturing",
-   "count": 9
+   "count": 10
   },
   {
    "name": "Financial Services",
-   "count": 8
+   "count": 9
   },
   {
    "name": "Technology",
@@ -66,7 +66,7 @@
  "by_country": [
   {
    "code": "US",
-   "count": 40,
+   "count": 43,
    "lat": 39.0,
    "lon": -77.5
   },
@@ -77,16 +77,16 @@
    "lon": 8.7
   },
   {
-   "code": "IT",
-   "count": 4,
-   "lat": 41.9,
-   "lon": 12.5
-  },
-  {
    "code": "AU",
    "count": 3,
    "lat": -33.9,
    "lon": 151.2
+  },
+  {
+   "code": "IT",
+   "count": 3,
+   "lat": 41.9,
+   "lon": 12.5
   },
   {
    "code": "BR",
@@ -113,22 +113,10 @@
    "lon": 2.35
   },
   {
-   "code": "GB",
-   "count": 2,
-   "lat": 51.5,
-   "lon": -0.1
-  },
-  {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
    "lon": 72.9
-  },
-  {
-   "code": "JP",
-   "count": 2,
-   "lat": 35.7,
-   "lon": 139.7
   },
   {
    "code": "CA",
@@ -167,10 +155,22 @@
    "lon": -3.7
   },
   {
+   "code": "GB",
+   "count": 1,
+   "lat": 51.5,
+   "lon": -0.1
+  },
+  {
    "code": "GR",
    "count": 1,
    "lat": 38.0,
    "lon": 23.7
+  },
+  {
+   "code": "JP",
+   "count": 1,
+   "lat": 35.7,
+   "lon": 139.7
   },
   {
    "code": "KH",
@@ -228,6 +228,33 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Clayton Homes",
+   "group": "Whitearmor",
+   "date": "2027-01-02T03:59:11+00:00",
+   "attack_date": "2027-01-02",
+   "country": "US",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/Q2xheXRvbiBIb21lc0BXaGl0ZWFybW9y"
+  },
+  {
+   "victim": "GreenFi",
+   "group": "CuckLeaks",
+   "date": "2027-01-02T01:51:03+00:00",
+   "attack_date": "2027-01-02",
+   "country": "US",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/R3JlZW5GaUBDdWNrTGVha3M="
+  },
+  {
+   "victim": "Sovos",
+   "group": "Whitearmor",
+   "date": "2027-01-01T23:29:02+00:00",
+   "attack_date": "2027-01-01",
+   "country": "US",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/U292b3NAV2hpdGVhcm1vcg=="
+  },
   {
    "victim": "Chartwell Law",
    "group": "Paradox",
@@ -713,33 +740,6 @@
    "country": null,
    "sector": "Healthcare",
    "url": "https://www.ransomware.live/id/UHJvZmV4QFJlZCBKb2hu"
-  },
-  {
-   "victim": "Chiesi",
-   "group": "Red John",
-   "date": "2026-12-30T10:00:32+00:00",
-   "attack_date": "2026-12-29",
-   "country": "IT",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/Q2hpZXNpQFJlZCBKb2hu"
-  },
-  {
-   "victim": "AstraZeneca",
-   "group": "Red John",
-   "date": "2026-12-30T09:59:57+00:00",
-   "attack_date": "2026-12-29",
-   "country": "GB",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/QXN0cmFaZW5lY2FAUmVkIEpvaG4="
-  },
-  {
-   "victim": "Takeda",
-   "group": "Red John",
-   "date": "2026-12-30T09:59:23+00:00",
-   "attack_date": "2026-12-29",
-   "country": "JP",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu"
   },
   {
    "victim": "MIBA College",
