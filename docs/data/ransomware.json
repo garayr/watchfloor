@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T22:54:45+00:00",
+ "generated_at": "2027-01-02T03:01:21+00:00",
  "source": "Ransomware.live",
  "window_days": 7,
  "total": 100,
@@ -10,19 +10,19 @@
   },
   {
    "name": "Red John",
-   "count": 9
+   "count": 8
   },
   {
    "name": "Redpipe",
    "count": 8
   },
   {
-   "name": "qilin",
-   "count": 8
-  },
-  {
    "name": "Booba Project",
    "count": 6
+  },
+  {
+   "name": "Paradox",
+   "count": 5
   },
   {
    "name": "Wasp",
@@ -40,65 +40,53 @@
  "by_sector": [
   {
    "name": "Healthcare",
-   "count": 23
+   "count": 22
   },
   {
    "name": "Professional Services",
-   "count": 11
-  },
-  {
-   "name": "Technology",
-   "count": 8
-  },
-  {
-   "name": "Financial Services",
-   "count": 7
+   "count": 10
   },
   {
    "name": "Manufacturing",
+   "count": 9
+  },
+  {
+   "name": "Financial Services",
+   "count": 8
+  },
+  {
+   "name": "Technology",
    "count": 7
   },
   {
-   "name": "Retail & E-Commerce",
+   "name": "Hospitality",
    "count": 6
   }
  ],
  "by_country": [
   {
    "code": "US",
-   "count": 43,
+   "count": 40,
    "lat": 39.0,
    "lon": -77.5
+  },
+  {
+   "code": "DE",
+   "count": 5,
+   "lat": 50.1,
+   "lon": 8.7
+  },
+  {
+   "code": "IT",
+   "count": 4,
+   "lat": 41.9,
+   "lon": 12.5
   },
   {
    "code": "AU",
    "count": 3,
    "lat": -33.9,
    "lon": 151.2
-  },
-  {
-   "code": "DE",
-   "count": 3,
-   "lat": 50.1,
-   "lon": 8.7
-  },
-  {
-   "code": "FR",
-   "count": 3,
-   "lat": 48.9,
-   "lon": 2.35
-  },
-  {
-   "code": "IT",
-   "count": 3,
-   "lat": 41.9,
-   "lon": 12.5
-  },
-  {
-   "code": "JP",
-   "count": 3,
-   "lat": 35.7,
-   "lon": 139.7
   },
   {
    "code": "BR",
@@ -119,16 +107,28 @@
    "lon": 31.2
   },
   {
-   "code": "ES",
+   "code": "FR",
    "count": 2,
-   "lat": 40.4,
-   "lon": -3.7
+   "lat": 48.9,
+   "lon": 2.35
+  },
+  {
+   "code": "GB",
+   "count": 2,
+   "lat": 51.5,
+   "lon": -0.1
   },
   {
    "code": "IN",
    "count": 2,
    "lat": 19.1,
    "lon": 72.9
+  },
+  {
+   "code": "JP",
+   "count": 2,
+   "lat": 35.7,
+   "lon": 139.7
   },
   {
    "code": "CA",
@@ -161,16 +161,22 @@
    "lon": 14.4
   },
   {
-   "code": "GB",
+   "code": "ES",
    "count": 1,
-   "lat": 51.5,
-   "lon": -0.1
+   "lat": 40.4,
+   "lon": -3.7
   },
   {
    "code": "GR",
    "count": 1,
    "lat": 38.0,
    "lon": 23.7
+  },
+  {
+   "code": "KH",
+   "count": 1,
+   "lat": 11.6,
+   "lon": 104.9
   },
   {
    "code": "MM",
@@ -203,6 +209,12 @@
    "lon": 18.1
   },
   {
+   "code": "TR",
+   "count": 1,
+   "lat": 41.0,
+   "lon": 29.0
+  },
+  {
    "code": "TT",
    "count": 1,
    "lat": 10.7,
@@ -216,6 +228,78 @@
   }
  ],
  "victims": [
+  {
+   "victim": "Chartwell Law",
+   "group": "Paradox",
+   "date": "2027-01-01T22:55:42+00:00",
+   "attack_date": "2027-01-01",
+   "country": "GB",
+   "sector": "Professional Services",
+   "url": "https://www.ransomware.live/id/Q2hhcnR3ZWxsIExhd0BQYXJhZG94"
+  },
+  {
+   "victim": "Y.CO (moodboard PII + gated inventory exposure)",
+   "group": "h4x0r LAaB",
+   "date": "2027-01-01T22:06:23+00:00",
+   "attack_date": "2027-01-01",
+   "country": "MC",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/WS5DTyAobW9vZGJvYXJkIFBJSSArIGdhdGVkIGludmVudG9yeSBleHBvc3VyZSlAaDR4MHIgTEFhQg=="
+  },
+  {
+   "victim": "Sanlorenzoyacht.com (Appdealer customer records + Staff)",
+   "group": "h4x0r LAaB",
+   "date": "2027-01-01T22:06:03+00:00",
+   "attack_date": "2027-01-01",
+   "country": "IT",
+   "sector": "Hospitality",
+   "url": "https://www.ransomware.live/id/U2FubG9yZW56b3lhY2h0LmNvbSAoQXBwZGVhbGVyIGN1c3RvbWVyIHJlY29yZHMgKyBTdGFmZilAaDR4MHIgTEFhQg=="
+  },
+  {
+   "victim": "rupp.edu.kh",
+   "group": "Kodot",
+   "date": "2027-01-01T19:52:55+00:00",
+   "attack_date": "2027-01-01",
+   "country": "KH",
+   "sector": "Education",
+   "url": "https://www.ransomware.live/id/cnVwcC5lZHUua2hAS29kb3Q="
+  },
+  {
+   "victim": "*****.gouv.fr",
+   "group": "Kodot",
+   "date": "2027-01-01T19:52:41+00:00",
+   "attack_date": "2027-01-01",
+   "country": "FR",
+   "sector": "Government & Defense",
+   "url": "https://www.ransomware.live/id/KioqKiouZ291di5mckBLb2RvdA=="
+  },
+  {
+   "victim": "RUMP STRAHLANLAGEN GmbH & Co. KG",
+   "group": "payload",
+   "date": "2027-01-01T19:13:22+00:00",
+   "attack_date": "2027-01-01",
+   "country": "DE",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/UlVNUCBTVFJBSExBTkxBR0VOIEdtYkggJiBDby4gS0dAcGF5bG9hZA=="
+  },
+  {
+   "victim": "Springer GmbH",
+   "group": "payload",
+   "date": "2027-01-01T19:12:31+00:00",
+   "attack_date": "2027-01-01",
+   "country": "DE",
+   "sector": "Manufacturing",
+   "url": "https://www.ransomware.live/id/U3ByaW5nZXIgR21iSEBwYXlsb2Fk"
+  },
+  {
+   "victim": "AXA Sigorta",
+   "group": "Wasp",
+   "date": "2027-01-01T18:53:54+00:00",
+   "attack_date": "2027-01-01",
+   "country": "TR",
+   "sector": "Financial Services",
+   "url": "https://www.ransomware.live/id/QVhBIFNpZ29ydGFAV2FzcA=="
+  },
   {
    "victim": "B9822EE71B488F56",
    "group": "Redpipe",
@@ -658,15 +742,6 @@
    "url": "https://www.ransomware.live/id/VGFrZWRhQFJlZCBKb2hu"
   },
   {
-   "victim": "Sanofi",
-   "group": "Red John",
-   "date": "2026-12-30T09:58:48+00:00",
-   "attack_date": "2026-12-29",
-   "country": "FR",
-   "sector": "Healthcare",
-   "url": "https://www.ransomware.live/id/U2Fub2ZpQFJlZCBKb2hu"
-  },
-  {
    "victim": "MIBA College",
    "group": "Nothing",
    "date": "2026-12-30T09:38:03+00:00",
@@ -748,15 +823,6 @@
    "url": "https://www.ransomware.live/id/c3R1ZGlvZGVjaGlhcmEuZXVAbG9ja2JpdDU="
   },
   {
-   "victim": "Co-op Kyushu",
-   "group": "Wasp",
-   "date": "2026-12-29T23:29:36+00:00",
-   "attack_date": "2026-12-29",
-   "country": "JP",
-   "sector": "Retail & E-Commerce",
-   "url": "https://www.ransomware.live/id/Q28tb3AgS3l1c2h1QFdhc3A="
-  },
-  {
    "victim": "mccabes.com",
    "group": "2027 Dataleaks",
    "date": "2026-12-29T23:20:58+00:00",
@@ -811,15 +877,6 @@
    "url": "https://www.ransomware.live/id/R3JlYXRlciBNaWFtaSBDb252ZW50aW9uICYgVmlzaXRvcnMgQnVyZWF1QHJoeXNpZGE="
   },
   {
-   "victim": "Vertex",
-   "group": "qilin",
-   "date": "2026-12-29T19:55:34+00:00",
-   "attack_date": "2026-12-29",
-   "country": "US",
-   "sector": "Technology",
-   "url": "https://www.ransomware.live/id/VmVydGV4QHFpbGlu"
-  },
-  {
    "victim": "Company #11",
    "group": "OBSOFT",
    "date": "2026-12-29T19:23:49+00:00",
@@ -836,15 +893,6 @@
    "country": "US",
    "sector": "Government & Defense",
    "url": "https://www.ransomware.live/id/UXVpbmF1bHQgSW5kaWFuIE5hdGlvbkByaHlzaWRh"
-  },
-  {
-   "victim": "PLOMBIER.IN",
-   "group": "Alduin",
-   "date": "2026-12-29T16:50:17+00:00",
-   "attack_date": "2026-12-29",
-   "country": "FR",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/UExPTUJJRVIuSU5AQWxkdWlu"
   },
   {
    "victim": "Pinewood Inc",
@@ -910,15 +958,6 @@
    "url": "https://www.ransomware.live/id/RUxFQ1RST05JQyBQUk9DRVNTSU5HIFNFUlZJQ0VTIExMQ0BCb29iYSBQcm9qZWN0"
   },
   {
-   "victim": "First Presbyterian Church",
-   "group": "qilin",
-   "date": "2026-12-29T13:05:58+00:00",
-   "attack_date": "2026-12-29",
-   "country": "US",
-   "sector": "Other",
-   "url": "https://www.ransomware.live/id/Rmlyc3QgUHJlc2J5dGVyaWFuIENodXJjaEBxaWxpbg=="
-  },
-  {
    "victim": "SIRA KVINA",
    "group": "Sanguis",
    "date": "2026-12-29T11:56:47+00:00",
@@ -935,33 +974,6 @@
    "country": "CO",
    "sector": "Retail & E-Commerce",
    "url": "https://www.ransomware.live/id/TWFyY2FsaUByaHlzaWRh"
-  },
-  {
-   "victim": "Pan Brothers Associates Inc.",
-   "group": "qilin",
-   "date": "2026-12-29T11:34:25+00:00",
-   "attack_date": "2026-12-29",
-   "country": "US",
-   "sector": "Professional Services",
-   "url": "https://www.ransomware.live/id/UGFuIEJyb3RoZXJzIEFzc29jaWF0ZXMgSW5jLkBxaWxpbg=="
-  },
-  {
-   "victim": "Crue Universidades Españolas",
-   "group": "qilin",
-   "date": "2026-12-29T11:33:05+00:00",
-   "attack_date": "2026-12-29",
-   "country": "ES",
-   "sector": "Education",
-   "url": "https://www.ransomware.live/id/Q3J1ZSBVbml2ZXJzaWRhZGVzIEVzcGHDsW9sYXNAcWlsaW4="
-  },
-  {
-   "victim": "Resource One",
-   "group": "qilin",
-   "date": "2026-12-29T11:31:42+00:00",
-   "attack_date": "2026-12-29",
-   "country": null,
-   "sector": "Not Found",
-   "url": "https://www.ransomware.live/id/UmVzb3VyY2UgT25lQHFpbGlu"
   },
   {
    "victim": "QuickFee",
