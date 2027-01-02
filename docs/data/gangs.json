@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:14:34+00:00",
+ "generated_at": "2027-01-02T16:55:54+00:00",
  "source": "Ransomware.live",
  "gangs": {
   "thegentlemen": {
@@ -2353,136 +2353,6 @@
    "history_size": 26,
    "updated": "2026-12-19T19:38:42+00:00"
   },
-  "SilentRansomGroup": {
-   "name": "SilentRansomGroup",
-   "description": "A former Conti team aka Chatty Spider and UNC3753",
-   "aliases": [],
-   "first_seen": "2022-06-07",
-   "last_seen": "2026-12-02",
-   "victims_total": 222,
-   "cves": [],
-   "tools": [
-    "Rclone",
-    "WinSCP",
-    "AnyDesk",
-    "Bomgar",
-    "Zoho Assist"
-   ],
-   "techniques": [
-    "Valid Accounts",
-    "Phishing",
-    "Data from Cloud Storage",
-    "Archive Collected Data",
-    "Exfiltration over USB",
-    "Exfiltration Over Web Service",
-    "Remote Access Tools",
-    "Financial Theft",
-    "Spearphishing Voice"
-   ],
-   "links": [],
-   "targets": {
-    "countries": [
-     {
-      "name": "US",
-      "count": 140
-     },
-     {
-      "name": "DE",
-      "count": 6
-     },
-     {
-      "name": "GB",
-      "count": 3
-     },
-     {
-      "name": "CA",
-      "count": 2
-     },
-     {
-      "name": "RU",
-      "count": 1
-     }
-    ],
-    "sectors": [
-     {
-      "name": "Professional Services",
-      "count": 110
-     },
-     {
-      "name": "Financial Services",
-      "count": 42
-     },
-     {
-      "name": "Hospitality",
-      "count": 3
-     },
-     {
-      "name": "Energy & Utilities",
-      "count": 2
-     },
-     {
-      "name": "Manufacturing",
-      "count": 2
-     },
-     {
-      "name": "Retail & E-Commerce",
-      "count": 1
-     }
-    ]
-   },
-   "monthly": [
-    {
-     "month": "2026-01",
-     "count": 0
-    },
-    {
-     "month": "2026-02",
-     "count": 8
-    },
-    {
-     "month": "2026-03",
-     "count": 5
-    },
-    {
-     "month": "2026-04",
-     "count": 14
-    },
-    {
-     "month": "2026-05",
-     "count": 7
-    },
-    {
-     "month": "2026-06",
-     "count": 2
-    },
-    {
-     "month": "2026-07",
-     "count": 0
-    },
-    {
-     "month": "2026-08",
-     "count": 20
-    },
-    {
-     "month": "2026-09",
-     "count": 18
-    },
-    {
-     "month": "2026-10",
-     "count": 30
-    },
-    {
-     "month": "2026-11",
-     "count": 34
-    },
-    {
-     "month": "2026-12",
-     "count": 3
-    }
-   ],
-   "history_size": 222,
-   "updated": "2026-12-03T10:26:54+00:00"
-  },
   "Global Secret Group": {
    "name": "Global Secret Group",
    "description": null,
@@ -2754,8 +2624,8 @@
    "description": "Anubis is a ransomware-as-a-service group active since December 2024 that targets healthcare, engineering, construction, and professional services sectors, offering affiliates a flexible revenue split model and an optional destructive \"wipe mode\" alongside standard encryption.",
    "aliases": [],
    "first_seen": "2025-02-25",
-   "last_seen": "2026-12-12",
-   "victims_total": 126,
+   "last_seen": "2027-01-02",
+   "victims_total": 131,
    "cves": [],
    "tools": [],
    "techniques": [],
@@ -2764,7 +2634,7 @@
     "countries": [
      {
       "name": "US",
-      "count": 66
+      "count": 69
      },
      {
       "name": "GB",
@@ -2780,7 +2650,7 @@
      },
      {
       "name": "FR",
-      "count": 5
+      "count": 6
      },
      {
       "name": "CA",
@@ -2790,15 +2660,15 @@
     "sectors": [
      {
       "name": "Healthcare",
-      "count": 33
-     },
-     {
-      "name": "Manufacturing",
-      "count": 23
+      "count": 34
      },
      {
       "name": "Professional Services",
-      "count": 22
+      "count": 25
+     },
+     {
+      "name": "Manufacturing",
+      "count": 24
      },
      {
       "name": "Financial Services",
@@ -2815,10 +2685,6 @@
     ]
    },
    "monthly": [
-    {
-     "month": "2026-01",
-     "count": 5
-    },
     {
      "month": "2026-02",
      "count": 11
@@ -2861,11 +2727,15 @@
     },
     {
      "month": "2026-12",
-     "count": 3
+     "count": 7
+    },
+    {
+     "month": "2027-01",
+     "count": 1
     }
    ],
-   "history_size": 126,
-   "updated": "2026-12-13T13:52:44+00:00"
+   "history_size": 131,
+   "updated": "2027-01-02T16:55:54+00:00"
   },
   "lockbit5": {
    "name": "lockbit5",
@@ -10055,6 +9925,145 @@
    ],
    "history_size": 13,
    "updated": "2027-01-01T22:54:45+00:00"
+  },
+  "Panzer": {
+   "name": "Panzer",
+   "description": null,
+   "aliases": [],
+   "first_seen": "2026-08-05",
+   "last_seen": "2027-01-02",
+   "victims_total": 55,
+   "cves": [
+    {
+     "id": "CVE-2026-20131",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2026-50751",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2023-21529",
+     "cvss": null,
+     "label": null
+    },
+    {
+     "id": "CVE-2024-1708",
+     "cvss": null,
+     "label": null
+    }
+   ],
+   "tools": [],
+   "techniques": [],
+   "links": [],
+   "targets": {
+    "countries": [
+     {
+      "name": "DE",
+      "count": 6
+     },
+     {
+      "name": "ID",
+      "count": 5
+     },
+     {
+      "name": "FR",
+      "count": 4
+     },
+     {
+      "name": "IT",
+      "count": 4
+     },
+     {
+      "name": "ES",
+      "count": 3
+     },
+     {
+      "name": "BR",
+      "count": 2
+     }
+    ],
+    "sectors": [
+     {
+      "name": "Professional Services",
+      "count": 9
+     },
+     {
+      "name": "Other",
+      "count": 8
+     },
+     {
+      "name": "Manufacturing",
+      "count": 7
+     },
+     {
+      "name": "Technology",
+      "count": 7
+     },
+     {
+      "name": "Government & Defense",
+      "count": 6
+     },
+     {
+      "name": "Education",
+      "count": 4
+     }
+    ]
+   },
+   "monthly": [
+    {
+     "month": "2026-02",
+     "count": 0
+    },
+    {
+     "month": "2026-03",
+     "count": 0
+    },
+    {
+     "month": "2026-04",
+     "count": 0
+    },
+    {
+     "month": "2026-05",
+     "count": 0
+    },
+    {
+     "month": "2026-06",
+     "count": 0
+    },
+    {
+     "month": "2026-07",
+     "count": 0
+    },
+    {
+     "month": "2026-08",
+     "count": 17
+    },
+    {
+     "month": "2026-09",
+     "count": 18
+    },
+    {
+     "month": "2026-10",
+     "count": 11
+    },
+    {
+     "month": "2026-11",
+     "count": 7
+    },
+    {
+     "month": "2026-12",
+     "count": 1
+    },
+    {
+     "month": "2027-01",
+     "count": 1
+    }
+   ],
+   "history_size": 55,
+   "updated": "2027-01-02T16:55:54+00:00"
   }
  }
 }
